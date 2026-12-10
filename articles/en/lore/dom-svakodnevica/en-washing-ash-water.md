@@ -43,6 +43,11 @@ dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-26T00:00:00.000Z"
 featured: false
 readTime: 10
+video:
+  youtubeId: "I5mcT942dcw"
+  title: "Laundry before the washing machine — ash lye and washhouses"
+  description: "This Italian-language overview discusses ash lye from about 3:02 and places it alongside communal washhouses and hand laundry. It supplies general historical context. The article covers the particular cloth-straining method in the Nuremberg manuscript. Treat the video as history, rather than household instructions."
+  url: "https://www.youtube.com/watch?v=I5mcT942dcw"
 ---
 
 
