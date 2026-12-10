@@ -1,0 +1,11 @@
+{
+  "name": "loreandmatter-articles",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate:articles": "node scripts/validate-articles.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.7.0"
+  }
+}
