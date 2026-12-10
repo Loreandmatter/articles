@@ -37,6 +37,11 @@ dateCreated: "2026-06-07T00:00:00.000Z"
 dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 9
+video:
+  youtubeId: "hrsKwoBxz1M"
+  title: "Cómo se secan las uvas en la vid en California"
+  description: "California Grown sigue la producción comercial de pasas y compara el secado sobre bandejas de papel con el secado en la vid. El vídeo documenta un caso de campo. El artículo explica cuándo conviene secar fruta al aire libre en casa y cómo comprobar el secado."
+  url: "https://www.youtube.com/watch?v=hrsKwoBxz1M"
 ---
 
 
