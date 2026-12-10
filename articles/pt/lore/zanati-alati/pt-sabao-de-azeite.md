@@ -50,7 +50,6 @@ featured: false
 readTime: 10
 ---
 
-
 <aside class="article-warning" role="note"><strong>Fazer sabão com hidróxido de sódio é trabalho com uma substância corrosiva.</strong> O hidróxido de sódio pode causar queimaduras graves na pele e nos olhos e liberta muito calor quando se dissolve em água. Use uma formulação calculada para os óleos e o álcali exatos, proteção adequada para olhos, mãos e pele, ventilação e equipamento compatível; mantenha crianças, animais e alimentos afastados da área de trabalho. Não improvise a proporção de soda cáustica, não use alumínio e não suponha que uma cura mais longa possa corrigir um lote fundamentalmente mal calculado. Em caso de contacto com a pele ou os olhos, lave imediatamente com muita água e siga a orientação de um centro antivenenos ou de assistência médica em exposições significativas; não tente neutralizar a soda no corpo com vinagre ou outro ácido.</aside>
 
 O sabão de azeite entende-se melhor como uma **tradição material dentro do ofício mais amplo do fabrico de sabão**. O azeite fornece a fase gorda; um álcali transforma os seus triglicéridos em sais de ácidos gordos — sabão — e glicerol. O cálculo geral e o controlo do processo pertencem ao fabrico de sabão como um todo. Aqui interessa especificamente como se comporta uma barra rica em azeite, como as tradições mediterrânicas mais antigas se relacionam com o nome posterior de Castela e como avaliar o resultado sem atalhos folclóricos.
@@ -155,7 +154,7 @@ Para prolongar a vida normal da barra, deixe-a escorrer e secar entre utilizaç�
 O sabão de azeite pertence a um sistema de materiais mais amplo:
 
 - **Sabão do zero** cobre o fluxo geral controlado do processo a frio e os registos de lote.
-- **Sabão de sebo** cobre a renderização de gordura animal e o que o sebo acrescenta como matéria-prima.
+- **Sabão de sebo** cobre a fusão e purificação de gordura animal e o que o sebo acrescenta como matéria-prima.
 - **Lixívia de cinzas de madeira** explica por que a lixívia histórica de cinzas é um material alcalino variável e não é intercambiável com um hidróxido moderno padronizado.
 
 Manter estas fronteiras visíveis torna o ofício mais fácil de compreender. O azeite explica a matéria-prima e o comportamento característico de envelhecimento/espuma; o artigo geral sobre sabão explica o processo transferível.
