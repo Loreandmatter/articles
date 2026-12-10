@@ -46,13 +46,11 @@ video:
   url: "https://www.youtube.com/watch?v=OKAarPqhnaM"
 featured: false
 readTime: 12
-
-
 ---
 
 Mokro valjanje pretvara rastresita vunena vlakna direktno u netkani tekstil. Ne mora prvo da se isprede pređa niti da postoji tkana tkanina. Vlakna se planski raspoređuju, vlaže i postepeno obrađuju pritiskom i pokretom dok rastresita masa ne postane jedan koherentan i gušći list.
 
-Pod rečju *filcanje* često se mešaju tri različita postupka. **Direktno mokro valjanje** počinje rastresitim vlaknima. **Fulling** je kontrolisano skupljanje i zbijanje već tkanog ili pletenog vunenog tekstila. **Filcanje iglom** koristi nazubljene igle koje vlakna mehanički zapliću i ima drugačiju istoriju alata. Fokus je na direktnom mokrom valjanju, jer se uspeh može čitati iz samog materijala: pomeranje vlakana, kohezija lista, skupljanje i gustina ivica pokazuju šta treba raditi dalje.
+Pod rečju *filcanje* često se mešaju tri različita postupka. **Direktno mokro valjanje** počinje rastresitim vlaknima. **Valjanje tkanine (*fulling*)** je kontrolisano skupljanje i zbijanje već tkanog ili pletenog vunenog tekstila. **Filcanje iglom** koristi nazubljene igle koje vlakna mehanički zapliću i ima drugačiju istoriju alata. Fokus je na direktnom mokrom valjanju, jer se uspeh može čitati iz samog materijala: pomeranje vlakana, kohezija lista, skupljanje i gustina ivica pokazuju šta treba raditi dalje.
 
 <aside class="article-warning" role="note">
 **Koristite prijatno toplu, ne vrelu vodu.** Mala količina blagog sapuna dovoljna je da olakša kvašenje vune i kontrolisano pomeranje vlakana; višak može iritirati osetljivu kožu i nepotrebno učiniti rad klizavim. Igle za filcanje su izuzetno oštre, ali nisu deo postupka mokrog valjanja opisanog ispod.
@@ -68,15 +66,15 @@ Zato se vlakna tokom mokrog valjanja ne ponašaju tako što se na jednoj „magi
 
 Sapun pomaže, ali nije lepak. U malom ručnom postupku pomaže vodi da ravnomerno navlaži vunu i olakšava kretanje vlakana u ranim fazama. Trajnu strukturu stvara mreža vlakana nastala mehaničkim radom.
 
-## Mokro valjanje, fulling i filcanje iglom nisu isti posao
+## Mokro valjanje, valjanje tkanine (*fulling*) i filcanje iglom nisu isti posao
 
 | Postupak | Početni materijal | Glavno delovanje | Tipičan rezultat |
 |---|---|---|---|
 | **Direktno mokro valjanje** | Rastresita vuna koja može da se valja | Voda, postepen pritisak, trljanje i valjanje | Novi netkani list ili oblikovan predmet |
-| **Fulling** | Već tkani ili pleteni vuneni tekstil | Kontrolisano mokro mehaničko delovanje i skupljanje | Gušća, zbijenija tkanina |
+| **Valjanje tkanine (*fulling*)** | Već tkani ili pleteni vuneni tekstil | Kontrolisano mokro mehaničko delovanje i skupljanje | Gušća, zbijenija tkanina |
 | **Filcanje iglom** | Rastresita vuna ili vuna dodata na podlogu | Ponavljano probadanje nazubljenim iglama | Skulpturalni oblici, detalji ili površinska dekoracija |
 
-Razlika je praktična. Postupak za fulling pretpostavlja da pređa i struktura tkanine već postoje. Uputstvo za filcanje iglom pretpostavlja oštre specijalne igle. Ni jedno ni drugo ne zamenjuje razumevanje trenutka kada rastresito mokro položena vuna prvi put postane koherentan list.
+Razlika je praktična. Postupak valjanja tkanine (*fulling*) pretpostavlja da pređa i struktura tkanine već postoje. Uputstvo za filcanje iglom pretpostavlja oštre specijalne igle. Ni jedno ni drugo ne zamenjuje razumevanje trenutka kada rastresito mokro položena vuna prvi put postane koherentan list.
 
 ## Najstariji pouzdan dokaz nije 6000. p. n. e.
 
@@ -88,7 +86,7 @@ Pazyryčki nalazi zato pružaju konzervativan arheološki dokaz da je razvijeno 
 
 ## Izaberite vunu koja zaista može da se valja
 
-Nije svaki proizvod označen kao vuna isti u vodi. Prečnik vlakna, dužina vlakana, kovrdžavost, priprema i površinski tretman menjaju ponašanje. Za prvi test korisniji je jednostavan kriterijum od tabele rasa: koristite **čistu češljanu/kardiranu vunu ili roving za koji znate da se mokro filca**.
+Nije svaki proizvod označen kao vuna isti u vodi. Prečnik vlakna, dužina vlakana, kovrdžavost, priprema i površinski tretman menjaju ponašanje. Za prvi test korisniji je jednostavan kriterijum od tabele rasa: koristite **čistu češljanu ili grebenanu (kardiranu) vunu ili predivenu traku (*roving*) bez *superwash* tretmana**.
 
 Tretmani protiv skupljanja, uključujući „superwash“, namerno smanjuju sklonost vune da se filca i skuplja. Woolmark mašinski perivu vunu opisuje kao vunu obrađenu tako da podnese mehaničko delovanje u vodi bez prekomernog filcanja i deformacije. To je odlično za odeću, ali može biti veoma loš izbor za vežbu izrade pusta.
 
@@ -96,10 +94,10 @@ Pre nego što potrošite mnogo nepoznate vune, napravite mali test. Ako se vuna 
 
 | Početno vlakno | Šta očekivati |
 |---|---|
-| Poznata filcajuća kardirana vuna / roving | Najbolja osnova za učenje procesa |
+| Poznata vuna za valjanje (grebenana ili *roving*) | Najbolja osnova za učenje procesa |
 | Vrlo fina vuna | Može dati mekanu, gustu površinu; i dalje traži ravnomeran raspored |
 | Grublja vuna | Često daje izraženiju teksturu i čvršći osećaj |
-| Superwash / vuna tretirana protiv skupljanja | Namerno se odupire skupljanju koje pokušavate da izazovete |
+| Vuna sa *superwash* tretmanom protiv skupljanja | Namerno se odupire skupljanju koje pokušavate da izazovete |
 | Nepoznata mešavina | Prvo testirati; sama etiketa ne mora predvideti rezultat |
 
 ## Reprezentativni postupak: mali ravni uzorak mokrog pusta
@@ -108,7 +106,7 @@ Cilj je mali uzorak, a ne tepih, čizma ili pokrivač za sklonište. Uzorak je d
 
 ### Potreban materijal
 
-- čista kardirana vuna, roving ili batting za koji znate da se mokro filca;
+- čista grebenana vuna, *roving* ili runo (*batting*) za koje znate da se mokro valjaju;
 - vodootporna tacna ili radna površina i upijajući peškir;
 - prijatno topla voda;
 - mala količina blagog sapuna;
@@ -153,7 +151,7 @@ Kako valjanje napreduje, uzorak treba da postaje manji, deblji i otporniji na de
 
 ### 5. Zbijajte predfilc do gustine koja vam je potrebna
 
-U praksi se ova kasnija, snažnija faza često naziva dodatnim uvaljavanjem ili *fullingom* pusta: već koherentan predfilc se dalje obrađuje da bi postao gušći. To ne treba mešati sa fullingom već tkane ili pletene tkanine, koja počinje od drugačije strukture.
+U praksi se ova kasnija, snažnija faza često naziva dodatnim uvaljavanjem ili *fullingom* pusta: već koherentan predfilc se dalje obrađuje da bi postao gušći. To ne treba mešati sa valjanjem (*fullingom*) već tkane ili pletene tkanine, koja počinje od drugačije strukture.
 
 Nastavite kontrolisano valjanje, trljanje i okretanje dok:
 
@@ -178,7 +176,7 @@ Položite komad ravno, poravnajte ga ili oblikujte ivice prema nameni i osušite
 | Problem | Verovatan uzrok | Korisna korekcija |
 |---|---|---|
 | **Vlakna beže i otvaraju se rupe pri prvom kvašenju** | Previše slobodne vode ili previše bočnog rada pre formiranja predfilca | Prekrijte slaba mesta tankim pramenovima, pritiskajte vertikalno i smanjite početno pomeranje |
-| **Vuna ostaje rastresita i ne postaje list** | Superwash/tretirana vuna, nepogodna mešavina, premalo vlage ili nedovoljno rada | Uporedite je sa poznatom filcajućom vunom pre menjanja svih drugih uslova |
+| **Vuna ostaje rastresita i ne postaje list** | Vuna sa *superwash* tretmanom protiv skupljanja, nepogodna mešavina, premalo vlage ili nedovoljno rada | Uporedite je sa poznatom filcajućom vunom pre menjanja svih drugih uslova |
 | **Ivice postaju tanke ili talasaste** | Neravnomeran suvi raspored ili rad stalno u jednom smeru | Ispravite ivice dok je rad još predfilc i redovno rotirajte komad |
 | **Sredina je gusta, a ivice rastresite** | Pritisak je bio koncentrisan u sredini | Ciljano radite obod i prestanite da dodatno zbijate sredinu |
 | **Uzorak se mnogo više skuplja u jednom smeru** | Valjanje ili trljanje je usmereno pretežno po jednoj osi | Okrećite rad približno 90° između ciklusa i merite obe dimenzije |
