@@ -37,6 +37,11 @@ dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
 related: []
+video:
+  youtubeId: "zwRpZ_gKANE"
+  title: "Kwatja Ngkama – Stimmen der First Nations zum Wasser in Zentralaustralien"
+  description: "Älteste und Hüter von Wasserorten der Arrernte und Warlpiri sprechen über ihre Beziehung zu diesen Orten und über die Weitergabe ihres Wissens. Ihre Berichte geben dem Artikel über Wasserstellen im Sand einen kulturellen Rahmen."
+  url: "https://www.youtube.com/watch?v=zwRpZ_gKANE"
 ---
 
 
