@@ -39,6 +39,11 @@ dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-27T00:00:00.000Z"
 featured: false
 readTime: 11
+video:
+  youtubeId: "Ln6vwHlcADQ"
+  title: "Ein Töpfer fertigt eine zweiteilige Butterdose"
+  description: "Jonthepotter zeigt die Herstellung einer Butterdose aus Keramik. Dabei lässt sich erkennen, wie die beiden Teile zusammenpassen. Die Wassersperre und die Aufbewahrung der Butter erklärt der Artikel."
+  url: "https://www.youtube.com/watch?v=Ln6vwHlcADQ"
 ---
 
 Eine Butterglocke löst ein sehr konkretes Küchenproblem: **Kalte Butter lässt sich schlecht streichen, aber nicht der ganze Vorrat muss auf der Arbeitsplatte stehen.** Im Topf bleibt eine kleine Arbeitsportion weich, während der Rest im Kühlschrank lagert.
