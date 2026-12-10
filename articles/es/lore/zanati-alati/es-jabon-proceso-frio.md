@@ -52,7 +52,6 @@ readTime: 11
 related: []
 ---
 
-
 <aside class="article-warning" role="note"><strong>El proceso en frío utiliza hidróxido de sodio corrosivo.</strong> Trabaja en una zona bien ventilada con protección adecuada para ojos, manos y piel; mantén fuera a niños, mascotas y alimentos, y usa recipientes y herramientas compatibles con álcalis concentrados. El hidróxido de sodio genera mucho calor al disolverse en agua. Si entra en contacto con la piel o los ojos, enjuaga de inmediato con abundante agua a temperatura ambiente y busca orientación toxicológica o médica cuando la exposición sea importante.</aside>
 
 Hacer jabón desde cero es un **oficio de formulación y control del proceso**, no una receta universal. Una mezcla conocida de grasas o aceites se empareja con una cantidad calculada de álcali y agua, se pesa con precisión, se lleva a una emulsión controlada, se vierte en un molde, se cura y finalmente se contrasta con la formulación prevista.
@@ -79,11 +78,11 @@ Si se cambia un aceite, su masa o el tipo de álcali, también cambia el cálcul
 
 ## Proceso en frío, proceso en caliente y melt-and-pour no son lo mismo
 
-El **proceso en frío** combina una solución alcalina preparada con las grasas o aceites formulados y deja que la reacción continúe después de verter la masa en el molde. Puede usarse calor para fundir grasas sólidas o gestionar el proceso, pero no existe una fase separada de cocción destinada a llevar la masa por un hot process.
+El **proceso en frío** combina una solución alcalina preparada con las grasas o aceites formulados y deja que la reacción continúe después de verter la masa en el molde. Puede usarse calor para fundir grasas sólidas o gestionar el proceso, pero no existe una fase separada de cocción destinada a llevar la masa mediante un proceso en caliente.
 
 El **proceso en caliente** utiliza deliberadamente una etapa de calentamiento o cocción durante la saponificación. También parte de una fórmula calculada de grasas y álcali.
 
-El **melt-and-pour** comienza con una base que ya ha sido saponificada. Sirve para dar forma, color y aroma a una base preparada, pero no enseña la habilidad central de trabajar desde cero: ajustar el álcali a las grasas elegidas y controlar un nuevo lote de saponificación.
+El **melt-and-pour** (fundir y verter) comienza con una base que ya ha sido saponificada. Sirve para dar forma, color y aroma a una base preparada, pero no enseña la habilidad central de trabajar desde cero: ajustar el álcali a las grasas elegidas y controlar un nuevo lote de saponificación.
 
 ## Flujo controlado de proceso en frío
 
