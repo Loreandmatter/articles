@@ -48,7 +48,6 @@ readTime: 12
 related: ["tkanje-cebadi","conoba-lan","vuna-predenje-filc"]
 ---
 
-
 A tecelagem produz tecido ao entrelaçar dois sistemas ordenados de fios. A **urdidura** percorre o comprimento do tecido e mantém-se organizada, normalmente sob tensão; a **trama** cruza-a. O tear não cria qualidade por si só. A sua principal função é manter a urdidura controlável para que o tecelão possa formar repetidamente uma calada, inserir a trama e construir um entrelaçamento estável.
 
 Um modelo de oficina mais útil do que “passar a lançadeira de um lado para o outro” é:
@@ -81,7 +80,9 @@ Para explicar o método, a sequência seguinte usa um **tear com liços e quadro
 
 ## Antes de urdir: desenhar o tecido
 
-Uma toalha, um cachecol, um tecido denso para saco e uma peça mural não precisam do mesmo fio, densidade ou acabamento. Antes de medir uma urdidura longa, defina:
+Uma toalha, um cachecol, um tecido denso para saco e uma peça mural não precisam do mesmo fio, densidade ou acabamento.
+
+Antes de medir uma urdidura longa, defina:
 
 - largura e comprimento finais;
 - fibra e construção do fio;
@@ -141,6 +142,8 @@ Este é o momento mais barato para corrigir. Tecer mais depressa não resolve um
 
 ## O ciclo de tecelagem
 
+Depois de preparado o tear, repete-se um ciclo simples:
+
 1. **Abrir a calada.** Subir e baixar claramente os grupos necessários.
 2. **Inserir a trama.** Passar lançadeira, bobina, régua ou outro suporte sem apanhar fios errados.
 3. **Dar caminho suficiente à trama.** No tecido, a trama passa por cima e por baixo da urdidura; o seu percurso é mais longo do que uma linha perfeitamente reta.
@@ -151,6 +154,8 @@ Este é o momento mais barato para corrigir. Tecer mais depressa não resolve um
 O momento exato do batimento relativamente à mudança de calada varia com tear, fio e técnica. A regra geral é manter trama suficiente para o entrelaçamento sem criar laçadas ou draw-in excessivo.
 
 ## Porque as ourelas entram para dentro
+
+Uma das perguntas mais frequentes ao iniciar é porque o tecido estreita mesmo quando a urdidura foi bem espaçada no pente.
 
 A trama não permanece uma linha horizontal reta: contorna os fios da urdidura. Se for colocado pouco fio na calada, a trama obtém o comprimento em falta puxando a urdidura lateralmente, criando **draw-in**, isto é, redução de largura.
 
@@ -185,7 +190,7 @@ A regra económica é: **pare quando o defeito se tornar repetitivo**. Cada nova
 | --- | --- | --- |
 | Tafetá | alternância frequente de urdidura e trama | muitos pontos de ligação; estrutura básica estável |
 | Sarja | o entrelaçamento desloca-se em filas sucessivas | diagonal; flutuantes mais longos e muitas vezes maior queda |
-| Família cetim/sateen | pontos de ligação distribuídos com flutuantes relativamente longos | superfície lisa e brilho possíveis; maior risco de prender |
+| Família cetim | pontos de ligação distribuídos com flutuantes relativamente longos | superfície lisa e brilho possíveis; maior risco de prender |
 
 Panamá, espinha e inúmeros padrões reorganizam estes cruzamentos. Resistência, calor, queda e abrasão não dependem só do nome da estrutura: fibra, torção, sett, densidade da trama e acabamento também contam.
 
@@ -201,7 +206,7 @@ A tecelagem de cobertores acrescenta decisões específicas de largura, calor, f
 
 O que se vê sob tensão no tear não é necessariamente o tecido final. Depois de retirar a peça, proteja bordas ou franjas conforme o projeto, inspecione e repare falhas e aplique acabamento adequado à fibra e à utilização.
 
-Em muitos tecidos funcionais, o **acabamento húmido** permite que os fios relaxem e se acomodem. A lã pode feltrar/encorpar com humidade, calor e movimento suficientes; algodão, linho, seda e fibras artificiais respondem de forma diferente. Como encolhimento, volume, queda e superfície dependem do fio e estrutura reais, uma amostra é mais útil do que uma receita universal de lavagem.
+Em muitos tecidos funcionais, o **acabamento húmido** permite que os fios relaxem e se acomodem. A lã pode feltrar e encorpar com humidade, calor e movimento suficientes; algodão, linho, seda e fibras artificiais respondem de forma diferente. Como encolhimento, volume, queda e superfície dependem do fio e estrutura reais, uma amostra é mais útil do que uma receita universal de lavagem.
 
 Quando as dimensões importam, registe as medidas antes e depois do acabamento. A largura no tear é uma definição de produção, não uma garantia da largura final.
 
