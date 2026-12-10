@@ -136,8 +136,8 @@ Numa reconstituição histórica, o trabalho mais útil passa por documentar o a
 
 O álcali obtido das cinzas posiciona-se a montante de múltiplos ofícios tradicionais. Cumpre delimitar claramente cada domínio:
 
-- **Saboaria:** a lixívia fornecia o álcali para reagir com as gorduras. A química e o balanceamento de gordura e álcali pertencem ao artigo dedicado [Sabão de gordura e cinza](/pt/lore/dom-svakodnevni-zivot/sapun-mast-pepeo-lye/).
-- **Lavagem e limpeza:** as lixívias de cinza serviam de fluido de lavagem, onde a compatibilidade têxtil, o desprendimento da sujidade e o enxaguamento são cruciais. Isto corresponde a [Detergente de cinza](/pt/lore/dom-svakodnevni-zivot/deterdzent-od-pepela/) e [Lavagem com água de cinza](/pt/lore/dom-svakodnevni-zivot/pranje-pepelnom-vodom-cedilo/).
+- **Saboaria:** a lixívia fornecia o álcali para reagir com as gorduras. A química e o balanceamento de gordura e álcali pertencem ao artigo dedicado [Sabão de gordura e cinza](/pt/lore/casa-vida-cotidiana/pt-sabao-gordura-cinzas/).
+- **Lavagem e limpeza:** as lixívias de cinza serviam de fluido de lavagem, onde a compatibilidade têxtil, o desprendimento da sujidade e o enxaguamento são cruciais. Isto corresponde a [Detergente de cinza](/pt/lore/casa-vida-cotidiana/pt-detergente-de-cinzas/) e [Lavagem com água de cinza](/pt/lore/casa-vida-cotidiana/pt-lavagem-agua-cinza/).
 - **Processamento têxtil:** os banhos alcalinos atuavam em tratamentos de fibras com exigências e controlos de processo próprios.
 
 O foco deste artigo reside no **material anterior a tais aplicações**: como a cinza se converte num licor alcalino, o que contém, por que varia entre lotes e como era outrora avaliado.
