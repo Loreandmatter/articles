@@ -39,6 +39,11 @@ dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-27T00:00:00.000Z"
 featured: false
 readTime: 11
+video:
+  youtubeId: "Ln6vwHlcADQ"
+  title: "Un potier fabrique un beurrier à eau en deux pièces"
+  description: "Jonthepotter montre comment il fabrique un beurrier en céramique. La démonstration aide à voir comment les deux pièces s’emboîtent. L’article explique le rôle de l’eau et les précautions de conservation du beurre."
+  url: "https://www.youtube.com/watch?v=Ln6vwHlcADQ"
 ---
 
 Une cloche à beurre répond à un problème très concret : **le beurre froid s’étale mal, mais il n’est pas nécessaire de laisser toute la plaquette sur le plan de travail**. Le récipient garde souple une petite portion d’usage courant tandis que le reste demeure au réfrigérateur.
