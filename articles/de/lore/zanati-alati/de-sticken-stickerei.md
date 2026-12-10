@@ -50,7 +50,6 @@ readTime: 11
 related: ["tkanje", "vuna-predenje-filc", "prirodne-boje"]
 ---
 
-
 <aside class="article-warning" role="note"><strong>Sicherheit:</strong> Beim Sticken werden scharfe Nadeln und Scheren verwendet. Arbeiten Sie bei gutem Licht, bewahren Sie Nadeln so auf, dass niemand darauf treten oder sie verschlucken kann, und machen Sie Pausen, wenn wiederholte Handbewegungen unangenehm werden.</aside>
 
 ## Stickerei beginnt, nachdem der Grund hergestellt ist
@@ -59,7 +58,7 @@ Stickerei ist dekoratives oder funktionales Nähen auf einem Textil oder einem a
 
 Das sichtbare Ergebnis entsteht in einem kleinen mechanischen System: Der Grund setzt der Nadel Widerstand entgegen, der Faden wird durch ihn gebogen, und jeder Stich übt Zug auf das Gewebe aus. Ein guter Stich ist deshalb nicht nur einer, der einer Zeichnung folgt. Er sollte im beabsichtigten Winkel liegen, sich gleichmäßig zu seinen Nachbarstichen verhalten und den Grund nicht aus seiner Form ziehen.
 
-Als repräsentative Methode dient hier ein kleiner **Oberflächenstickerei-Sampler auf stabiler Baumwolle oder Leinen**. Zählstickerei, Metallstickerei, Perlenarbeit, Weißstickerei und zahlreiche regionale Traditionen haben eigene Regeln. Die folgende Material- und Spannungslogik ist ein Ausgangspunkt, kein Universalrezept für jede Sticktechnik.
+Als repräsentative Methode dient hier ein kleiner **Oberflächenstickerei-Mustertuch (*Sampler*) auf stabiler Baumwolle oder Leinen**. Zählstickerei, Metallstickerei, Perlenarbeit, Weißstickerei und zahlreiche regionale Traditionen haben eigene Regeln. Die folgende Material- und Spannungslogik ist ein Ausgangspunkt, kein Universalrezept für jede Sticktechnik.
 
 ## Frühe erhaltene Stickerei: Tutanchamuns Grab
 
@@ -107,7 +106,7 @@ Diese Reihenfolge ist für ein gewöhnliches modernes Übungsstück gedacht, nic
 2. **Stimmen Sie Nadel und Faden auf den Grund ab.** Das Öhr muss den Faden aufnehmen, ohne ihn aufzurauen; die Nadel soll durch den Stoff gehen, ohne ein unnötig großes Loch zu erzwingen. Testen Sie die Kombination zuerst auf einem Reststück.
 3. **Übertragen oder markieren Sie das Motiv mit einer zum Stoff passenden Methode.** Testen Sie abwaschbare Stifte, Transfermaterial oder andere Markierungen zunächst auf einem Rest. Die Zeichnung soll die Stichposition führen, nicht den Grund beschädigen.
 4. **Spannen Sie den Stoff in einen Rahmen.** Zentrieren Sie den Arbeitsbereich und ziehen Sie den Rahmen schrittweise an. DMC empfiehlt eine straffe Oberfläche und warnt davor, Stiche so fest zu ziehen, dass der Stoff kräuselt und das Motiv verzogen wird. Wenn der Fadenlauf sich wölbt oder die Proportionen des Motivs wandern, richten Sie den Stoff neu aus, statt nur stärker anzuziehen.
-5. **Sichern Sie den Arbeitsfaden.** Für ein flaches dekoratives Stück können Waste-/Away-Knot oder das Übersticken eines Fadenendes einen bleibenden dicken Knoten vermeiden. DMC dokumentiert mehrere Varianten und empfiehlt, das Endstück auf der Rückseite unter mehreren vorhandenen Stichen zu verweben. Ein häufig gewaschenes Kleidungsstück kann wegen seiner Beanspruchung eine andere Sicherung verlangen.
+5. **Sichern Sie den Arbeitsfaden.** Für ein flaches dekoratives Stück können ein temporärer Hilfsknoten (*Waste-* oder *Away-Knot*) oder das Übersticken eines Fadenendes einen bleibenden dicken Knoten vermeiden. DMC dokumentiert mehrere Varianten und empfiehlt, das Endstück auf der Rückseite unter mehreren vorhandenen Stichen zu verweben. Ein häufig gewaschenes Kleidungsstück kann wegen seiner Beanspruchung eine andere Sicherung verlangen.
 6. **Arbeiten Sie Linien, bevor Sie Füllungen beurteilen.** Für eine Kontur eignen sich Rück- oder Stielstich. Beobachten Sie die Richtung jedes Stiches. Verkürzen Sie auf Kurven die Stiche, statt ein langes gerades Segment um einen Bogen zu zwingen.
 7. **Füllen Sie kleine Flächen mit kontrollierter Spannung.** Beim Plattstich sollten benachbarte Stiche in einer konsistenten Richtung liegen. Ziehen Sie nur so weit, bis der Faden aufliegt; nachdem er sitzt, macht zusätzliches Ziehen den Stich nicht besser. Beginnt der umgebende Stoff sich einzuziehen, stoppen Sie und korrigieren Sie die Spannung, bevor weitere dichte Stiche hinzukommen.
 8. **Kontrollieren Sie beim Fadenwechsel die Rückseite.** Lange lose Spannfäden können hängen bleiben, viele Knoten harte Verdickungen erzeugen. Die Rückseite muss nicht ausstellungsreif aussehen, darf aber nicht so dick werden, dass die Vorderseite anders liegt.
@@ -133,11 +132,11 @@ Das ist zugleich eine Qualitätsprüfung. Gleichmäßige Abstände sind wichtig,
 
 | Ansatz | Platzierung wird vor allem bestimmt durch | Typisches Ergebnis |
 |---|---|---|
-| Zählstickerei | Raster des Grundgewebes | Wiederholte geometrische oder chartbasierte Formen |
+| Zählstickerei | Raster des Grundgewebes | Wiederholte geometrische oder diagramm- und zählmusterbasierte Formen |
 | Freie Oberflächenstickerei | Gezeichnete Form und Stichplatzierung | Kurven, Konturen, Schattierung oder gefüllte Motive |
-| Weißstickerei/Durchbruch | Grundstruktur plus heller Faden und ausgesparte/gezogene Bereiche | Textur durch fehlende wie durch hinzugefügte Fäden |
+| Weißstickerei/Durchbruch | Grundstruktur plus heller Faden und ausgesparte oder gezogene Bereiche | Textur durch fehlende wie durch hinzugefügte Fäden |
 | Relief-, Perlen- oder Metallstickerei | Zusätzliche Materialien, Polsterung oder aufgelegte Elemente | Relief, Glanz und schwerere Oberflächenstruktur |
-| Dekoratives Stopfen/Ausbessern | Schaden, geschwächte Zone und Verstärkungsweg | Reparatur, die zugleich sichtbarer Schmuck sein kann |
+| Dekoratives Stopfen und Ausbessern | Schaden, geschwächte Zone und Verstärkungsweg | Reparatur, die zugleich sichtbarer Schmuck sein kann |
 
 Die Grenzen können sich überschneiden. Vorstich kann konstruktiv und dekorativ zugleich sein. Ein repariertes Loch kann bewusst sichtbar bleiben. Stickerei sollte aber nicht die gesamten Verfahren des Spinnens, Webens oder Färbens übernehmen; das sind eigenständige Handwerke mit eigenen Materialentscheidungen.
 
