@@ -44,7 +44,6 @@ readTime: 9
 related: []
 ---
 
-
 <aside class="article-warning" role="note">
 **Tesanje spaja izuzetno oštre alate sa teškim drvetom koje može neočekivano da se otkotrlja, pomeri ili rascepi.** Ozbiljna povreda je moguća. Fizičku tehniku učite od iskusnog majstora, drvo osigurajte opremom primerenom stvarnom komadu, druge ljude držite van radne zone i prekinite posle svakog gubitka kontrole ili kada umor smanji preciznost. Ovaj tekst objašnjava zanat i odluke iza njega; ne zamenjuje praktičnu obuku za sekiru ili teslu, profesionalno pomeranje tereta niti konstrukciono odobrenje grede koja se ugrađuje u zgradu.
 </aside>
