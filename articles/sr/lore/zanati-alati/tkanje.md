@@ -2,7 +2,7 @@
 title: "Tkanje — tradicionalni razboj"
 slug: "tkanje"
 conceptId: "tkanje"
-description: "Kako tkanje na razboju pretvara uređenu, zategnutu osnovu i poprečnu potku u tkaninu: planiranje, snovanje, uvođenje niti, zatezanje, formiranje zева, pribijanje, dijagnostika i završna obrada."
+description: "Kako tkanje na razboju pretvara uređenu, zategnutu osnovu i poprečnu potku u tkaninu: planiranje, snovanje, uvođenje niti, zatezanje, formiranje zeva, pribijanje, dijagnostika i završna obrada."
 excerpt: "Dobro tkanje počinje pre prvog prolaza čunka. Redosled osnove, ravnomerno zatezanje, čist zev, dovoljna dužina potke, ujednačeno pribijanje i završna obrada prilagođena vlaknu odlučuju da li će prepletene niti postati upotrebljiva tkanina."
 legacyCategory: "zanati"
 era: "lore"
@@ -167,16 +167,16 @@ Uredna ivica se zato ne dobija snažnim zatezanjem svakog prolaza oko krajnje ni
 
 | Simptom | Prvo pitanje | Prvo proveriti |
 | --- | --- | --- |
-| Tkanina se postepeno sužava | Ima li svaki prolaz dovoljno potke za put iznad i ispod osnove? | rezerva potke, draw-in, kontrola širine |
+| Tkanina se postepeno sužava | Ima li svaki prolaz dovoljno potke za put iznad i ispod osnove? | rezerva potke, uvlačenje ivica, kontrola širine |
 | Petlje se pojavljuju na jednoj ili obe ivice | Ostaje li previše potke ili se čunak ne odmotava ravnomerno? | polaganje i isporuka potke |
 | Jedna traka osnove je očigledno labavija | Da li je osnova ravnomerno namotana i vezana? | namotavanje, podlaganje, zatezanje pri vezivanju |
 | Zev je uzak ili stalno zapinje | Jesu li niti ukrštene, pogrešno uvedene ili nejednako zategnute? | redosled osnove, nite i zatezanje |
 | Ponavlja se neželjena flotacija | Da li uvođenje i rad pedala prate nacrt? | greška u uvođenju ili sekvenci |
 | Razmak potke se menja u istom vezu | Menja li se sila pribijanja ili zatezanje osnove pri napredovanju? | ujednačenost pribijanja i zatezanja |
-| Krajnje niti osnove se stalno krzaju ili pucaju | Jesu li draw-in, trenje ili lokalno zatezanje previsoki? | ugao ivice, kontakt sa grebenom/nitama, pogodnost pređe |
+| Krajnje niti osnove se stalno krzaju ili pucaju | Jesu li uvlačenje ivica, trenje ili lokalno zatezanje previsoki? | ugao ivice, kontakt sa grebenom/nitama, pogodnost pređe |
 | Tkanina je konstrukciono dobra, ali van razboja deluje previše otvoreno ili kruto | Da li je završena prema vlaknu i nameni? | uzorak i mokra/suva završna obrada |
 
-Redosled dijagnostike je važan. Labava grupa osnove ne popravlja se jačim pribijanjem. Greška u uvođenju ne popravlja se većim zatezanjem. Prevelik draw-in ne popravlja se snažnijim povlačenjem potke na ivici.
+Redosled dijagnostike je važan. Labava grupa osnove ne popravlja se jačim pribijanjem. Greška u uvođenju ne popravlja se većim zatezanjem. Preveliko uvlačenje ivica ne popravlja se snažnijim povlačenjem potke na ivici.
 
 ## Popravite malu grešku pre nego što se umnoži
 
@@ -190,13 +190,13 @@ Ekonomično pravilo je: **stanite čim kvar postane ponovljiv**. Strukturna gre�
 | --- | --- | --- |
 | Platneni vez | često naizmenično preplitanje osnove i potke | mnogo veznih tačaka; jasna, stabilna osnovna struktura |
 | Keper | mesto prepleta pomera se u uzastopnim redovima | dijagonala; duže flotacije nego kod platnenog veza i često mekši pad |
-| Satenska/saten familija | vezne tačke raspoređene uz relativno duge flotacije | glatkoća i sjaj mogu rasti, ali duge flotacije lakše zapinju |
+| Porodica satena | vezne tačke raspoređene uz relativno duge flotacije | glatkoća i sjaj mogu rasti, ali duge flotacije lakše zapinju |
 
 Košarački vez, riblja kost i bezbrojne šare nastaju iz drugih redosleda preplitanja. Čvrstoća, toplota, pad i otpornost na habanje ne mogu se zaključiti samo iz imena veza: važni su i vlakno, uvijanje pređe, sett, gustina potke i završna obrada.
 
 ## Priprema vlakna pripada ranijoj fazi
 
-Razboj očekuje upotrebljivu pređu. Pretvaranje stabljike lana ili konoplje u predivo likovo vlakno zaseban je niz močenja, lomljenja, trljenja i grebenanja. Predenje vune u pređu takođe je druga operacija od tkanja.
+Razboj očekuje upotrebljivu pređu. Pretvaranje stabljike lana ili konoplje u likovo vlakno za predenje zaseban je niz močenja, lomljenja, trljenja i grebenanja. Predenje vune u pređu takođe je druga operacija od tkanja.
 
 Ta granica pomaže i pri dijagnostici. Čupava, slaba ili previše uvijena pređa može praviti problem na razboju, ali korekcija možda pripada pripremi pređe, a ne podešavanju razboja.
 
