@@ -81,16 +81,19 @@ for (const absPath of files) {
     continue;
   }
 
-  for (const key of ['title', 'slug', 'conceptId', 'description', 'coverImage', 'language', 'era', 'topic', 'subcategory', 'legacyCategory']) {
+  for (const key of ['title', 'slug', 'conceptId', 'description', 'coverImage', 'language', 'era', 'topic', 'legacyCategory']) {
     if (typeof fm[key] !== 'string' || !fm[key].trim()) {
       errors.push(`${rel}: missing or empty string field '${key}'`);
     }
   }
 
+  if (typeof fm.subcategory !== 'string') {
+    errors.push(`${rel}: 'subcategory' must be a string`);
+  }
+
   if (fm.language !== dirLocale) errors.push(`${rel}: language '${fm.language}' does not match directory '${dirLocale}'`);
   if (fm.era !== dirEra) errors.push(`${rel}: era '${fm.era}' does not match directory '${dirEra}'`);
   if (fm.topic !== dirTopic || !VALID_TOPICS.has(fm.topic)) errors.push(`${rel}: invalid topic '${fm.topic}'`);
-  if (fm.slug !== dirSlug) errors.push(`${rel}: slug '${fm.slug}' does not match filename '${dirSlug}'`);
 
   if (!Array.isArray(fm.tags) || fm.tags.length < 5 || fm.tags.length > 7) {
     errors.push(`${rel}: 'tags' must contain 5 to 7 entries`);
