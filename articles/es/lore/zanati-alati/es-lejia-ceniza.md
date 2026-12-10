@@ -136,8 +136,8 @@ Para la reconstrucción histórica, la labor más útil consiste en documentar l
 
 El álcali derivado de ceniza se sitúa aguas arriba de varias prácticas históricas. Conviene delimitar claramente cada ámbito:
 
-- **Jabonería:** la lejía aportaba el álcali para reaccionar con las grasas. La química y el equilibrio entre grasa y lejía pertenecen al artículo específico [Jabón de grasa y ceniza](/es/lore/dom-svakodnevni-zivot/sapun-mast-pepeo-lye/).
-- **Lavado y limpieza:** los licores de ceniza se usaban como agente de lavado, donde la compatibilidad textil, la eliminación de manchas y el aclarado son los temas clave. Esto corresponde a [Detergente de ceniza](/es/lore/dom-svakodnevni-zivot/deterdzent-od-pepela/) y [Lavado con agua de ceniza](/es/lore/dom-svakodnevni-zivot/pranje-pepelnom-vodom-cedilo/).
+- **Jabonería:** la lejía aportaba el álcali para reaccionar con las grasas. La química y el equilibrio entre grasa y lejía pertenecen al artículo específico [Jabón de grasa y ceniza](/es/lore/hogar-vida-diaria/es-jabon-grasa-ceniza-lejia/).
+- **Lavado y limpieza:** los licores de ceniza se usaban como agente de lavado, donde la compatibilidad textil, la eliminación de manchas y el aclarado son los temas clave. Esto corresponde a [Detergente de ceniza](/es/lore/hogar-vida-diaria/es-detergente-ceniza/) y [Lavado con agua de ceniza](/es/lore/hogar-vida-diaria/es-lavado-agua-ceniza/).
 - **Procesado textil:** los baños alcalinos intervenían en tratamientos de fibras con requerimientos y controles de proceso propios.
 
 El foco de este artículo se mantiene en el **material previo a esas aplicaciones**: cómo se transforma la ceniza en licor alcalino, qué contiene, por qué cambia entre lotes y cómo se intentaba evaluar históricamente.
