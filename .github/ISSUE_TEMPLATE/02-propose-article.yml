@@ -1,0 +1,62 @@
+name: Propose a new article or topic
+description: Suggest a historical technique, traditional craft, material, or modern method to add to Lore & Matter.
+title: "[Proposal]: "
+labels: ["proposal", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Strong proposals focus on a clear mechanism or practical craft, distinguish documented history from myth, and cite inspectable sources.
+  - type: input
+    id: topic_title
+    attributes:
+      label: Proposed topic or working title
+      placeholder: "e.g., Limewash & natural mineral pigments, Rope-making with bast fibres..."
+    validations:
+      required: true
+  - type: dropdown
+    id: perspective
+    attributes:
+      label: Perspective
+      options:
+        - Lore (historical methods, crafts, traditional knowledge)
+        - Lab (modern science, engineering, contemporary making)
+        - Both / Uncertain
+    validations:
+      required: true
+  - type: dropdown
+    id: topic_area
+    attributes:
+      label: Topic area
+      options:
+        - Building & Energy (gradnja-energija)
+        - Water & Systems (voda-sistemi)
+        - Agriculture (poljoprivreda)
+        - Food & Preservation (hrana-cuvanje)
+        - Home & Everyday Life (dom-svakodnevica)
+        - Crafts & Tools (zanati-alati)
+        - Health & Care (zdravlje-nega)
+        - Science & Discovery (nauka-otkrica)
+    validations:
+      required: true
+  - type: textarea
+    id: usefulness
+    attributes:
+      label: Why this topic is valuable for readers
+      description: Explain what practical, historical, or scientific question the article should answer and what failure modes matter.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Reliable supporting sources (minimum 2 recommended)
+      description: Cite books, museum catalogs, standards, university extensions, or peer-reviewed references.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety, legal, or YMYL boundaries (if applicable)
+      description: Mention any health, chemical, food-safety, fire, electrical, or structural hazards readers must know about.
+    validations:
+      required: false
