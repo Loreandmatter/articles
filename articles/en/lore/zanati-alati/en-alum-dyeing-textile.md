@@ -49,7 +49,6 @@ related: ["prirodne-boje"]
 howToHeading: "A documented potassium-alum method for wool and silk"
 ---
 
-
 Alum is not a dye. In natural dyeing it is a **mordant**: a metal salt used to prepare fibre so that many dye compounds can attach more effectively and more evenly. That sounds simple, but the useful part is knowing which alum, which fibre and which procedure are meant. A recipe that works for wool should not simply be copied onto cotton or linen.
 
 For a repeatable workshop process, treat the dry fibre weight as the reference point. Dyers usually express additions as **WOF — weight of fibre**. Fifteen percent WOF therefore means 15 g of material for every 100 g of dry fibre, not 15% of the water in the pot.
