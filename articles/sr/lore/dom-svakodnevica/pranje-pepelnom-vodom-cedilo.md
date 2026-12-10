@@ -43,6 +43,11 @@ dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-26T00:00:00.000Z"
 featured: false
 readTime: 10
+video:
+  youtubeId: "I5mcT942dcw"
+  title: "Pranje veša pre mašine — lužina od pepela i javne perionice"
+  description: "U ovom pregledu na italijanskom oko 3:02 počinje deo o lužini od pepela. Snimak pruža širi istorijski kontekst ručnog pranja i javnih perionica. Postupak ceđenja kroz platno u nirnberškom rukopisu objašnjen je u članku. Snimak služi za upoznavanje istorije."
+  url: "https://www.youtube.com/watch?v=I5mcT942dcw"
 ---
 
 
