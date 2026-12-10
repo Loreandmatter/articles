@@ -18,7 +18,7 @@ originDisplay: "Mari, Siria · evidencia documental de finales del siglo XVIII a
 originCanonical: true
 tags: ["oficios", "herramientas", "métodos tradicionales", "historia", "textiles", "alumbre"]
 coverImage: "/images/es/lore/zanati-alati/es-alumbre-tinte-textil/cover.webp"
-coverImageAlt: "Alumbre for fixing color on textiles"
+coverImageAlt: "Alumbre para fijar el color en textiles"
 gallery: []
 sources:
   - title: "Maiwa / Natural Dyes Canada — Guide to Natural Dyes"
@@ -48,9 +48,6 @@ readTime: 9
 related: ["prirodne-boje"]
 howToHeading: "Un método documentado con alumbre potásico para lana y seda"
 ---
-
-
-
 
 El alumbre no es un tinte. En el teñido natural actúa como **mordiente**: una sal metálica que prepara la fibra para que muchos colorantes puedan fijarse de forma más eficaz y uniforme. La parte importante es saber qué alumbre, qué fibra y qué procedimiento se están utilizando. Una receta para lana no debe trasladarse sin más al algodón o al lino.
 
