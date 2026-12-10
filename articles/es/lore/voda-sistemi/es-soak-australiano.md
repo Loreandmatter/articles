@@ -37,6 +37,11 @@ dateCreated: "2026-06-21T00:10:56.298Z"
 dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
+video:
+  youtubeId: "zwRpZ_gKANE"
+  title: "Kwatja Ngkama — voces de los pueblos originarios sobre el agua en Australia central"
+  description: "Mayores y custodios arrernte y warlpiri hablan de su relación con los lugares donde hay agua y de cómo transmiten sus conocimientos. Sus testimonios sitúan en su contexto cultural los puntos de agua bajo la arena."
+  url: "https://www.youtube.com/watch?v=zwRpZ_gKANE"
 ---
 
 
