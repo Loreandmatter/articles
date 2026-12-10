@@ -49,7 +49,6 @@ related: ["prirodne-boje"]
 howToHeading: "Um método documentado com alúmen de potássio para lã e seda"
 ---
 
-
 O alúmen não é um corante. No tingimento natural funciona como **mordente**: um sal metálico usado para preparar a fibra, permitindo que muitos corantes se liguem de forma mais eficaz e uniforme. O ponto decisivo é saber qual alúmen, qual fibra e qual procedimento estão em causa. Uma receita para lã não deve ser simplesmente copiada para algodão ou linho.
 
 Para um processo repetível, o peso da fibra seca é a referência. Em tinturaria, as quantidades são frequentemente expressas como **WOF — weight of fibre**, isto é, percentagem do peso da fibra. Assim, 15% WOF significa 15 g de material por cada 100 g de fibra seca, e não 15% da água da panela.
