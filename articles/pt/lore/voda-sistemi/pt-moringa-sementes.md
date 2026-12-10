@@ -49,6 +49,11 @@ dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
 related: []
+video:
+  youtubeId: "V2WXA4kKUNg"
+  title: "Como as partículas se agregam e sedimentam no tratamento da água"
+  description: "A partir de cerca de 0:18, a Denver Water mostra a coagulação, a floculação e a sedimentação numa estação municipal. A filtração e a desinfeção surgem como etapas distintas. O vídeo mostra por que razão as partículas sedimentam melhor quando se agregam. A estação usa outros coagulantes e a moringa por si só não torna a água potável."
+  url: "https://www.youtube.com/watch?v=V2WXA4kKUNg"
 ---
 <aside class="article-warning" role="note"><strong>Importante:</strong> As sementes podem juntar e sedimentar partículas suspensas, mas coagulação, sedimentação e filtração não são desinfecção. A água potável precisa de um tratamento final validado segundo as regras locais. Não tente tratar com este método água que possa conter combustível, produtos industriais, pesticidas, metais pesados ou material radioactivo.</aside>
 
