@@ -48,7 +48,6 @@ readTime: 10
 related: ["valjanje-vune-pust"]
 ---
 
-
 <aside class="article-warning" role="note">
 <strong>Un fuseau est simple, mais reste un poids en rotation qui peut tomber.</strong> Gardez les pieds et les objets fragiles hors de sa zone de chute et cessez de l'utiliser si le crochet, la tige ou la fusaïole sont desserrés ou endommagés. Les cardes et peignes à laine peuvent avoir des dents acérées ; gardez la main de travail hors de leur trajectoire. Faites des pauses si l'étirage ou l'enroulement répétés sollicitent la main, le poignet ou l'épaule.
 </aside>
@@ -166,7 +165,7 @@ Ce ne sont pas simplement des moyens plus rapides d'obtenir le même produit. Le
 |---|---|---|
 | Le fil simple casse souvent aux endroits fins | Trop peu de fibre ou trop peu de torsion atteint la zone étirée la plus faible | Raccourcir l'étirage et laisser assez de torsion avant de charger le fil |
 | Le fil forme des tire-bouchons serrés lorsqu'il se détend | Beaucoup de torsion active reste dans le simple ou le retors | Détendre un court échantillon et vérifier le sens avant d'ajouter de la torsion |
-| Fil très irrégulier ou gros renflements | Alimentation ou étirage irréguliers | Ouvrir/pré-étirer la réserve et libérer de plus petites quantités répétables |
+| Fil très irrégulier ou gros renflements | Alimentation ou étirage irréguliers | Ouvrir ou pré-étirer la réserve et libérer de plus petites quantités répétables |
 | La fibre refuse soudain de s'étirer | La torsion a gagné la réserve non étirée | Pincer plus tôt, ouvrir la fibre derrière la pince, étirer puis seulement libérer la torsion |
 | Le fuseau s'arrête, oscille ou repart souvent en sens inverse | Mauvais lancement, chute trop longue, cop décentré ou fuseau trop chargé peuvent nuire à la rotation | Raccourcir la longueur de travail et vérifier l'enroulement sur la tige |
 | La jonction avec une nouvelle fibre se sépare | Chevauchement trop court ou torsion absente de la jonction | Augmenter le chevauchement lâche et laisser entrer la torsion avant de suspendre tout le poids du fuseau |
