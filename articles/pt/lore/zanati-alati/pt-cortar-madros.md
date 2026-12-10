@@ -44,7 +44,6 @@ readTime: 7
 related: []
 ---
 
-
 <aside class="article-warning" role="note">
 **O desbaste combina ferramentas de corte extremamente afiadas com madeira pesada que pode rolar, deslocar-se ou fender-se inesperadamente.** São possíveis lesões graves. Aprenda a técnica física com uma pessoa experiente, fixe a peça com meios adequados à madeira real, mantenha outras pessoas fora da zona de trabalho e pare após qualquer perda de controlo ou quando a fadiga reduzir a precisão. Este texto explica o ofício e as decisões por trás dele; não substitui formação prática com machado ou enxó, movimentação profissional de cargas nem a aprovação estrutural de uma viga destinada a um edifício.
 </aside>
@@ -59,7 +58,7 @@ Uma face desbastada regista portanto duas coisas ao mesmo tempo: a forma da árv
 
 ## A evidência direta chega à madeira de construção neolítica
 
-Poços excecionalmente preservados de povoações da cultura da cerâmica linear no leste da Alemanha fornecem evidência direta de carpintaria sofisticada de há mais de sete milénios. No poço de Altscherbitz, os carvalhos usados na construção principal foram abatidos em **5102 a.C.** As toras foram fendididas radial e tangencialmente para formar elementos estruturais, e marcas de ferramentas mostram o uso de enxós de pedra no corte e acabamento de superfícies. Outros poços do mesmo estudo pertencem igualmente ao Neolítico inicial do sexto milénio a.C.
+Poços excecionalmente preservados de povoações da cultura da cerâmica linear no leste da Alemanha fornecem evidência direta de carpintaria sofisticada de há mais de sete milénios. No poço de Altscherbitz, os carvalhos usados na construção principal foram abatidos em **5102 a.C.** As toras foram fendidas radial e tangencialmente para formar elementos estruturais, e marcas de ferramentas mostram o uso de enxós de pedra no corte e acabamento de superfícies. Outros poços do mesmo estudo pertencem igualmente ao Neolítico inicial do sexto milénio a.C.
 
 Esta evidência é invulgarmente precisa porque a madeira pôde ser datada por dendrocronologia. Ela **não demonstra** que pessoas no território da atual Alemanha inventaram o desbaste, nem que carpinteiros neolíticos usavam o método europeu posterior com machado largo. A madeira foi trabalhada muito antes e em muitos lugares, enquanto a sua preservação arqueológica é extremamente desigual. Por isso, estes poços fornecem um contexto datado conservador de evidência direta de madeira de construção trabalhada, não uma afirmação de invenção.
 
@@ -169,4 +168,4 @@ O seu valor não está em ser universalmente superior à serragem. É mais lento
 
 O desbaste manual é melhor entendido como conversão controlada, não como simples golpe de um machado grande numa tora. O ofício estabelece um objetivo dentro de uma peça irregular, remove desperdício respeitando esse limite, adapta-se a mudanças nas fibras e cria faces de referência fiáveis a partir das quais o resto da peça pode ser avaliado.
 
-Os poços neolíticos da Alemanha fornecem evidência excecionalmente precisa de elementos de construção sofisticados, fendididos e acabados com ferramentas de pedra por volta de 5100 a.C., mas representam um contexto documentado inicial, não uma afirmação sobre o lugar de invenção. A mesma cautela aplica-se à viga acabada: marcas de ferramentas dizem muito sobre fabrico, mas nem antiguidade nem qualidade artesanal provam aptidão estrutural. Num edifício, o ofício e a avaliação de engenharia continuam a ser necessidades distintas.
+Os poços neolíticos da Alemanha fornecem evidência excecionalmente precisa de elementos de construção sofisticados, fendidos e acabados com ferramentas de pedra por volta de 5100 a.C., mas representam um contexto documentado inicial, não uma afirmação sobre o lugar de invenção. A mesma cautela aplica-se à viga acabada: marcas de ferramentas dizem muito sobre fabrico, mas nem antiguidade nem qualidade artesanal provam aptidão estrutural. Num edifício, o ofício e a avaliação de engenharia continuam a ser necessidades distintas.
