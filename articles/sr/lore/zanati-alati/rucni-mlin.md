@@ -117,7 +117,7 @@ Rasporedite mali uzorak na tanjir ili podlogu kontrastne boje. Pogledajte da li 
 
 - celih ili skoro celih zrna;
 - uglavnom krupnog mliva ili mešavine veoma krupnih i vrlo sitnih čestica;
-- vidljivih kamenih zrnaca ili metalnih fragmenata;
+- vidljivih kamenih zrnaca ili metalnih komadića;
 - znakova prekomernog zagrevanja ili neobičnog mirisa na paljevinu;
 - naglih promena granulacije tokom istog prolaza.
 
@@ -125,11 +125,11 @@ Sito može da razdvoji frakcije ako recept traži ujednačeniji opseg čestica, 
 
 ### 7. Završite čišćenjem i pregledom puta zrna
 
-Posle mlevenja uklonite zaostalo mlivo na način primeren materijalu i uputstvu proizvođača ili izrađivača. Porozni kamen, drvo, metalni diskovi i kompozitne površine ne moraju imati isti način čišćenja; pravilo „operite sve vodom“ nije pouzdano.
+Posle mlevenja uklonite zaostalo mlivo na način primeren materijalu i uputstvu proizvođača ili izrađivača. Porozni kamen, drvo, metalni diskovi i kompozitne površine nemaju isti način čišćenja; pravilo „operite sve vodom“ nije pouzdano.
 
 Čuvajte mlin suv i povremeno pregledajte radne površine. Njihovo stanje je deo geometrije alata, a ne samo estetsko pitanje.
 
-<aside class="article-warning" role="note"><strong>Praktična granica bezbednosti:</strong> Učvrstite mlin pre okretanja, držite prste, široku odeću i kosu dalje od pokretnog sklopa i zaustavite mlin pre uklanjanja blokade. Ne nastavljajte ako se u mlivu pojave kameni ili metalni fragmenti. Ako se koristi za hranu, radne površine moraju biti od poznatih materijala pogodnih za kontakt sa hranom, a sveže samleveno brašno treba tretirati kao sirovu namirnicu, ne kao sterilan proizvod.</aside>
+<aside class="article-warning" role="note"><strong>Praktična granica bezbednosti:</strong> Učvrstite mlin pre okretanja, držite prste, široku odeću i kosu dalje od pokretnog sklopa i zaustavite mlin pre uklanjanja blokade. Ne nastavljajte ako se u mlivu pojave kameni ili metalni komadići. Ako se koristi za hranu, radne površine moraju biti od poznatih materijala pogodnih za kontakt sa hranom, a sveže samleveno brašno treba tretirati kao sirovu namirnicu, ne kao sterilan proizvod.</aside>
 
 ## Dijagnostika od simptoma unazad
 
@@ -148,11 +148,11 @@ Obrazac je isti: **nemojte većom silom prikrivati problem geometrije ili dotoka
 
 ## Tekstura površine je radna osobina, ne ukrasno klesanje
 
-Penn State eksperimentalni žrvanj je koristan upravo za ovu tačku, iako liveni beton ne treba predstavljati kao univerzalnu preporuku za kontakt sa hranom. Projekat navodi da žrvanj može raditi i bez urezanih žlebova, ali uz znatno veći napor; jednostavni žlebovi olakšavaju mlevenje [5]. Mills Archive takođe dokumentuje kasnije rotacione žrvnjeve čije su radne površine pikovane ili obrađivane, ponekad sa sistemom brazdi [4].
+Penn State eksperimentalni žrvanj je koristan upravo za ovu tačku, iako liveni beton ne treba predstavljati kao univerzalnu preporuku za kontakt sa hranom. Projekat navodi da žrvanj može raditi i bez urezanih žlebova, ali uz znatno veći napor; jednostavni žlebovi olakšavaju mlevenje [5]. Mills Archive takođe dokumentuje kasnije rotacione žrvnjeve čije su radne površine tačkasto nakucavane ili obrađivane, ponekad sa sistemom brazdi [4].
 
-Kod većih istorijskih mlinskih kamenova razvijenije brazde pomažu i kretanju materijala i održavanju radne površine. Mali ručni žrvanj ne mora da kopira šaru velikog pogonjenog mlinskog kamena da bi pokazao isti osnovni princip: **radna strana ima namerno oblikovano stanje površine**.
+Kod većih istorijskih mlinskih kamenova razvijenije brazde pomažu i kretanju materijala i održavanju radne površine. Mali ručni žrvanj ne mora da kopira šaru velikog mlinskog kamena na vodeni ili vetreni pogon da bi pokazao isti osnovni princip: **radna strana ima namerno oblikovano stanje površine**.
 
-Zato istrošen mlin može postati frustrirajući iako ništa očigledno nije puklo. Kako se istaknuti delovi glačaju, menja se sposobnost površine da zahvata zrno. Obrada ili zamena tada su pitanje održavanja konkretnog kamena i konstrukcije, a ne razlog da se ugrađena površina za hranu napada improvizovanim dletom.
+Zato istrošen mlin može postati frustrirajući iako ništa očigledno nije puklo. Kako se izbočeni delovi glačaju, menja se sposobnost površine da zahvata zrno. Obrada ili zamena tada su pitanje održavanja konkretnog kamena i konstrukcije, a ne razlog da se ugrađena površina za hranu napada improvizovanim dletom.
 
 ## Od sedlastog do rotacionog žrvnja: promena vrste pokreta
 
@@ -160,7 +160,7 @@ Najstariji dokaz razmatran ovde nije rotacioni ručni mlin. Na lokalitetu **Ohal
 
 Dokazi sa Ohalo II podržavaju zaokružen kontekst **oko 21.000. p. n. e.** za gornjopaleolitsko mlevenje žitarica. To nije datum izuma mlevenja niti dokaz da je rotacioni žrvanj tada postojao.
 
-Ta razlika je važna. Sedlasti i drugi povratni oblici mlevenja opstajali su hiljadama godina. Kasniji rotacioni žrvanj promenio je sam pokret: umesto da se ručni kamen stalno gura napred-nazad preko otvorene podloge, korisnik okreće gornji kamen iznad donjeg dok zrno ulazi između njih. Mills Archive smešta rotacione žrvnjeve u gvozdeno doba i opisuje kako je princip jednog kružnog kamena koji se okreće nad drugim postao osnova kasnijeg kamenog mlevenja [4].
+Ta razlika je važna. Sedlasti i drugi povratni oblici mlevenja opstajali su hiljadama godina. Kasniji rotacioni žrvanj promenio je sam pokret: umesto da se ručni kamen stalno gura napred-nazad preko otvorene podloge, korisnik okreće gornji kamen iznad donjeg dok zrno ulazi između njih. Mills Archive smešta rotacione žrvnjeve u gvozdeno doba i opisuje kako je princip jednog kružnog kamena koji se okreće nad drugim postao osnova kasnijeg mlevenja kamenim žrvnjevima [4].
 
 Istorija tehnologije zato nije prava linija od jednog „prvog mlina“. To je istorija različitih načina da se reši isti fizički problem: izlagati zrno ponovljenom, kontrolisanom lomljenju i trenju dok ne nastane željeno mlivo ili brašno.
 
@@ -168,11 +168,11 @@ Istorija tehnologije zato nije prava linija od jednog „prvog mlina“. To je i
 
 Ispravan ručni mlin ne mora da bude lak za okretanje. Mlevenje žita zahteva rad. Ali otpor treba da bude **predvidljiv**, alat stabilan, zrno treba stalno da prolazi kroz radni prostor, a proizvod da odgovara izabranom podešavanju bez stranih čestica.
 
-Najkorisnija provera završetka zato nije „okretao sam pet minuta“, već skup osobina materijala i alata:
+Najkorisnija provera završetka zato nije „okretao sam pet minuta“, već kombinovana provera materijala i alata:
 
 - zrno je dostiglo željeni opseg granulacije;
 - mlin je ostao poravnat i mehanički se ponašao normalno;
-- u turi nema vidljivih fragmenata alata;
+- u turi nema vidljivih komadića alata;
 - put zrna može da se očisti i ostavi u odgovarajućem stanju za čuvanje.
 
 Kada su ti uslovi ispunjeni, dalje mlevenje može samo da doda toplotu, napor i habanje. Zanatska veština je u tome da se stane kada je materijal dobar — ne da se kamenovi nateraju da rade što teže.
