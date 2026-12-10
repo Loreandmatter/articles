@@ -54,7 +54,6 @@ readTime: 10
 
 <aside class="article-warning" role="note"><strong>Heißes Wachs und offene Flamme sind zwei verschiedene Gefahren.</strong> Flüssiges Bienenwachs kann schwere Verbrennungen verursachen; die fertige Kerze ist eine Zündquelle. Schmelzen Sie Wachs mit kontrollierter indirekter Wärme in geeignetem Gerät und niemals direkt über einer offenen Flamme. Beim Brennen gehört die Kerze in einen stabilen, nicht brennbaren Halter, mindestens 30 cm von brennbaren Gegenständen entfernt; löschen Sie sie beim Verlassen des Raums oder vor dem Schlafen [9].</aside>
 
-
 Eine Bienenwachskerze wirkt einfach, weil fast ihre gesamte Technik in zwei Komponenten steckt: **Brennstoff und Docht**. Wachs muss an der Flamme schmelzen, als Flüssigkeit im Docht aufsteigen, verdampfen und in einer Rate verbrennen, die zur Geometrie der Kerze passt. Ist dieses Gleichgewicht gestört, können schwache Flamme, Rauch, starkes Tropfen, Tunneln oder eine übergroße Flamme entstehen.
 
 Im Mittelpunkt steht deshalb die klassische **handgetauchte Bienenwachskerze**. Talg-, Paraffin-, Soja-, Säulen- und Behälterkerzen gehören zur selben Produktfamilie, verhalten sich aber nicht identisch und dürfen Dochtwahl oder Testergebnis einer Bienenwachskerze nicht ungeprüft übernehmen.
@@ -71,33 +70,59 @@ Auch rohe Wabe ist nicht automatisch Kerzenwachs. Honig, Propolis, Pollen, Staub
 
 Der feste Kerzenkörper ist das Brennstoffreservoir. Die Flammenwärme schmilzt einen kleinen Pool um den Docht; die Flüssigkeit steigt durch **Kapillarwirkung** im Docht auf, verdampft nahe der heißen Spitze und erst der Dampf verbrennt [6].
 
+Wegen dieser Rückkopplung ist der Docht weit mehr als eine Schnur:
+
 **Flammenwärme → flüssiges Wachs → Kapillarfluss → Verdampfung → Verbrennung → neue Wärme**
 
-Darum ist der Docht weit mehr als eine Schnur. Führt er zu viel Brennstoff, steigt die Brennrate; führt er zu wenig, kann die Flamme schwach werden oder der Schmelzpool unzureichend bleiben. Versuche mit Bienenwachs, Paraffin und Sojawachs zeigen, dass Docht und Brennstoff die Brennrate und den Schmelzpool deutlich beeinflussen [7].
+Das Verhältnis muss im Gleichgewicht bleiben. Führt der Docht zu viel Brennstoff, steigt die Brennrate; führt er zu wenig, kann die Flamme schwach werden oder der Schmelzpool unzureichend bleiben. Versuche mit Bienenwachs, Paraffin und Sojawachs zeigen, dass Docht und Brennstoff die Brennrate und den Schmelzpool deutlich beeinflussen [7].
 
 ## Warum es keine universelle Dochtgröße gibt
 
 Dochtkonstruktion, freie Dochtlänge, Kerzendurchmesser, Wachs und Zusätze bilden ein System. Auch FAO hält fest, dass Dochtstärke und Kerzendurchmesser aufeinander abgestimmt werden müssen und das genaue Verhältnis praktisch ermittelt wird [4].
 
-Dokumentieren Sie für jeden Versuch Wachspartie, konkreten Docht, Enddurchmesser, freie Dochtlänge, eventuelle Zusätze und vorgesehenen Halter. Ein erfolgreicher Test gilt nur für diese Kombination. Ein anderer Docht, eine neue Wachspartie, Duft, Farbe oder ein anderer Durchmesser bedeutet einen neuen Entwurf.
+Dokumentieren Sie für einen reproduzierbaren Versuch mindestens:
+
+| Variable | Warum sie wichtig ist |
+|---|---|
+| Wachsquelle oder Partie | Echtes Bienenwachs schwankt natürlich; Verunreinigungen verändern das Brennverhalten. |
+| Dochttyp und -konstruktion | Unterschiedliche Flechtung und Faserstruktur fördern und verbrauchen Brennstoff verschieden. |
+| Fertiger Kerzendurchmesser | Der Durchmesser verändert die verfügbare Wachsmenge und die Geometrie des Schmelzpools. |
+| Freie Dochtlänge | Sie beeinflusst das Flammenverhalten und muss während des Tests kontrolliert bleiben. |
+| Zusätze | Farbe, Duft oder Wachsmischungen schaffen ein neues Brennstoffsystem und erfordern einen neuen Test. |
+| Halter und Umgebung | Neigung, Zugluft und nahe Wärmequellen beeinflussen das Verhalten der Flamme. |
+
+Ein erfolgreicher Brenntest gilt nur für diese geprüfte Kombination. Ein anderer Docht, eine neue Wachspartie, Duft, Farbe oder ein anderer Durchmesser bedeutet einen neuen Entwurf.
 
 ## Dokumentierter historischer Kontext statt Erfindungslegende
 
 Alte Kulturen nutzten Fett, Öl, Binsen, Fackeln und Lampen. Daraus folgt jedoch kein einziges Erfindungsdatum für die Wachskerze. Materialnachweis und Nachweis einer Kerze als Lichtobjekt müssen getrennt bleiben.
 
-Plinius der Ältere beschreibt im 1. Jahrhundert n. Chr. das Waschen, Schmelzen, Abseihen und Verfeinern von Bienenwachs in der römischen Welt [2]. Noch direkter nennt Martial in Buch XIV seiner um 84–85 n. Chr. veröffentlichten *Epigramme* einen **Cereus**, einen Wachstaper, ausdrücklich als Licht für die Nacht [1]. Das späte 1. Jahrhundert im römischen Italien ist daher ein konservativer, direkt dokumentierter Kontext — kein Anspruch auf Erfindung oder kulturelles Eigentum.
+Plinius der Ältere beschreibt im 1. Jahrhundert n. Chr. das Waschen, Schmelzen, Abseihen und Verfeinern von Bienenwachs in der römischen Welt [2]. Noch direkter nennt Martial in Buch XIV seiner um 84–85 n. Chr. veröffentlichten *Epigramme* einen **Cereus**, einen Wachstaper, ausdrücklich als Licht für die Nacht [1]. Das späte 1. Jahrhundert im römischen Italien bietet daher einen konservativen, direkt dokumentierten Kontext für eine Wachskerze als Lichtobjekt.
+
+Dies ist **keine** Erfindungsbehauptung. Beleuchtung mit Docht ist älter, die Nutzung von Bienenwachs ist älter, und Wachskerzentraditionen entwickelten sich später in vielen Regionen unabhängig weiter — das Datum markiert lediglich einen klaren überlieferten Schriftbeleg.
 
 ## Handgetauchte Bienenwachskerze: Arbeitsablauf
 
+Ziel ist nicht das Kopieren eines einzigen antiken Rezepts, sondern eine kleine, dokumentierte Versuchskerze, an der Wachsreinheit, Dochtlage und schichtweiser Aufbau prüfbar sind.
+
 1. **Wachs bestimmen und reinigen.** Verwenden Sie Bienenwachs bekannter Herkunft. Entfernen und filtern Sie sichtbare Verunreinigungen. Wachs mit unbekannten Zusätzen, Wasser oder deutlicher Kontamination ist kein kontrollierter Kerzenbrennstoff [3][4].
+
 2. **Einen Versuch definieren.** Wachspartie, Docht, Zielgestalt und ungefähren Enddurchmesser notieren. Klein anfangen und Variablen nicht vermischen.
+
 3. **Docht gerade und mittig vorbereiten.** Kerzendocht verwenden, der als Ausgangspunkt zum Brennstoff und Zielmaß passt. FAO beschreibt bei bestimmten Techniken auch das Vortränken mit Wachs und gerades Abkühlen unter Spannung [4].
+
 4. **Indirekt und kontrolliert erhitzen.** Wasserbad/Doppelgefäß oder einen geeigneten Wachsschmelzer verwenden. Wachs nicht direkt über einer Flamme erhitzen [4].
+
 5. **Sanft schmelzen, nicht einer magischen Zahl folgen.** FAO nennt etwa 65 °C als Beispiel für das traditionelle Tauchen [4]; reales Bienenwachs besitzt jedoch einen Bereich und frühere thermische Übergänge [3][5]. Entscheidend ist gleichmäßig flüssiges Wachs ohne Rauch, Versengen oder instabile Erwärmung.
+
 6. **Durch wiederholtes Tauchen aufbauen.** Den geraden Docht eintauchen, gleichmäßig herausziehen, die neue Schicht anziehen lassen und wiederholen. Jede Runde soll nur eine dünne Schicht ergänzen. Tauch-/Ziehtechnik und Abkühlung zwischen den Schichten beeinflussen die Oberfläche [4].
+
 7. **Form und Symmetrie kontrollieren.** Ausbuchtungen, Fremdkörper, starke Wellen und einen schiefen Fuß früh erkennen. Eine außen erstarrte Schicht ist thermisch nicht automatisch vollständig kalt [5].
+
 8. **Fertigstellen, vollständig abkühlen und kennzeichnen.** Senkrecht und stabil erstarren lassen, den Fuß für den vorgesehenen Halter anpassen und Wachspartie sowie Docht dokumentieren. Nicht nur aus Zeitgründen im Kühl- oder Gefrierschrank schockkühlen.
+
 9. **Beaufsichtigten Brenntest durchführen.** Im vorgesehenen Halter auf freier, nicht brennbarer Fläche prüfen. Flamme, sichtbaren Rauch, Tropfen, Tunneln, Docht und Standfestigkeit beobachten.
+
 10. **Instabile Ergebnisse verwerfen.** Dauerrauch, ungewöhnlich große oder erratische Flamme, wiederholtes Erlöschen, stark einseitiges Schmelzen, Dochtverlust oder unsicherer Stand sind Abbruchkriterien. Löschen, vollständig abkühlen und erst nach einer dokumentierten Änderung erneut testen.
 
 ## Grenzen des Brenntests
@@ -117,6 +142,8 @@ Für vermarktete Produkte kommen weitere Anforderungen hinzu. Die US-CPSC listet
 ## Brandschutz gehört zum Entwurf
 
 NFPA empfiehlt mindestens 30 cm Abstand zu brennbaren Materialien, einen stabilen Halter auf freier Fläche und das Löschen vor dem Verlassen des Raums oder Schlafen [9]. Kerzen nicht bei medizinischer Sauerstoffanwendung verwenden; bei Stromausfall batteriebetriebene Beleuchtung statt Kerzen einsetzen [9].
+
+Die sicherste Kerze ist nicht die mit dem traditionellsten Wachs, sondern diejenige, deren Materialien bekannt sind, deren Docht und Geometrie zusammen getestet wurden, die in einem stabilen Halter steht und deren Flamme aktiv beaufsichtigt bleibt.
 
 ## Fazit
 
