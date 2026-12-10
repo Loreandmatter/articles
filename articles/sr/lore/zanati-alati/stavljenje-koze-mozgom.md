@@ -46,7 +46,6 @@ readTime: 10
 related: ["biljno-javljanje-koze"]
 ---
 
-
 Koža može biti potpuno natopljena emulzijom mozga, a da se ipak osuši tvrda. To je najvažnija stvar za razumevanje ovog zanata: emulzija podmazuje mrežu vlakana, ali mekoća nastaje tek kada je koža dobro pripremljena i kada se vlakna **neprestano pomeraju sve dok koža nije potpuno suva**. Ako se neki deo umiri i osuši dok je još neobrađen, može da se stvrdne nazad ka sirovoj koži.
 
 Naziv „štavljenje mozgom“ zato skriva koliko je postupak fizički. Struganje, ceđenje, razvlačenje, lomljenje vlakana preko užeta ili oslonca i dimljenje jednako su važni kao i sama emulzija.
@@ -59,7 +58,7 @@ Kod obrade bez dlake cilj je obično *buckskin*: meka, porozna i tekstilno savit
 
 Uprkos nazivu, ovo nije ista hemija kao kod biljnog štavljenja. Biljno štavljenje koristi tanine iz biljaka da stabilizuje kolagen i uglavnom daje gušću i čvršću kožu. Kod kože obrađene mozgom ključni su lipidna obrada, razdvajanje vlakana i, u mnogim tradicijama, završetak dimom. Ta dva materijala ne ponašaju se isto i nisu međusobno zamenjiva.
 
-Postoje i kože obrađene mozgom sa ostavljenom dlakom. Smithsonianov eksperiment obuhvata i hair-on i hair-off varijante, a praktični izvori za njih koriste različitu pripremu. Odluka se zato donosi rano: za klasični buckskin bez dlake treba omogućiti pristup dermalnim vlaknima sa spoljne strane, uz temeljno uklanjanje mesa i masnoće sa unutrašnje.
+Postoje i kože obrađene mozgom sa ostavljenom dlakom. Smithsonianov eksperiment obuhvata i varijante sa dlakom i bez dlake, a praktični izvori za njih koriste različitu pripremu. Odluka se zato donosi rano: za klasični buckskin bez dlake treba omogućiti pristup dermalnim vlaknima sa spoljne strane, uz temeljno uklanjanje mesa i masnoće sa unutrašnje.
 
 ## Počnite od kože, ne od mozga
 
@@ -67,7 +66,7 @@ Kvalitet završnog materijala u velikoj meri se odlučuje pre nego što emulzija
 
 1. **Sačuvajte i očistite kožu.** Sa mesne strane uklonite preostalo meso, masnoću i labavo tkivo. Sveža koža koja ne može odmah da se obrađuje mora biti pravilno sačuvana; Alaska Department of Fish and Game u svom postupku koristi zamrzavanje između faza i naglašava da neobrađena koža može da se pokvari.
 2. **Odlučite da li dlaka ostaje.** Za buckskin bez dlake uklanjaju se dlaka i epidermalni, odnosno zrnasti sloj. Ako veći deo tog sloja ostane, može da spreči ravnomerno prodiranje emulzije i kasnije ostane kao tvrda zona.
-3. **Izaberite način struganja.** Kod *wet-scrape* postupka dlaka i površinski sloj uklanjaju se dok je koža mokra. Kod *dry-scrape* postupka radi se na koži koja je zategnuta i osušena na ramu. Velike kože često kombinuju oba pristupa.
+3. **Izaberite način struganja.** Kod mokrog struganja (*wet-scrape*) dlaka i površinski sloj uklanjaju se dok je koža mokra. Kod suvog struganja (*dry-scrape*) radi se na koži koja je zategnuta i osušena na ramu. Velike kože često kombinuju oba pristupa.
 4. **Izjednačite teške zone bez preteranog stanjivanja.** Vrat, leđa i zadnji deo mogu biti deblji od trbuha i bokova. Cilj struganja je otvaranje dermalne površine, ne savršeno jednolična boja po cenu probijanja tankih delova.
 
 Dobar znak pripreme vidi se i pod prstima. Aljaški izvor opisuje pravilno suvo struganu površinu kao hrapaviju, nalik antilopu. U eksperimentu UW-La Crosse grube, zrnaste zone sa zaostalim epidermisom bile su upravo mesta koja su najčešće ostajala tvrda i posle obrade.
@@ -94,7 +93,7 @@ Tvrda koža ne znači automatski „premalo mozga“. Eksperimentalni izvori mno
 
 **Zaostali epidermis može da blokira prodor.** U poređenju UW-La Crosse tvrde zone su se grupisale tamo gde je ostao zrnasti sloj, naročito na leđima, vratu i zadnjem delu. Dodatna emulzija ne rešava dobro površinski sloj koji sprečava da lipidi stignu do vlakana ispod njega.
 
-**Neki deo može da se osuši pre nego što je dovoljno razrađen.** Praktični opis iz Aljaske je po tom pitanju nedvosmislen: čak i dobro natopljena koža može ponovo da očvrsne kao rawhide ako se deo osuši bez stalnog razvlačenja i rada. Zato koža može delovati odlično dok je još vlažna, a razočarati tek kada se sasvim osuši.
+**Neki deo može da se osuši pre nego što je dovoljno razrađen.** Praktični opis iz Aljaske je po tom pitanju nedvosmislen: čak i dobro natopljena koža može ponovo da očvrsne kao sirova koža (*rawhide*) ako se deo osuši bez stalnog razvlačenja i rada. Zato koža može delovati odlično dok je još vlažna, a razočarati tek kada se sasvim osuši.
 
 To daje razuman redosled za traženje greške: prvo proveriti da li je koža ravnomerno pripremljena, zatim da li je svaki deo ostao u pokretu kroz završno sušenje. Tek posle toga ima smisla sumnjati u samu emulziju.
 
