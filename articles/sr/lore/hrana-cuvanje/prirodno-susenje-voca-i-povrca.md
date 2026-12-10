@@ -37,6 +37,11 @@ dateCreated: "2026-06-07T00:00:00.000Z"
 dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 9
+video:
+  youtubeId: "hrsKwoBxz1M"
+  title: "Kako se grožđe suši na čokotu u Kaliforniji"
+  description: "California Grown prikazuje proizvodnju suvog grožđa i poredi sušenje na papirnim podlogama sa sušenjem na čokotu. Snimak daje primer iz vinograda. U članku su objašnjeni uslovi za kućno sušenje na vazduhu i provera osušenosti plodova."
+  url: "https://www.youtube.com/watch?v=hrsKwoBxz1M"
 ---
 
 
