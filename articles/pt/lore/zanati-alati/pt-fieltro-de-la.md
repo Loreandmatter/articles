@@ -18,7 +18,7 @@ originDisplay: "Altai oriental, atual Rússia · têxteis e objetos de feltro de
 originCanonical: true
 tags: ["ofícios", "ferramentas", "métodos tradicionais", "lã", "têxteis", "feltragem", "história"]
 coverImage: "/images/pt/lore/zanati-alati/pt-fieltro-de-la/cover.webp"
-coverImageAlt: "Feltragem tradicional de lá — feltro húmido de fibras de lá"
+coverImageAlt: "Feltragem tradicional de lã — feltro húmido de fibras de lã"
 gallery: []
 related: ["vuna-predenje-filc"]
 sources:
@@ -48,7 +48,6 @@ featured: false
 readTime: 12
 ---
 
-
 A feltragem húmida transforma fibras soltas de lã diretamente num têxtil não tecido. Não é preciso fiar primeiro nem começar com tecido já construído. As fibras são dispostas de forma controlada, humedecidas e trabalhadas com pressão e movimento progressivamente maiores até a massa solta se tornar uma folha coerente e mais densa.
 
 Sob a palavra *feltragem* misturam-se frequentemente três processos diferentes. **A feltragem húmida direta** começa com fibras soltas. **A pisoagem ou fulling** encolhe e consolida de forma controlada um têxtil de lã já tecido ou tricotado. **A feltragem com agulha** usa agulhas farpadas para emaranhar mecanicamente as fibras e tem uma história de ferramentas diferente. Aqui o foco é a feltragem húmida direta, porque o material dá sinais claros: movimento das fibras, coesão da folha, encolhimento e densidade das bordas indicam o passo seguinte.
@@ -72,7 +71,7 @@ O sabão ajuda, mas não é cola. Numa pequena prática manual facilita a distri
 | Processo | Material inicial | Ação principal | Resultado típico |
 |---|---|---|---|
 | **Feltragem húmida direta** | Lã solta capaz de feltar | Água, pressão progressiva, fricção e enrolamento | Nova folha não tecida ou objeto formado |
-| **Pisoagem / fulling** | Têxtil de lã já tecido ou tricotado | Ação mecânica húmida e encolhimento controlados | Tecido mais denso e consolidado |
+| **Pisoagem (*fulling*)** | Têxtil de lã já tecido ou tricotado | Ação mecânica húmida e encolhimento controlados | Tecido mais denso e consolidado |
 | **Feltragem com agulha** | Lã solta ou lã aplicada sobre uma base | Penetrações repetidas com agulhas farpadas | Formas tridimensionais, pormenores ou decoração superficial |
 
 A distinção é prática. Uma receita de pisoagem pressupõe que fio e estrutura têxtil já existem. Um tutorial de feltragem com agulha pressupõe ferramentas especializadas e muito afiadas. Nenhum substitui a aprendizagem do momento em que lã solta molhada começa a sustentar-se como uma única folha.
@@ -95,7 +94,7 @@ Antes de gastar muita lã desconhecida, faça um pequeno teste. Se uma lã não 
 
 | Fibra inicial | O que esperar |
 |---|---|
-| Lã cardada / mecha conhecida por feltar | Melhor referência para aprender o processo |
+| Lã cardada ou mecha conhecida por feltar | Melhor referência para aprender o processo |
 | Lã muito fina | Pode dar superfície suave e compacta; continua a exigir disposição uniforme |
 | Lã mais grossa | Costuma produzir textura mais marcada e toque mais firme |
 | Lã superwash ou antiencolhimento | Foi deliberadamente preparada para resistir ao encolhimento pretendido aqui |
@@ -177,7 +176,7 @@ Coloque a peça plana, alinhe-a ou ajuste as bordas conforme necessário e deixe
 | Problema | Causa provável | Correção útil |
 |---|---|---|
 | **As fibras deslocam-se e surgem buracos na primeira molhagem** | Água livre em excesso ou movimento lateral demasiado cedo | Reponha tufos finos nas zonas fracas, pressione verticalmente e reduza a agitação inicial |
-| **A lã fica solta e não forma folha** | Lã superwash/antiencolhimento, mistura inadequada, pouca humidade ou ação mecânica insuficiente | Compare com lã conhecida por feltar antes de alterar todas as restantes variáveis |
+| **A lã fica solta e não forma folha** | Lã superwash ou antiencolhimento, mistura inadequada, pouca humidade ou ação mecânica insuficiente | Compare com lã conhecida por feltar antes de alterar todas as restantes variáveis |
 | **As bordas ficam finas ou onduladas** | Disposição seca desigual ou trabalho repetido numa única direção | Corrija as bordas enquanto ainda é pré-feltro e rode regularmente a peça |
 | **O centro está denso e as bordas soltas** | Pressão concentrada no centro | Trabalhe deliberadamente o perímetro e deixe de sobretrabalhar o centro |
 | **A amostra encolhe muito mais numa direção** | Enrolamento ou fricção com viés direcional | Rode aproximadamente 90° entre ciclos e meça ambos os eixos |
