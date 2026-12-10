@@ -29,8 +29,6 @@ sources:
     url: "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-iron.html"
   - title: "Historic England — Webinar on the Conservation of Architectural Metalwork, Part 1"
     url: "https://historicengland.org.uk/education/training-skills/training/webinars/recordings/webinar-on-conservation-of-architectural-metalwork-part-1/"
-  - title: "Historic England — Practical Building Conservation: Glass and Glazing"
-    url: "https://historicengland.org.uk/images-books/publications/glass-glazing-conservation/glass-marketing-spreads/"
   - title: "Health Canada — Consumer Chemicals and Containers Regulations Reference Manual"
     url: "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/reference-manual-consumer-chemicals-containers-regulations/updates.html"
 language: "pt"
@@ -45,9 +43,6 @@ featured: false
 readTime: 10
 related: ["laneno-ulje-platno-oilcloth"]
 ---
-
-
-
 
 <aside class="article-warning" role="note">
 **Resíduos embebidos em óleo secativo representam um risco real de incêndio.** O óleo de linhaça endurece por oxidação e essa reação liberta calor. Uma película fina sobre metal consegue dissipá-lo, enquanto um pano oleado amarrotado ou empilhado pode retê-lo e autoaquecer. Nunca deixe panos oleados amarrotados ou acumulados. Mantenha o trabalho afastado de fontes de ignição e siga o rótulo do produto e as instruções locais de segurança contra incêndios para manuseamento e eliminação. Não aqueça acabamentos desconhecidos nem improvise misturas de solventes a partir destas indicações.
@@ -168,7 +163,7 @@ Excesso de material, condições de cura fracas ou produto inadequado são causa
 
 ### A cera parece pálida, turva ou manchada
 
-O CCI indica isto como sinal direto de excesso de cera. Pola e retire o excesso em vez de aplicar outra camada.
+O CCI indica isto como sinal direto de excesso de cera. Lustre e retire o excesso em vez de aplicar outra camada.
 
 ### A ferrugem volta a aparecer através do acabamento
 
@@ -194,7 +189,7 @@ Por isso, os panos oleados fazem parte do processo. Não deixe que se acumulem e
 
 ## Contexto histórico sem mito de invenção
 
-Não existe data ou lugar sustentado por fontes onde se possa afirmar que uma mistura antirrugem de cera e óleo de linhaça foi «inventada». A evidência útil é mais ampla.
+Não existe data ou lugar sustentado por fontes onde se possa afirmar que uma mistura antiferrugem de cera e óleo de linhaça foi «inventada». A evidência útil é mais ampla.
 
 Na Grã-Bretanha, documentação do século XIX coloca firmemente o óleo de linhaça na prática estabelecida de revestimentos. Historic England indica que tintas usadas frequentemente para proteger ferro se baseavam em pigmento de branco de chumbo em óleo de linhaça e regista o tratamento de ferro fundido com óleo de linhaça quente no século XIX e início do XX. Isso apoia um **contexto britânico documentado de proteção de metal**, não a afirmação de que a Grã-Bretanha originou todo acabamento de cera, óleo ou ferraria.
 
