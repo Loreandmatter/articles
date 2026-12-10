@@ -43,6 +43,11 @@ dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-26T00:00:00.000Z"
 featured: false
 readTime: 10
+video:
+  youtubeId: "I5mcT942dcw"
+  title: "Wäsche vor der Waschmaschine – Aschenlauge und Waschhäuser"
+  description: "Der italienischsprachige Überblick behandelt ab etwa 3:02 Aschenlauge und ordnet sie in die Geschichte der Handwäsche und der Waschhäuser ein. Die Filtration durch ein Tuch im Nürnberger Manuskript erläutert der Artikel. Das Video dient der historischen Einordnung."
+  url: "https://www.youtube.com/watch?v=I5mcT942dcw"
 ---
 
 <aside class="article-warning" role="note"><strong>Historisches Verfahren, kein modernes Rezept für Aschenlauge:</strong> Ausgelaugte Holzasche ergibt eine Flüssigkeit mit variabler Zusammensetzung und Alkalität. Das Sieben durch Stoff entfernt schwebende Asche und Körner, macht die gelösten Alkalien aber nicht zu einem gemessenen oder textilsicheren Waschmittel. Für normale Kleidung Pflegeetikett beachten und ein gekennzeichnetes Waschmittel verwenden. Unbekannte Aschenlauge nicht an Haut, Wolle, Seide, gefärbten, wertvollen oder historischen Textilien ausprobieren.
