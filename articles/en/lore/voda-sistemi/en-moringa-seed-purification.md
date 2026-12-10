@@ -49,6 +49,11 @@ dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
 related: []
+video:
+  youtubeId: "V2WXA4kKUNg"
+  title: "How particles clump and settle in a water treatment plant"
+  description: "From about 0:18, Denver Water shows coagulation, flocculation and settling in a municipal plant, then shows filtration and disinfection as separate stages. The clip illustrates the principle of getting suspended particles to clump. The plant uses other coagulants, and moringa alone does not make water safe to drink."
+  url: "https://www.youtube.com/watch?v=V2WXA4kKUNg"
 ---
 <aside class="article-warning" role="note"><strong>Important:</strong> Moringa seeds may help suspended particles clump and settle, but coagulation, settling, and subsequent filtration are not disinfection and do not make water safe to drink. Drinking water needs a verified final treatment appropriate to local guidance. Do not try to rescue water suspected of containing fuel, industrial chemicals, pesticides, heavy metals, or radioactive material with this method.</aside>
 
