@@ -19,6 +19,7 @@ originCanonical: true
 tags: ["crafts", "tools", "traditional methods", "hygiene", "history", "brain tanning"]
 coverImage: "/images/en/lore/zanati-alati/en-brain-tanning-leather/cover.webp"
 coverImageAlt: "Hands stretching and shaping a wet hide over a wooden beam"
+gallery: []
 language: "en"
 dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-15T00:00:00.000Z"
@@ -44,7 +45,6 @@ sources:
   - title: "CDC - About Chronic Wasting Disease (CWD)"
     url: "https://www.cdc.gov/chronic-wasting/about/index.html"
 ---
-
 
 A dressed hide can be soaked with plenty of brain emulsion and still dry stiff. That is the central lesson of brain tanning: the dressing lubricates the fibre network, but softness is created by **preparing the hide well and keeping those fibres moving until the hide is completely dry**. If a patch is allowed to set while damp, it can harden back toward rawhide.
 
