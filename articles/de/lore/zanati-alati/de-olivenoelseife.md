@@ -50,7 +50,6 @@ featured: false
 readTime: 10
 ---
 
-
 <aside class="article-warning" role="note"><strong>Seifenherstellung mit Natriumhydroxid ist Arbeit mit einer ätzenden Chemikalie.</strong> Natriumhydroxid kann schwere Haut- und Augenverätzungen verursachen und setzt beim Lösen in Wasser beträchtliche Wärme frei. Verwenden Sie eine für die tatsächlichen Öle und die konkrete Lauge berechnete Formulierung, geeigneten Augen-, Hand- und Hautschutz, Lüftung und kompatible Geräte; halten Sie Kinder, Haustiere und Lebensmittel vom Arbeitsbereich fern. Improvisieren Sie kein Laugenverhältnis, verwenden Sie kein Aluminium und nehmen Sie nicht an, dass längere Reifezeit eine grundsätzlich falsch berechnete Charge reparieren kann. Bei Haut- oder Augenkontakt sofort mit reichlich Wasser spülen und bei erheblicher Exposition die Hinweise einer Giftnotrufzentrale oder medizinische Hilfe befolgen; versuchen Sie nicht, Lauge auf dem Körper mit Essig oder einer anderen Säure zu neutralisieren.</aside>
 
 Olivenölseife lässt sich am besten als **Materialtradition innerhalb des größeren Handwerks der Seifenherstellung** verstehen. Olivenöl liefert die Fettphase; eine Lauge wandelt seine Triglyceride in Fettsäuresalze — Seife — und Glycerin um. Die allgemeine Berechnung und Prozesskontrolle gehören zur Seifenherstellung insgesamt. Hier geht es darum, wie sich ein olivenölreicher Riegel verhält, wie ältere mediterrane Olivenölseifen-Traditionen zum späteren Kastilien-Namen stehen und wie man das Ergebnis ohne folkloristische Abkürzungen beurteilt.
@@ -94,7 +93,7 @@ Für einen festen Olivenölriegel sollte die Chargendokumentation mindestens ent
 - Zusätze, Form und geplante Chargengröße;
 - den vorgesehenen Plan für Entformen, Schneiden und Reifen.
 
-Der separate Artikel **Soap from Scratch** behandelt den allgemeinen Kaltprozess ausführlich. Hier liegt der Schwerpunkt auf den Kontrollpunkten, wenn Olivenöl der bestimmende Rohstoff ist.
+Der separate Artikel **Seife von Grund auf** behandelt den allgemeinen Kaltprozess ausführlich. Hier liegt der Schwerpunkt auf den Kontrollpunkten, wenn Olivenöl der bestimmende Rohstoff ist.
 
 ## Repräsentativer Ablauf für einen olivenölreichen Riegel
 
@@ -154,9 +153,9 @@ Für eine normale Lebensdauer des Riegels sollte er zwischen den Anwendungen abt
 
 Olivenölseife gehört zu einem größeren Materialsystem:
 
-- **Soap from Scratch** behandelt den allgemeinen kontrollierten Kaltprozess und Chargenprotokolle.
-- **Tallow Soap** behandelt das Auslassen tierischer Fette und den Beitrag von Talg als Rohstoff.
-- **Wood-Ash Lye** erklärt, warum historische Aschelauge ein variables alkalisches Material ist und nicht mit einem standardisierten modernen Hydroxid gleichgesetzt werden kann.
+- **Seife von Grund auf** behandelt den allgemeinen kontrollierten Kaltprozess und Chargenprotokolle.
+- **Talgseife** behandelt das Auslassen tierischer Fette und den Beitrag von Talg als Rohstoff.
+- **Holzaschenlauge** erklärt, warum historische Aschelauge ein variables alkalisches Material ist und nicht mit einem standardisierten modernen Hydroxid gleichgesetzt werden kann.
 
 Diese Grenzen machen das Handwerk verständlicher. Olivenöl erklärt Rohstoff und charakteristische Reife-/Schaumeigenschaften; der allgemeine Seifenartikel erklärt den übertragbaren Prozess.
 
