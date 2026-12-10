@@ -58,6 +58,11 @@ featured: false
 readTime: 13
 related: ["spori-pescani-filter", "keramic-filter-voda"]
 howToHeading: "Set up a non-potable sand-and-carbon trial"
+video:
+  youtubeId: "Yv2lfSaeirw"
+  title: "How a municipal plant uses granular activated carbon"
+  description: "Cape Fear Public Utility Authority explains how it uses granular activated carbon at the Sweeney plant to reduce selected PFAS. This is an example of adsorption in a monitored treatment system. Its performance cannot be transferred to the homemade sand-and-charcoal filter in the article."
+  url: "https://www.youtube.com/watch?v=Yv2lfSaeirw"
 ---
 
 <aside class="article-warning" role="note"><strong>Demonstration only:</strong> do not drink the water from this bottle filter or use it to prepare food. It demonstrates filtration; it does not establish microbial or chemical safety.</aside>
