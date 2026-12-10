@@ -44,7 +44,6 @@ readTime: 9
 related: []
 ---
 
-
 <aside class="article-warning" role="note">
 **Hewing combines extremely sharp edge tools with heavy timber that can roll, shift or split unexpectedly.** Serious injury is possible. Learn the physical technique from an experienced practitioner, secure the work with equipment appropriate to the actual timber, keep other people outside the work zone, and stop after any loss of control or when fatigue reduces accuracy. The explanation below covers the craft and the decisions behind it; it is not a substitute for hands-on axe or adze training, professional rigging, or structural approval of a beam used in a building.
 </aside>
