@@ -49,6 +49,11 @@ dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
 related: []
+video:
+  youtubeId: "V2WXA4kKUNg"
+  title: "Cómo se agrupan y sedimentan las partículas al tratar el agua"
+  description: "Desde aproximadamente 0:18, Denver Water muestra la coagulación, la floculación y la sedimentación en una planta municipal. Después presenta la filtración y la desinfección como etapas distintas. El vídeo ilustra por qué sedimentan mejor las partículas cuando se agrupan. La planta usa otros coagulantes y la moringa por sí sola no potabiliza el agua."
+  url: "https://www.youtube.com/watch?v=V2WXA4kKUNg"
 ---
 <aside class="article-warning" role="note"><strong>Importante:</strong> Las semillas pueden agrupar y sedimentar partículas suspendidas, pero la coagulación, la sedimentación y la filtración no desinfectan. El agua potable necesita un tratamiento final validado según las normas locales. No intente tratar con este método agua que pueda contener combustible, productos industriales, pesticidas, metales pesados o material radiactivo.</aside>
 
