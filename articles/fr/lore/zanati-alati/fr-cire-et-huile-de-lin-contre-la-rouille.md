@@ -29,8 +29,6 @@ sources:
     url: "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-iron.html"
   - title: "Historic England — Webinar on the Conservation of Architectural Metalwork, Part 1"
     url: "https://historicengland.org.uk/education/training-skills/training/webinars/recordings/webinar-on-conservation-of-architectural-metalwork-part-1/"
-  - title: "Historic England — Practical Building Conservation: Glass and Glazing"
-    url: "https://historicengland.org.uk/images-books/publications/glass-glazing-conservation/glass-marketing-spreads/"
   - title: "Health Canada — Consumer Chemicals and Containers Regulations Reference Manual"
     url: "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/reference-manual-consumer-chemicals-containers-regulations/updates.html"
 language: "fr"
@@ -161,7 +159,7 @@ La surface peut être contaminée, déjà couverte d'un matériau incompatible o
 
 ### La finition reste collante ou attire la poussière
 
-Un excès de matière, de mauvaises conditions de durcissement ou un produit inadéquat sont plus plausibles qu'un « manque de revêtement ». Corrigez l'excédent selon les instructions avant d'en ajouter. Historic England signale précisément collant et accumulation de saleté comme problèmes de l'huile de lin cuite sur ferronnerie extérieure par temps chaud.
+Un excès de matière, de mauvaises conditions de durcissement ou un produit inadéquat sont plus plausibles qu'un « manque de revêtement ». Corrigez l'excédent selon les instructions avant d'en ajouter. Historic England signale précisément un état collant et l'accumulation de saleté comme problèmes de l'huile de lin cuite sur ferronnerie extérieure par temps chaud.
 
 ### La cire paraît pâle, trouble ou barbouillée
 
@@ -199,4 +197,4 @@ En Grande-Bretagne, la documentation du XIXe siècle place solidement l'huile de
 
 Cire et huile de lin se comprennent mieux comme membres d'une famille plus large de finitions-barrières, non comme ingrédients d'une recette antirouille miraculeuse. Le principe fiable est un système d'entretien : connaître le métal, préserver les surfaces existantes importantes, maîtriser corrosion active et contamination, appliquer finement un film compatible, le laisser durcir ou se comporter comme prévu, garder l'objet au sec et l'inspecter de nouveau.
 
-Pour un outil courant en acier, cette approche est plus utile que la recherche d'un rapport historique exact. Pour corrosion active, surfaces historiques précieuses, métaux mixtes ou ferronnerie architecturale extérieure, la bonne réponse peut être un autre système de revêtement ou un avis professionnel — pas davantage de cire ou d'huile.
+Pour un outil courant en acier, cette approche est plus utile que la recherche d'un rapport historique exact. En cas de corrosion active, de surfaces historiques précieuses, de métaux mixtes ou de ferronnerie architecturale extérieure, la bonne réponse peut être un autre système de revêtement ou un avis professionnel — pas davantage de cire ou d'huile.
