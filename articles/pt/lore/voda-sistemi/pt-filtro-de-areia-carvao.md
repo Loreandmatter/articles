@@ -58,6 +58,11 @@ featured: false
 readTime: 13
 related: ["spori-pescani-filter", "keramic-filter-voda"]
 howToHeading: "Montar um ensaio de areia e carvão para água não potável"
+video:
+  youtubeId: "Yv2lfSaeirw"
+  title: "Como uma estação de tratamento usa carvão ativado granular"
+  description: "A entidade gestora de água de Cape Fear explica como a estação de Sweeney usa carvão ativado granular para reduzir certos PFAS. É um exemplo de adsorção num sistema monitorizado. O desempenho da estação não se pode atribuir ao filtro caseiro de areia e carvão."
+  url: "https://www.youtube.com/watch?v=Yv2lfSaeirw"
 ---
 
 <aside class="article-warning" role="note"><strong>Apenas para demonstração:</strong> não beba a água deste filtro de garrafa nem a utilize para preparar alimentos. O ensaio demonstra filtração, mas não comprova segurança microbiológica ou química.</aside>
