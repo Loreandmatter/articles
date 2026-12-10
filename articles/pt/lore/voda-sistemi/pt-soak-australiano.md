@@ -37,6 +37,11 @@ dateCreated: "2026-06-21T00:10:56.298Z"
 dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
+video:
+  youtubeId: "zwRpZ_gKANE"
+  title: "Kwatja Ngkama — povos originários falam da água na Austrália Central"
+  description: "Anciãos e guardiões arrernte e warlpiri falam da sua relação com os lugares onde há água e da transmissão de conhecimentos. Os seus testemunhos dão contexto cultural aos pontos de água sob a areia descritos no artigo."
+  url: "https://www.youtube.com/watch?v=zwRpZ_gKANE"
 ---
 
 
