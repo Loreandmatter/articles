@@ -18,7 +18,7 @@ originDisplay: "Allemagne (preuve néolithique directe de bois de construction t
 originCanonical: true
 tags: ["artisanat", "outils", "méthodes traditionnelles", "travail du bois", "sécurité", "histoire"]
 coverImage: "/images/fr/lore/zanati-alati/fr-debitage-de-poutres/cover.webp"
-coverImageAlt: "Hache à dents et poutre en bois débitée"
+coverImageAlt: "Doloire traditionnelle à côté d'une poutre équarrie à la main"
 gallery: []
 sources:
   - title: "PLOS ONE - Early Neolithic Water Wells Reveal the World's Oldest Wood Architecture"
@@ -43,7 +43,6 @@ featured: false
 readTime: 7
 related: []
 ---
-
 
 <aside class="article-warning" role="note">
 **L'équarrissage associe des outils de coupe extrêmement tranchants à des bois lourds qui peuvent rouler, se déplacer ou se fendre de manière inattendue.** Des blessures graves sont possibles. Apprenez le geste auprès d'une personne expérimentée, immobilisez la pièce avec des moyens adaptés au bois réel, gardez les autres personnes hors de la zone de travail et arrêtez après toute perte de contrôle ou lorsque la fatigue réduit la précision. Ce texte explique le métier et ses décisions ; il ne remplace ni la formation pratique à la hache ou à l'herminette, ni la manutention professionnelle des charges, ni la validation structurelle d'une poutre destinée à un bâtiment.
