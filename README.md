@@ -11,8 +11,8 @@ This repository publishes the **article corpus only** (`articles/`) across six l
 ```text
 articles/
   <locale>/        # sr | en | de | es | fr | pt
-    <era>/         # lore (historical/traditional) | lab (modern/experimental)
-      <topic>/     # building-energy, water-systems, agriculture, food, home, crafts, health, science keys
+    <perspective>/ # lore (historical/traditional) | matter (modern/experimental)
+      <topic>/     # localized topic folder matching loreandmatter.com URLs
         <slug>.md  # article Markdown with YAML frontmatter
 ```
 
