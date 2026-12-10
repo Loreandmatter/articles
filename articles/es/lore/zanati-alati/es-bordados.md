@@ -50,7 +50,6 @@ readTime: 11
 related: ["tkanje", "vuna-predenje-filc", "prirodne-boje"]
 ---
 
-
 <aside class="article-warning" role="note"><strong>Seguridad:</strong> el bordado utiliza agujas y tijeras afiladas. Trabaja con buena luz, guarda las agujas donde nadie pueda pisarlas ni tragarlas y haz pausas si los movimientos repetitivos de la mano empiezan a resultar molestos.</aside>
 
 ## El bordado empieza después de fabricar la base
@@ -107,7 +106,7 @@ Esta secuencia está pensada para una pieza moderna corriente de práctica, no p
 2. **Combina la aguja y el hilo con la base.** El ojo debe aceptar el hilo sin deshilacharlo y la aguja debe atravesar el tejido sin forzar un agujero innecesariamente grande. Prueba la combinación en un retal antes de usarla en la pieza principal.
 3. **Transfiere o marca el motivo con un método apropiado para la tela.** Prueba antes en un retal cualquier bolígrafo borrable, material de transferencia u otro sistema de marcado. El dibujo es una guía para colocar las puntadas, no algo que deba dañar la base.
 4. **Monta la tela en un bastidor o marco.** Centra la zona de trabajo y aprieta poco a poco alrededor del bastidor. La guía de DMC pide una superficie tensa y advierte de que tirar demasiado de las puntadas puede fruncir y deformar el diseño. Si el hilo del tejido empieza a arquearse o el motivo cambia de proporciones, vuelve a colocar la tela en vez de limitarte a tensarla más.
-5. **Sujeta el hilo de trabajo.** En una pieza decorativa plana, un nudo temporal tipo waste/away knot o coser sobre una cola puede evitar un nudo permanente y voluminoso. DMC documenta estos métodos y recomienda terminar pasando la cola bajo varias puntadas existentes en el reverso. Una prenda lavable puede justificar otra sujeción porque el desgaste repetido cambia el requisito.
+5. **Sujeta el hilo de trabajo.** En una pieza decorativa plana, un nudo temporal auxiliar (*waste* o *away knot*) o coser sobre una cola puede evitar un nudo permanente y voluminoso. DMC documenta estos métodos y recomienda terminar pasando la cola bajo varias puntadas existentes en el reverso. Una prenda lavable puede justificar otra sujeción porque el desgaste repetido cambia el requisito.
 6. **Trabaja las líneas antes de juzgar los rellenos.** Usa punto atrás o punto de tallo para un contorno y observa la dirección de cada puntada. En una curva, acorta la puntada en lugar de forzar un segmento recto largo alrededor del arco.
 7. **Añade pequeñas zonas rellenas con tensión controlada.** Para el punto de satén, coloca las puntadas vecinas en una dirección coherente. Tira solo hasta que el hilo repose sobre la superficie; seguir tirando después no mejora la puntada. Si la tela alrededor empieza a entrar hacia dentro, detente y corrige la tensión antes de añadir más puntadas densas.
 8. **Revisa el reverso al cambiar de hilo.** Los recorridos largos y sueltos pueden engancharse, mientras que muchos nudos crean bultos duros. El reverso no necesita parecer una pieza de exposición, pero tampoco debe ser tan voluminoso que cambie la forma en que descansa el frente.
@@ -135,9 +134,9 @@ También es una comprobación de calidad. La regularidad del espacio importa, pe
 |---|---|---|
 | Bordado de hilos contados | La cuadrícula de la base | Formas geométricas o diagramadas repetidas |
 | Bordado libre de superficie | Una forma dibujada y la colocación elegida de las puntadas | Curvas, contornos, sombreado o motivos rellenos |
-| Bordado blanco/calado | La estructura de la base, hilo contenido y zonas retiradas o cortadas | Textura creada tanto por ausencia como por hilo añadido |
+| Bordado blanco o calado | La estructura de la base, hilo contenido y zonas retiradas o cortadas | Textura creada tanto por ausencia como por hilo añadido |
 | Relieve, cuentas o hilo metálico | Materiales añadidos, relleno o elementos fijados | Relieve, brillo y estructura superficial más pesada |
-| Zurcido/reparación decorativa | El daño, la zona débil y la trayectoria de refuerzo | Reparación que también puede convertirse en ornamento visible |
+| Zurcido o reparación decorativa | El daño, la zona débil y la trayectoria de refuerzo | Reparación que también puede convertirse en ornamento visible |
 
 Los límites pueden solaparse. El punto corrido puede ser estructural y decorativo. Un agujero reparado puede dejarse visible de forma intencionada. Pero el bordado no debe absorber los procesos completos de hilar, tejer o teñir fibras; son oficios distintos con sus propias decisiones de material.
 
