@@ -49,6 +49,11 @@ dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
 related: []
+video:
+  youtubeId: "V2WXA4kKUNg"
+  title: "Kako se čestice grupišu i talože pri obradi vode"
+  description: "Od oko 0:18 Denver Water prikazuje koagulaciju, formiranje krupnijih nakupina i taloženje u komunalnom postrojenju. Filtracija i dezinfekcija slede kao zasebne faze. Snimak pokazuje zašto se čestice lakše talože kada se skupe. Postrojenje koristi druge koagulante, a sama moringa ne čini vodu bezbednom za piće."
+  url: "https://www.youtube.com/watch?v=V2WXA4kKUNg"
 ---
 <aside class="article-warning" role="note"><strong>Važna napomena.</strong> Seme može da pomogne da se mutne čestice grupišu i istalože, ali koagulacija, taloženje i filtriranje nisu dezinfekcija. Voda za piće mora imati proverenu završnu obradu prema lokalnim pravilima. Ne pokušavajte ovim postupkom da rešite vodu za koju se sumnja da sadrži gorivo, industrijske hemikalije, pesticide, teške metale ili radioaktivne materije.</aside>
 
