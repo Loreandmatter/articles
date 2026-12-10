@@ -48,7 +48,6 @@ readTime: 12
 related: ["tkanje-cebadi","conoba-lan","vuna-predenje-filc"]
 ---
 
-
 El tejido forma tela al entrelazar dos sistemas ordenados de hilos. La **urdimbre** recorre el largo de la tela y se mantiene organizada, normalmente bajo tensión; la **trama** la cruza. El telar no crea calidad por sí solo. Su función principal es mantener la urdimbre controlable para que el tejedor pueda abrir una calada, insertar la trama y construir una estructura repetible.
 
 Un modelo de taller más útil que “pasar la lanzadera de un lado a otro” es:
@@ -81,7 +80,9 @@ Para explicar el método, la secuencia siguiente usa un **telar con lizos y marc
 
 ## Antes de urdir: diseñar la tela
 
-Una toalla, una bufanda, un tejido denso para bolsa y una pieza mural no necesitan el mismo hilo, densidad o acabado. Antes de medir una urdimbre larga conviene decidir:
+Una toalla, una bufanda, un tejido denso para bolsa y una pieza mural no necesitan el mismo hilo, densidad o acabado.
+
+Antes de medir una urdimbre larga conviene decidir:
 
 - anchura y longitud finales;
 - fibra y construcción del hilo;
@@ -141,6 +142,8 @@ Este es el momento más barato para corregirlos. Tejer más rápido no repara un
 
 ## El ciclo de tejido
 
+Una vez montado el telar, se repite un ciclo sencillo:
+
 1. **Abrir la calada.** Subir y bajar limpiamente los grupos necesarios.
 2. **Insertar la trama.** Pasar lanzadera, bobina, tablilla u otro portahilo sin enganchar cabos no deseados.
 3. **Dejar suficiente recorrido a la trama.** En la tela terminada la trama pasa por encima y por debajo de los cabos; su recorrido es mayor que una línea perfectamente recta.
@@ -151,6 +154,8 @@ Este es el momento más barato para corregirlos. Tejer más rápido no repara un
 El momento exacto del batido respecto al cambio de calada depende de telar, hilo y técnica. La regla general es conservar suficiente trama para el entrelazado sin crear bucles ni un draw-in excesivo.
 
 ## Por qué se meten los bordes
+
+Una de las dudas más frecuentes al empezar es por qué la tela se estrecha aunque la urdimbre estuviera bien espaciada en el peine.
 
 La trama no permanece como una línea horizontal recta: rodea los cabos de urdimbre. Si se deja demasiado poco hilo en la calada, obtiene la longitud que falta tirando de los cabos hacia el centro y produce **draw-in**, una reducción de anchura.
 
@@ -185,7 +190,7 @@ La regla económica es: **detente cuando el defecto empiece a repetirse**. Cada 
 | --- | --- | --- |
 | Tafetán | alternancia frecuente de urdimbre y trama | muchos puntos de ligadura; estructura básica estable |
 | Sarga | el entrelazado se desplaza en filas sucesivas | diagonal; flotes más largos y a menudo mayor caída que el tafetán |
-| Familia satén/sateen | puntos de ligadura distribuidos y flotes relativamente largos | superficie lisa y brillo posibles; mayor facilidad de enganche |
+| Familia satén | puntos de ligadura distribuidos y flotes relativamente largos | superficie lisa y brillo posibles; mayor facilidad de enganche |
 
 Panamá, espiguilla y muchas otras estructuras reorganizan esos cruces. Resistencia, abrigo, caída y abrasión no dependen solo del nombre: también importan fibra, torsión, sett, densidad de trama y acabado.
 
