@@ -42,7 +42,6 @@ readTime: 11
 related: ["prirodne-boje"]
 ---
 
-
 <aside class="article-warning" role="note">
 **Iron gall ink is a reactive writing material, not a harmless kitchen craft.** Iron salts can irritate skin and eyes, and poorly balanced ink can damage paper, parchment, metal nibs, fabric, and work surfaces. Follow the supplier's safety information for any iron salt you handle, protect eyes and skin, use clearly labelled non-food equipment, and work only in small controlled quantities. Never test a reconstruction on an original or valuable document. Conservation treatment belongs to trained specialists.
 </aside>
