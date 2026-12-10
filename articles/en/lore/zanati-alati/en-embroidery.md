@@ -50,7 +50,6 @@ readTime: 11
 related: ["tkanje", "vuna-predenje-filc", "prirodne-boje"]
 ---
 
-
 <aside class="article-warning" role="note"><strong>Safety:</strong> Embroidery uses sharp needles and scissors. Work in good light, store needles where they cannot be stepped on or swallowed, and take breaks if repeated hand movements become uncomfortable.</aside>
 
 ## Embroidery begins after the ground is made
@@ -107,7 +106,7 @@ This sequence is for an ordinary modern practice piece, not for a historic texti
 2. **Match needle and thread to the ground.** The eye must accept the thread without shredding it, while the needle should pass through the fabric without forcing an unnecessarily large hole. Test the combination on a scrap before committing to the main piece.
 3. **Transfer or mark the design with a method appropriate to the fabric.** Test any removable pen, transfer material or other marking method on a scrap first. The drawing is a guide for stitch placement, not something that should damage the ground.
 4. **Mount the fabric in a hoop or frame.** Centre the working area and tighten gradually around the hoop. DMC's hoop guidance calls for a taut surface and warns that stitches pulled too tightly can pucker and distort the design. If the grain begins to bow or the motif changes proportions, reset the fabric instead of simply tightening harder.
-5. **Secure the working thread.** For a flat decorative piece, a waste/away-knot method or stitching over a tail can avoid a bulky permanent knot. DMC documents all three approaches and recommends weaving the ending tail under several existing stitches on the reverse. A washable garment may justify a different fastening choice because repeated wear changes the requirement.
+5. **Secure the working thread.** For a flat decorative piece, a temporary waste-knot or away-knot method, or stitching over a tail, can avoid a bulky permanent knot. DMC documents all three approaches and recommends weaving the ending tail under several existing stitches on the reverse. A washable garment may justify a different fastening choice because repeated wear changes the requirement.
 6. **Work lines before judging fills.** Use backstitch or stem stitch for a contour and watch the direction in which each stitch lies. On a curve, shorten the stitch rather than forcing a long straight segment around the bend.
 7. **Add small filled areas with controlled tension.** For satin stitch, place adjacent stitches in a consistent direction. Pull until the thread lies on the surface; do not keep pulling after the stitch has seated. If the surrounding cloth starts to draw inward, stop and correct the tension before adding more dense stitches.
 8. **Check the reverse when changing thread.** Long loose carries can snag, while dense knots can create hard bumps. The reverse does not need to be exhibition-perfect, but it should not be so bulky that it changes how the front lies.
