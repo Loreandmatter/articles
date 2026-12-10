@@ -45,13 +45,12 @@ dateUpdated: "2026-09-15T00:00:00.000Z"
 video:
   youtubeId: "qQZz7-k2OmU"
   title: "Beginner Cold Process Soap Making"
-  description: "La vidéo liée accompagne la saponification à froid, sans vérification indépendante des images, de la formule ou de l'auteur. La soude caustique est corrosive; sa dissolution dans l'eau dégage de la chaleur et les éclaboussures peuvent gravement brûler la peau ou les yeux. La quantité d'alcali dépend précisément des huiles utilisées; la vidéo ne garantit ni les précautions ni la sécurité du savon fini. Utilisez des protections adaptées et une formule vérifiée."
+  description: "La vidéo liée accompagne la saponification à froid, sans vérification indépendante des images, de la formule ou de l'auteur. La soude caustique est corrosive ; sa dissolution dans l'eau dégage de la chaleur et les éclaboussures peuvent gravement brûler la peau ou les yeux. La quantité d'alcali dépend précisément des huiles utilisées ; la vidéo ne garantit ni les précautions ni la sécurité du savon fini. Utilisez des protections adaptées et une formule vérifiée."
   url: "https://www.youtube.com/watch?v=qQZz7-k2OmU"
 featured: false
 readTime: 11
 related: []
 ---
-
 
 <aside class="article-warning" role="note"><strong>Le procédé à froid utilise de l'hydroxyde de sodium corrosif.</strong> Travaillez dans un espace bien ventilé avec une protection adaptée des yeux, des mains et de la peau ; éloignez enfants, animaux et aliments, et utilisez des récipients et outils compatibles avec un alcali concentré. L'hydroxyde de sodium dégage beaucoup de chaleur lorsqu'il se dissout dans l'eau. En cas de contact avec la peau ou les yeux, rincez immédiatement et abondamment à l'eau à température ambiante et demandez conseil à un centre antipoison ou à un professionnel de santé si l'exposition est importante.</aside>
 
@@ -83,7 +82,7 @@ Le **procédé à froid** combine une solution alcaline préparée avec les grai
 
 Le **procédé à chaud** utilise volontairement une phase de chauffage ou de cuisson pendant la saponification. Il commence lui aussi par une formule calculée de graisses et d'alcali.
 
-Le **melt-and-pour** commence avec une base déjà saponifiée. Il permet de façonner, colorer et parfumer une base préparée, mais n'enseigne pas la compétence centrale du travail de A à Z : ajuster l'alcali aux graisses choisies et contrôler un nouveau lot de saponification.
+Le **melt-and-pour** (base prête à fondre) commence avec une base déjà saponifiée. Il permet de façonner, colorer et parfumer une base préparée, mais n'enseigne pas la compétence centrale du travail de A à Z : ajuster l'alcali aux graisses choisies et contrôler un nouveau lot de saponification.
 
 ## Flux contrôlé du procédé à froid
 
