@@ -4,17 +4,75 @@ import { parse } from 'yaml';
 
 const ROOT = process.cwd();
 const ARTICLES_DIR = path.join(ROOT, 'articles');
-const PATH_RE = /^articles\/(sr|en|de|es|fr|pt)\/(lore|lab)\/([a-z0-9-]+)\/([a-z0-9-]+)\.md$/;
-const VALID_TOPICS = new Set([
-  'gradnja-energija',
-  'voda-sistemi',
-  'poljoprivreda',
-  'hrana-cuvanje',
-  'dom-svakodnevica',
-  'zanati-alati',
-  'zdravlje-nega',
-  'nauka-otkrica',
-]);
+const PATH_RE = /^articles\/(sr|en|de|es|fr|pt)\/(lore|matter)\/([a-z0-9-]+)\/([a-z0-9-]+)\.md$/;
+
+const PUBLIC_ERA_BY_INTERNAL = {
+  lore: 'lore',
+  lab: 'matter',
+};
+
+const PUBLIC_TOPIC_BY_LOCALE = {
+  sr: {
+    'gradnja-energija': 'gradnja-energija',
+    'voda-sistemi': 'voda-sistemi',
+    poljoprivreda: 'poljoprivreda',
+    'hrana-cuvanje': 'hrana-cuvanje',
+    'dom-svakodnevica': 'dom-svakodnevica',
+    'zanati-alati': 'zanati-alati',
+    'zdravlje-nega': 'zdravlje-nega',
+    'nauka-otkrica': 'nauka-otkrica',
+  },
+  en: {
+    'gradnja-energija': 'building-energy',
+    'voda-sistemi': 'water-systems',
+    poljoprivreda: 'agriculture',
+    'hrana-cuvanje': 'food-preservation',
+    'dom-svakodnevica': 'home-daily-life',
+    'zanati-alati': 'crafts-tools',
+    'zdravlje-nega': 'health-care',
+    'nauka-otkrica': 'science-discovery',
+  },
+  es: {
+    'gradnja-energija': 'construccion-energia',
+    'voda-sistemi': 'agua-sistemas',
+    poljoprivreda: 'agricultura',
+    'hrana-cuvanje': 'alimentos-conservacion',
+    'dom-svakodnevica': 'hogar-vida-diaria',
+    'zanati-alati': 'oficios-herramientas',
+    'zdravlje-nega': 'salud-cuidados',
+    'nauka-otkrica': 'ciencia-descubrimientos',
+  },
+  pt: {
+    'gradnja-energija': 'construcao-energia',
+    'voda-sistemi': 'agua-sistemas',
+    poljoprivreda: 'agricultura',
+    'hrana-cuvanje': 'alimentos-conservacao',
+    'dom-svakodnevica': 'casa-vida-cotidiana',
+    'zanati-alati': 'oficios-ferramentas',
+    'zdravlje-nega': 'saude-cuidados',
+    'nauka-otkrica': 'ciencia-descobertas',
+  },
+  de: {
+    'gradnja-energija': 'bauen-energie',
+    'voda-sistemi': 'wasser-systeme',
+    poljoprivreda: 'landwirtschaft',
+    'hrana-cuvanje': 'lebensmittel-konservierung',
+    'dom-svakodnevica': 'haus-alltag',
+    'zanati-alati': 'handwerk-werkzeuge',
+    'zdravlje-nega': 'gesundheit-pflege',
+    'nauka-otkrica': 'wissenschaft-entdeckungen',
+  },
+  fr: {
+    'gradnja-energija': 'construction-energie',
+    'voda-sistemi': 'eau-systemes',
+    poljoprivreda: 'agriculture',
+    'hrana-cuvanje': 'alimentation-conservation',
+    'dom-svakodnevica': 'maison-quotidien',
+    'zanati-alati': 'artisanat-outils',
+    'zdravlje-nega': 'sante-soins',
+    'nauka-otkrica': 'science-decouvertes',
+  },
+};
 
 function walkMarkdown(dir) {
   const out = [];
@@ -42,7 +100,7 @@ for (const absPath of files) {
     errors.push(`${rel}: unexpected file name or folder structure`);
     continue;
   }
-  const [, dirLocale, dirEra, dirTopic, dirSlug] = m;
+  const [, dirLocale, dirEra, dirTopic] = m;
 
   const rawBuf = fs.readFileSync(absPath);
   if (rawBuf.subarray(0, 3).equals(Buffer.from([0xef, 0xbb, 0xbf]))) {
@@ -91,9 +149,19 @@ for (const absPath of files) {
     errors.push(`${rel}: 'subcategory' must be a string`);
   }
 
-  if (fm.language !== dirLocale) errors.push(`${rel}: language '${fm.language}' does not match directory '${dirLocale}'`);
-  if (fm.era !== dirEra) errors.push(`${rel}: era '${fm.era}' does not match directory '${dirEra}'`);
-  if (fm.topic !== dirTopic || !VALID_TOPICS.has(fm.topic)) errors.push(`${rel}: invalid topic '${fm.topic}'`);
+  if (fm.language !== dirLocale) {
+    errors.push(`${rel}: language '${fm.language}' does not match directory '${dirLocale}'`);
+  }
+
+  const expectedEra = PUBLIC_ERA_BY_INTERNAL[fm.era];
+  if (!expectedEra || expectedEra !== dirEra) {
+    errors.push(`${rel}: frontmatter era '${fm.era}' expects folder '${expectedEra ?? 'unknown'}', found '${dirEra}'`);
+  }
+
+  const expectedTopic = PUBLIC_TOPIC_BY_LOCALE[dirLocale]?.[fm.topic];
+  if (!expectedTopic || expectedTopic !== dirTopic) {
+    errors.push(`${rel}: frontmatter topic '${fm.topic}' expects folder '${expectedTopic ?? 'unknown'}', found '${dirTopic}'`);
+  }
 
   if (!Array.isArray(fm.tags) || fm.tags.length < 5 || fm.tags.length > 7) {
     errors.push(`${rel}: 'tags' must contain 5 to 7 entries`);
