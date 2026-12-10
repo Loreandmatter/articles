@@ -46,7 +46,6 @@ featured: false
 readTime: 10
 ---
 
-
 Un moulin à main ne produit pas de farine simplement parce qu'une pierre frotte contre une autre. Il crée une **zone de mouture contrôlée**. La surface de travail doit accrocher et fracturer les grains ; la partie mobile doit rester alignée ; l'écartement entre les surfaces doit correspondre à la mouture recherchée ; et le grain doit arriver assez régulièrement pour être travaillé au lieu de remplir et bloquer le mécanisme.
 
 Cette chaîne mécanique explique la plupart des symptômes. Si des grains ressortent presque entiers, la réponse n'est pas automatiquement d'appuyer plus fort. Si la manivelle devient soudain beaucoup plus difficile à tourner, il ne faut pas non plus resserrer le moulin par réflexe. La bonne question est : **quelle partie de la zone de mouture ne remplit plus son rôle ?**
@@ -151,7 +150,7 @@ Le principe reste le même : **n'utilisez pas davantage de force pour masquer un
 
 La meule expérimentale de Penn State est utile pour comprendre ce point, même si le béton moulé ne doit pas être présenté comme une recommandation universelle pour le contact alimentaire. Le projet indique que la meule fonctionne sans rainures, mais avec beaucoup plus de difficulté ; de simples rainures améliorent l'action de broyage [5]. Mills Archive documente également des meules rotatives plus tardives dont les faces étaient piquées ou reprises, parfois avec des réseaux de sillons [4].
 
-Sur les grands meules historiques, des sillons plus élaborés participent aussi au déplacement de la matière. Une petite meule manuelle n'a pas besoin de copier le dessin d'une meule entraînée par l'eau ou le vent pour montrer le même principe : **la face de mouture possède un état de surface volontairement fonctionnel**.
+Sur les grandes meules historiques, des sillons plus élaborés participent aussi au déplacement de la matière. Une petite meule manuelle n'a pas besoin de copier le dessin d'une meule entraînée par l'eau ou le vent pour montrer le même principe : **la face de mouture possède un état de surface volontairement fonctionnel**.
 
 C'est pourquoi un moulin usé peut devenir pénible alors que rien n'est visiblement cassé. Lorsque les reliefs se polissent, l'accroche change. Repiquage ou remplacement deviennent alors un problème d'entretien propre à la pierre et au modèle, pas une raison d'attaquer improvisément au ciseau une surface alimentaire déjà montée.
 
