@@ -46,7 +46,6 @@ featured: false
 readTime: 10
 ---
 
-
 Una piel puede absorber abundante emulsión de cerebro y aun así secarse dura. Esa es la idea central del curtido al cerebro: la emulsión lubrica la red de fibras, pero la suavidad se consigue **preparando bien la piel y manteniendo esas fibras en movimiento hasta que esté completamente seca**. Si una zona se deja fijar mientras todavía conserva humedad, puede endurecerse de nuevo hacia el estado de cuero crudo.
 
 El nombre «curtido al cerebro» oculta, por tanto, hasta qué punto se trata de un trabajo físico. Raspar, escurrir, tirar, ablandar sobre una cuerda o un apoyo y ahumar importan tanto como la propia emulsión.
@@ -67,7 +66,7 @@ Buena parte de la calidad final se decide antes de aplicar la emulsión.
 
 1. **Conserve y descarne la piel.** Retire carne, grasa y tejido suelto de la cara interna. Si una piel fresca no puede trabajarse enseguida, necesita una conservación adecuada; el procedimiento del Alaska Department of Fish and Game utiliza congelación entre etapas y advierte de que una piel sin tratar puede estropearse.
 2. **Decida si conserva el pelo.** Para el buckskin sin pelo se retiran el pelo y la epidermis o capa de grano. Si queda una cantidad importante de esa capa, puede impedir una penetración uniforme y aparecer después como una zona dura.
-3. **Elija el método de raspado.** En el *wet-scrape* se eliminan pelo y grano con la piel húmeda. En el *dry-scrape* se trabaja una piel seca y tensada en bastidor. Las pieles grandes suelen prepararse combinando ambos métodos.
+3. **Elija el método de raspado.** En el raspado en húmedo (*wet-scrape*) se eliminan pelo y grano con la piel húmeda. En el raspado en seco (*dry-scrape*) se trabaja una piel seca y tensada en bastidor. Las pieles grandes suelen prepararse combinando ambos métodos.
 4. **Iguale las zonas difíciles sin adelgazarlas en exceso.** Cuello, lomo y grupa pueden ser más gruesos que vientre y flancos. El objetivo es exponer y abrir la superficie dérmica, no obtener un color perfectamente uniforme a costa de perforar las zonas finas.
 
 Una buena señal de preparación también se percibe al tacto. El relato de Alaska describe una superficie correctamente raspada en seco como más áspera y parecida al ante. En el experimento de UW-La Crosse, las zonas granuladas en las que quedaba epidermis fueron también las que con mayor facilidad permanecieron rígidas después del tratamiento.
