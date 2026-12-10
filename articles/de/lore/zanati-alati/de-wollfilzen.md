@@ -71,7 +71,7 @@ Seife hilft, ist aber kein Klebstoff. Bei einer kleinen handwerklichen Probe ver
 | Verfahren | Ausgangsmaterial | Hauptwirkung | Typisches Ergebnis |
 |---|---|---|---|
 | **Direktes Nassfilzen** | Lose, filzfähige Wolle | Wasser plus zunehmender Druck, Reiben und Rollen | Neues nicht gewebtes Blatt oder geformtes Objekt |
-| **Walken / Fulling** | Bereits gewebtes oder gestricktes Wolltextil | Kontrollierte nasse mechanische Bearbeitung und Schrumpfung | Dichterer, stärker konsolidierter Stoff |
+| **Walken (*Fulling*)** | Bereits gewebtes oder gestricktes Wolltextil | Kontrollierte nasse mechanische Bearbeitung und Schrumpfung | Dichterer, stärker konsolidierter Stoff |
 | **Nadelfilzen** | Lose Wolle oder Wolle auf einem Träger | Wiederholtes Einstechen mit Widerhakennadeln | Plastische Formen, Details oder Oberflächendekor |
 
 Der Unterschied ist praktisch. Eine Walkanleitung setzt Garn und eine vorhandene Stoffstruktur voraus. Eine Nadelfilzanleitung setzt scharfe Spezialnadeln voraus. Keines von beidem ersetzt das Verständnis dafür, wann lose, nass ausgelegte Wolle erstmals als zusammenhängendes Blatt trägt.
@@ -176,7 +176,7 @@ Legen Sie das Stück flach, richten Sie es rechtwinklig oder formen Sie die Kant
 | Problem | Wahrscheinliche Ursache | Sinnvolle Korrektur |
 |---|---|---|
 | **Fasern treiben weg und beim ersten Befeuchten entstehen Löcher** | Zu viel freies Wasser oder zu viel seitliche Bewegung vor der Vorfilzbildung | Schwache Stellen mit dünnen Faserbüscheln ergänzen, senkrecht drücken und frühe Bewegung reduzieren |
-| **Die Wolle bleibt locker und bildet kein Blatt** | Superwash-/Schrumpfschutzbehandlung, ungeeignete Mischung, zu wenig Feuchtigkeit oder zu wenig mechanische Arbeit | Eine bekannte filzfähige Wolle daneben testen, bevor alle anderen Variablen geändert werden |
+| **Die Wolle bleibt locker und bildet kein Blatt** | Superwash- oder Schrumpfschutzbehandlung, ungeeignete Mischung, zu wenig Feuchtigkeit oder zu wenig mechanische Arbeit | Eine bekannte filzfähige Wolle daneben testen, bevor alle anderen Variablen geändert werden |
 | **Ränder werden dünn oder wellig** | Ungleichmäßige trockene Auslage oder wiederholtes Arbeiten nur in einer Richtung | Kanten im Vorfilzstadium korrigieren und das Werkstück regelmäßig drehen |
 | **Mitte ist dicht, Ränder bleiben locker** | Druck wurde überwiegend in der Mitte ausgeübt | Rand gezielt bearbeiten und die Mitte nicht weiter überfilzen |
 | **Probe schrumpft in einer Richtung viel stärker** | Roll- oder Reibarbeit hat eine Richtungsbevorzugung | Zwischen Arbeitszyklen etwa 90° drehen und beide Achsen messen |
