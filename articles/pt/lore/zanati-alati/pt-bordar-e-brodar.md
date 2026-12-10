@@ -50,7 +50,6 @@ readTime: 11
 related: ["tkanje", "vuna-predenje-filc", "prirodne-boje"]
 ---
 
-
 <aside class="article-warning" role="note"><strong>Segurança:</strong> o bordado usa agulhas e tesouras afiadas. Trabalhe com boa luz, guarde as agulhas onde não possam ser pisadas nem engolidas e faça pausas se os movimentos repetitivos da mão começarem a causar desconforto.</aside>
 
 ## O bordado começa depois de a base estar feita
@@ -107,7 +106,7 @@ Esta sequência destina-se a uma peça moderna comum de prática, não a um têx
 2. **Combine agulha e linha com a base.** O olho deve aceitar a linha sem a desfiar e a agulha deve atravessar o tecido sem abrir um furo desnecessariamente grande. Teste a combinação num retalho antes da peça principal.
 3. **Transfira ou marque o desenho com um método adequado ao tecido.** Teste primeiro num retalho qualquer caneta removível, material de transferência ou outro método de marcação. O desenho serve de guia para a colocação dos pontos; não deve danificar a base.
 4. **Monte o tecido num bastidor ou armação.** Centre a área de trabalho e aperte gradualmente à volta do bastidor. A DMC recomenda uma superfície esticada e alerta que pontos puxados em excesso podem franzir e deformar o desenho. Se o fio do tecido começar a curvar ou o motivo mudar de proporções, volte a posicionar o tecido em vez de simplesmente apertar mais.
-5. **Prenda a linha de trabalho.** Numa peça decorativa plana, um waste/away knot temporário ou bordar sobre uma ponta pode evitar um nó permanente e volumoso. A DMC documenta estas abordagens e recomenda terminar passando a ponta por baixo de vários pontos existentes no avesso. Uma peça lavável pode justificar outro método de fixação porque o uso repetido muda a exigência.
+5. **Prenda a linha de trabalho.** Numa peça decorativa plana, um nó temporário (*waste* ou *away knot*) ou bordar sobre uma ponta pode evitar um nó permanente e volumoso. A DMC documenta estas abordagens e recomenda terminar passando a ponta por baixo de vários pontos existentes no avesso. Uma peça lavável pode justificar outro método de fixação porque o uso repetido muda a exigência.
 6. **Trabalhe as linhas antes de avaliar os preenchimentos.** Use ponto atrás ou ponto de haste para um contorno e observe a direção em que cada ponto assenta. Numa curva, encurte o ponto em vez de tentar forçar um segmento reto comprido em torno do arco.
 7. **Acrescente pequenas áreas preenchidas com tensão controlada.** No ponto cheio, coloque os pontos vizinhos numa direção coerente. Puxe apenas até a linha assentar na superfície; continuar a puxar depois disso não melhora o ponto. Se o tecido em redor começar a ser puxado para dentro, pare e corrija a tensão antes de acrescentar mais pontos densos.
 8. **Verifique o avesso quando mudar de linha.** Passagens longas e soltas podem prender-se, enquanto muitos nós criam saliências duras. O avesso não precisa de parecer uma peça de exposição, mas não deve ficar tão volumoso que altere a forma como a frente assenta.
@@ -135,9 +134,9 @@ Isto também é uma verificação de qualidade. O espaçamento regular importa, 
 |---|---|---|
 | Bordado de fios contados | A grelha da base | Formas geométricas ou diagramadas repetidas |
 | Bordado livre de superfície | Uma forma desenhada e a colocação escolhida dos pontos | Curvas, contornos, sombreado ou motivos preenchidos |
-| Bordado branco/trabalho aberto | Estrutura da base, linha contida e áreas retiradas ou cortadas | Textura criada tanto pela ausência como pela adição de fio |
+| Bordado branco ou trabalho aberto | Estrutura da base, linha contida e áreas retiradas ou cortadas | Textura criada tanto pela ausência como pela adição de fio |
 | Relevo, contas ou fio metálico | Materiais adicionados, enchimento ou elementos aplicados | Relevo, brilho e estrutura superficial mais pesada |
-| Cerzido/reparação decorativa | Dano, zona enfraquecida e percurso de reforço | Reparação que também pode tornar-se ornamento visível |
+| Cerzido ou reparação decorativa | Dano, zona enfraquecida e percurso de reforço | Reparação que também pode tornar-se ornamento visível |
 
 As fronteiras podem sobrepor-se. O ponto corrido pode ser estrutural e decorativo. Um buraco reparado pode permanecer deliberadamente visível. Mas o bordado não deve absorver os processos completos de fiação, tecelagem ou tingimento de fibras; são ofícios distintos com decisões materiais próprias.
 
