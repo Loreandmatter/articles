@@ -39,6 +39,11 @@ dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 11
 related: ["prirodno-susenje-voca-i-povrca"]
+video:
+  youtubeId: "pYpQyFDuAzQ"
+  title: "UC Davis — utilização de um secador solar com chaminé"
+  description: "A equipa mostra como prepara os alimentos, coloca os tabuleiros e deixa espaço para o ar aquecer antes de passar sobre eles. O vídeo ilustra um modelo de secador. O artigo explica as verificações de secagem, o condicionamento e a conservação conforme o alimento."
+  url: "https://www.youtube.com/watch?v=pYpQyFDuAzQ"
 ---
 <aside class="article-warning" role="note"><strong>Limite de segurança.</strong> Este método trata da operação de um secador solar fechado para frutas, legumes e ervas. Não é um procedimento genérico para carne, aves ou peixe crus. Esses alimentos exigem controlos validados próprios; o USDA FSIS não recomenda secar carne ao sol para fazer jerky porque não é possível garantir calor constante. A secagem também não esteriliza os alimentos. Descarte qualquer lote com bolor, viscosidade, odor anormal ou outros sinais claros de deterioração.</aside>
 
