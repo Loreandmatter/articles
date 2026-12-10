@@ -50,7 +50,6 @@ featured: false
 readTime: 10
 ---
 
-
 <aside class="article-warning" role="note"><strong>Soapmaking with sodium hydroxide is corrosive-chemical work.</strong> Sodium hydroxide can cause severe skin and eye burns and releases substantial heat when dissolved in water. Use a formulation calculated for the exact oils and alkali, appropriate eye/hand/skin protection, ventilation and compatible equipment; keep children, pets and food away from the workspace. Do not improvise a lye ratio, use aluminium equipment, or assume that extra aging can repair a fundamentally miscalculated batch. For skin or eye contact, flush immediately with plenty of water and follow poison-centre or medical guidance for significant exposure; do not try to neutralize lye on the body with vinegar or another acid.</aside>
 
 Olive-oil soap is best understood as a **material tradition inside the wider craft of soapmaking**. Olive oil supplies the fat phase; an alkali converts its triglycerides into fatty-acid salts—soap—and glycerol. The general calculation and process-control skills belong to soapmaking as a whole. What is distinctive here is how a bar rich in olive oil behaves, how older Mediterranean olive-oil soap traditions relate to the later Castile name, and how to judge the result without relying on folklore.
