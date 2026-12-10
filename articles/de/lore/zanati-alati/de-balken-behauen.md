@@ -41,6 +41,7 @@ video:
   url: "https://www.youtube.com/watch?v=j506cXGvOPg"
 featured: false
 readTime: 9
+related: []
 ---
 
 <aside class="article-warning" role="note">
@@ -69,7 +70,7 @@ Behauen lässt sich hilfreicher über drei Grenzen verstehen als über eine ange
 
 **1. Die Anrissgrenze** ist der geplante Balken, der erhalten bleiben muss. Stirnmarken, Längslinien und wiederholte Kontrollen definieren die Hülle, die beim Abtragen nicht überschritten werden sollte. Was jenseits dieser Grenze entfernt wurde, kann nicht zurückgelegt werden.
 
-**2. Die Fasergrenze** wird vom Baum selbst bestimmt. Äste, spiraliger oder verflochtener Faserverlauf, lokaler Faser-Austritt, Reaktionsholz, Risse und alte Verletzungen können verändern, wie sich ein Schnitt löst. Dasselbe Werkzeug und dieselbe Bewegung können wenige Zentimeter weiter völlig anders reagieren.
+**2. Die Fasergrenze** wird vom Baum selbst bestimmt. Äste, spiraliger oder verflochtener Faserverlauf, lokaler Faseraustritt, Reaktionsholz, Risse und alte Verletzungen können verändern, wie sich ein Schnitt löst. Dasselbe Werkzeug und dieselbe Bewegung können wenige Zentimeter weiter völlig anders reagieren.
 
 **3. Die Bezugsflächengrenze** entsteht, sobald eine ausreichend verlässliche Fläche oder Kante vorhanden ist. Sie wird zum Bezug, von dem aus Rechtwinkligkeit, Parallelität und Verdrehung beurteilt werden. Ohne verlässlichen Bezug können vier einzeln glatte Flächen dennoch einen verdrehten oder unregelmäßigen Balken ergeben.
 
