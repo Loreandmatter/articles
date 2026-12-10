@@ -46,6 +46,11 @@ sources:
     url: "https://elt.eso.org/about/workinggroups/"
   - title: "NASA — Reading an exoplanet transmission spectrum"
     url: "https://science.nasa.gov/asset/webb/reading-an-earth-like-exoplanets-transmission-spectrum/"
+video:
+  youtubeId: "EKdFO8EgPEM"
+  title: "Das ELT der ESO – Ausrichtung von 798 Spiegelsegmenten"
+  description: "Die ESO erklärt, wie eine Messstation die Ausrichtung der 798 Segmente überwacht, damit sie als ein Hauptspiegel arbeiten. So sammelt das Teleskop das Licht für die anschließende Analyse."
+  url: "https://www.youtube.com/watch?v=EKdFO8EgPEM"
 ---
 
 Auf dem Cerro Armazones in Chiles Atacamawüste entsteht das Extremely Large Telescope (ELT) der Europäischen Südsternwarte ESO. Sein Hauptspiegel wird 39 Meter Durchmesser haben. Eines seiner aufschlussreichsten Ergebnisse könnte jedoch ein winziger Einbruch in einem Spektrum sein. Er kann auf ein Gas in der Atmosphäre eines fernen Planeten hinweisen. Woher das Signal stammt, lässt sich erst mit weiteren Messungen klären.
