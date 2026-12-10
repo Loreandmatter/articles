@@ -1,0 +1,31 @@
+name: Translation or source improvement
+description: Suggest natural phrasing, craft terminology, or better primary references for any of the six languages.
+title: "[Translation/Source]: "
+labels: ["translation-or-source", "triage"]
+body:
+  - type: input
+    id: article
+    attributes:
+      label: Article URL, slug, or file path
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Serbian (sr)
+        - English (en)
+        - German (de)
+        - Spanish (es)
+        - French (fr)
+        - Portuguese (pt)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Current wording and suggested improvement
+      description: Include the original sentence, your improved version, and any terminology/source references.
+    validations:
+      required: true
