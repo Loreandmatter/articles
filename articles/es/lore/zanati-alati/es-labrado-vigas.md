@@ -1,6 +1,4 @@
 ---
-
-
 title: "Labrado manual de vigas"
 slug: "es-labrado-vigas"
 conceptId: "tesanje-greda"
@@ -45,9 +43,6 @@ featured: false
 readTime: 9
 related: []
 ---
-
-
-
 
 <aside class="article-warning" role="note">
 **El labrado combina herramientas de filo extremadamente cortantes con madera pesada que puede rodar, desplazarse o partirse de forma inesperada.** Son posibles lesiones graves. Aprenda la técnica física con una persona experimentada, asegure la pieza con medios adecuados para el tronco real, mantenga a otras personas fuera de la zona de trabajo y deténgase tras cualquier pérdida de control o cuando la fatiga reduzca la precisión. Este texto explica el oficio y las decisiones que lo gobiernan; no sustituye la formación práctica con hacha o azuela, el manejo profesional de cargas ni la aprobación estructural de una viga destinada a un edificio.
