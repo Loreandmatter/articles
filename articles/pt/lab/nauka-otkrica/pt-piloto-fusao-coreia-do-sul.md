@@ -38,6 +38,11 @@ sources:
     url: "https://www.iter.org/fusion-energy/making-it-work"
   - title: "ITER — Remote maintenance of blanket and divertor assemblies"
     url: "https://www.iter.org/machine/supporting-systems/remote-handling"
+video:
+  youtubeId: "nWjatlsTnV4"
+  title: "KSTAR — como se estudam os regimes de funcionamento do plasma"
+  description: "O Instituto Coreano de Energia de Fusão explica como a equipa do KSTAR estuda as condições para manter um plasma de alto desempenho. O vídeo incide no tokamak experimental, uma etapa anterior a uma futura central. O original está em coreano."
+  url: "https://www.youtube.com/watch?v=nWjatlsTnV4"
 ---
 
 Um tokamak pode confinar com campos magnéticos um gás mais quente do que o centro do Sol. A uma central elétrica pede-se mais: conseguirá o calor desse plasma cobrir o consumo da instalação e ainda deixar eletricidade para a rede? O programa sul-coreano ajuda a perceber as etapas que separam uma experiência com plasma de uma central.
