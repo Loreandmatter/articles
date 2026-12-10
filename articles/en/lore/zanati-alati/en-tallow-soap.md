@@ -50,7 +50,6 @@ readTime: 10
 related: []
 ---
 
-
 <aside class="article-warning" role="note"><strong>Tallow preparation and soapmaking involve different hazards.</strong> Rendering uses hot liquid fat, which can cause serious burns. Turning tallow into soap commonly uses corrosive sodium hydroxide, which can severely injure skin and eyes. Keep rendering and alkali work controlled and separate, use suitable equipment and protection, and do not treat a historical ratio as a modern formulation.</aside>
 
 Tallow is a **raw material**, not a soapmaking method. It is rendered fat, traditionally associated with cattle and sheep, that can be used as part or all of the fat phase in a soap formula. What makes tallow interesting is not simply that it comes from an animal: its mixture of long-chain saturated and monounsaturated fatty acids gives it physical behavior that differs from many liquid plant oils.
