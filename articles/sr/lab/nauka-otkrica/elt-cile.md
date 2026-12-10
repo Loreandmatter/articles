@@ -46,6 +46,11 @@ sources:
     url: "https://elt.eso.org/about/workinggroups/"
   - title: "NASA — Reading an exoplanet transmission spectrum"
     url: "https://science.nasa.gov/asset/webb/reading-an-earth-like-exoplanets-transmission-spectrum/"
+video:
+  youtubeId: "EKdFO8EgPEM"
+  title: "ESO-ov ELT — poravnavanje 798 segmenata ogledala"
+  description: "ESO objašnjava kako će stanica za fazno podešavanje i dijagnostiku pratiti položaj 798 segmenata da bi radili kao jedno glavno ogledalo. Snimak prikazuje kako teleskop prikuplja svetlost pre analize u instrumentima."
+  url: "https://www.youtube.com/watch?v=EKdFO8EgPEM"
 ---
 
 Sa vrha Sero Armazones u čileanskoj pustinji Atakama, Izuzetno veliki teleskop (ELT) Evropske južne opservatorije tražiće tragove dalekih svetova u svetlosti koja stiže do Zemlje. Njegovo glavno ogledalo imaće prečnik od 39 metara, ali najzanimljiviji rezultat može da bude tek sitan pad u spektru. Takav pad pomaže da prepoznamo gas u atmosferi planete. Da bismo razumeli odakle trag dolazi, potrebno je više od jednog merenja.
