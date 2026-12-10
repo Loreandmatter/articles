@@ -3,7 +3,7 @@ title: "Tecelagem manual de cobertores"
 slug: "pt-tecer-cobertores"
 conceptId: "tkanje-cebadi"
 description: "Como planear e tecer um cobertor à mão: escolha do fio, amostra, preparação da urdidura, controlo da largura, acabamento e correção de problemas comuns."
-excerpt: "Um cobertor tecido é um projeto de grande formato: a medida final depende do tear, do fio, da estrutura, do estreitamento lateral, do take-up e do acabamento húmido. Uma amostra acabada transforma essas variáveis num plano."
+excerpt: "Um cobertor tecido é um projeto de grande formato: a medida final depende do tear, do fio, da estrutura, do estreitamento lateral, do encolhimento em teia (*take-up*) e do acabamento húmido. Uma amostra acabada transforma essas variáveis num plano."
 legacyCategory: "zanati"
 era: "lore"
 topic: "zanati-alati"
@@ -48,7 +48,6 @@ readTime: 10
 related: ["tkanje"]
 ---
 
-
 <aside class="article-warning" role="note">
 **Um tear armazena tensão e o trabalho envolve movimentos repetitivos, pontos de entalamento e ferramentas cortantes.** Fixe bem o tear, mantenha os dedos afastados do mecanismo ao avançar ou libertar uma urdidura tensionada, use tesouras e ganchos com controlo e faça pausas em sessões longas. Poeiras de fibras e alguns corantes também podem irritar pele ou vias respiratórias sensíveis. Siga as instruções do tear e do fio concretos que utilizar.
 </aside>
@@ -77,7 +76,7 @@ Como contexto arqueológico concreto explicitamente identificado como cobertor, 
 
 Objetos posteriores preservados mostram outras formas de criar calor e estrutura. O Metropolitan Museum of Art, por exemplo, cataloga um fragmento egípcio de cobertura ou cobertor dos séculos III–V, em linho e lã; franjas e uma ourela preservadas indicam que era o canto de uma peça maior, enquanto o pelo em laçadas de trama acrescentava calor.
 
-Tradições históricas e vivas também resolvem de maneiras diferentes o problema do grande têxtil. O Arizona State Museum documenta cobertores Navajo tecidos no tear vertical Pueblo-Navajo em técnica de tapeçaria, com quatro bordos acabados e cordões de reforço integrados durante a tecelagem. Os coverlets do Smithsonian incluem overshot, sarja, tecido duplo e outras estruturas de tear de liços. Coleções galesas mostram tanto cobertores estreitos unidos como posteriores cobertores largos de tecido duplo. São tradições diferentes, não etapas de uma evolução universal.
+Tradições históricas e vivas também resolvem de maneiras diferentes o problema do grande têxtil. O Arizona State Museum documenta cobertores Navajo tecidos no tear vertical Pueblo-Navajo em técnica de tapeçaria, com quatro bordos acabados e cordões de reforço integrados durante a tecelagem. As colchas (*coverlets*) do Smithsonian incluem *overshot*, sarja, tecido duplo e outras estruturas de tear de liços. Coleções galesas mostram tanto cobertores estreitos unidos como posteriores cobertores largos de tecido duplo. São tradições diferentes, não etapas de uma evolução universal.
 
 ## Escolher fio, estrutura e tear como um só sistema
 
@@ -100,10 +99,10 @@ A amostra é o passo de planeamento mais importante porque substitui percentagen
 Deve ser larga e comprida o suficiente para a estrutura se comportar de forma representativa. Registe pelo menos três estados:
 
 1. **No tear:** largura no pente e comprimento tecido enquanto o pano está sob uma tensão semelhante à prevista para o cobertor.
-2. **Fora do tear:** medidas relaxadas antes da lavagem. Assim separa-se a alteração causada por take-up e estreitamento lateral da alteração posterior do acabamento.
+2. **Fora do tear:** medidas relaxadas antes da lavagem. Assim separa-se a alteração causada por contração na tecelagem (*take-up*) e estreitamento lateral da alteração posterior do acabamento.
 3. **Depois do acabamento previsto:** lave, feltre, prense ou trate a amostra exatamente como planeia tratar o cobertor; deixe secar ou relaxar e meça novamente.
 
-Os registos de amostras da Interweave mostram por que uma única margem universal não é fiável: diferentes fios e estruturas perdem proporções muito diferentes de largura e comprimento por estreitamento lateral, take-up e acabamento húmido. A amostra deve, portanto, comandar o cálculo.
+Os registos de amostras da Interweave mostram por que uma única margem universal não é fiável: diferentes fios e estruturas perdem proporções muito diferentes de largura e comprimento por estreitamento lateral, contração em teia e acabamento húmido. A amostra deve, portanto, comandar o cálculo.
 
 Um fator simples de retenção torna a lógica transparente. Imagine uma amostra **apenas ilustrativa** com 30 cm de largura no tear e 27 cm depois do acabamento previsto. O fator de retenção da largura é 27 ÷ 30 = 0,90. Para uma largura final de 150 cm, seria necessário planear aproximadamente 150 ÷ 0,90 = **166,7 cm** no pente, desde que o tear suporte essa largura. Se 30 cm de comprimento sob tensão resultarem em 27,6 cm depois do acabamento, o fator longitudinal é 0,92; para 200 cm finais seria preciso tecer cerca de 217,4 cm antes do acabamento.
 
