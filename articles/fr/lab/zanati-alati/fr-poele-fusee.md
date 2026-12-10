@@ -47,11 +47,11 @@ video:
   description: "Vidéo associée intitulée How to Build an Institutional Rocket Stove — Part 1. L'auteur, les images, les dimensions, les matériaux, le tirage et les performances du foyer achevé n'ont pas été vérifiés. Un premier épisode de construction n'est ni un plan validé ni une preuve de combustion propre. Les foyers à combustible solide peuvent produire du monoxyde de carbone, de la fumée, des brûlures et des incendies ; ventilation, évacuation et règles locales exigent une vérification distincte."
   url: "https://www.youtube.com/watch?v=VdhLWMW7IXA"
 readTime: 10
+related: []
 howToHeading: "Comment prototyper et évaluer un poêle-fusée de cuisson"
 ---
 
-
-<aside class="article-warning" role="note"><strong>Avertissement feu, monoxyde de carbone et surfaces brûlantes.</strong> Un poêle-fusée brûle un combustible solide et peut produire flamme, CO, fumée, particules fines et surfaces extrêmement chaudes. Considérez tout appareil improvisé ou prototype comme équipement d'essai extérieur. La cuisson intérieure à biomasse exige un appareil correctement conçu et installé, une évacuation/ventilation adaptée et une protection CO. Moins de fumée visible, un bruit de “rocket” puissant ou une flamme bleutée ne prouvent pas que les gaz sont sûrs.</aside>
+<aside class="article-warning" role="note"><strong>Avertissement feu, monoxyde de carbone et surfaces brûlantes.</strong> Un poêle-fusée brûle un combustible solide et peut produire flamme, CO, fumée, particules fines et surfaces extrêmement chaudes. Considérez tout appareil improvisé ou prototype comme équipement d'essai extérieur. La cuisson intérieure à biomasse exige un appareil correctement conçu et installé, une évacuation/ventilation adaptée et une protection CO. Moins de fumée visible, un bruit de “fusée” puissant ou une flamme bleutée ne prouvent pas que les gaz sont sûrs.</aside>
 
 Un poêle-fusée est souvent représenté comme un tube en L ou J avec feu à une extrémité et récipient au-dessus.
 
@@ -59,7 +59,7 @@ Le schéma est utile, mais il cache le point décisif :
 
 **tout le trajet de l'entrée du combustible jusqu'à l'évacuation doit fonctionner comme un seul système de flux gazeux.**
 
-Si le bois remplit l'entrée d'air, le feu s'étouffe. Si la chambre absorbe trop de chaleur, les gaz refroidissent. Si le récipient est si proche qu'il étrangle la sortie, le tirage peut s'effondrer. Si le skirt est trop ouvert, les gaz ralentissent et contournent le récipient. Si l'on allonge simplement la cheminée pour “plus de tirage”, l'air froid supplémentaire et les pertes peuvent annuler le bénéfice.
+Si le bois remplit l'entrée d'air, le feu s'étouffe. Si la chambre absorbe trop de chaleur, les gaz refroidissent. Si le récipient est si proche qu'il étrangle la sortie, le tirage peut s'effondrer. Si la jupe est trop ouverte, les gaz ralentissent et contournent le récipient. Si l'on allonge simplement la cheminée pour “plus de tirage”, l'air froid supplémentaire et les pertes peuvent annuler le bénéfice.
 
 Le métier n'est pas de fabriquer un tube qui fait un bruit de fusée.
 
@@ -72,16 +72,28 @@ Un appareil de cuisson Rocket de base comprend généralement cinq parties :
 1. **Alimentation combustible** — le bois entre tout en laissant passer l'air de combustion.
 2. **Zone de combustion** — la matière chauffe, libère des gaz et brûle.
 3. **Parcours chaud ou riser isolé** — maintient la température pendant que les gaz avancent.
-4. **Interface récipient** — support, écart et parfois skirt déterminent comment les gaz longent la surface.
+4. **Interface récipient** — support, écart et parfois jupe déterminent comment les gaz longent la surface.
 5. **Évacuation** — laisse sortir les gaz sans restriction accidentelle ni fuite.
 
-Modifier une partie modifie les autres. Une section plus petite peut accroître vitesse et transfert mais aussi résistance. Plus d'isolation réduit les pertes, mais un matériau lourd augmente la masse thermique. Une cheminée plus haute peut renforcer le tirage naturel tout en modifiant débit et pertes. C'est pourquoi les dimensions copiées déçoivent : elles sont sorties du système pot-combustible-puissance-évacuation pour lequel elles avaient été développées.
+Modifier une partie modifie les autres.
+
+Une section plus petite peut accroître vitesse et transfert mais aussi résistance. Plus d'isolation réduit les pertes, mais un matériau lourd augmente la masse thermique. Une cheminée plus haute peut renforcer le tirage naturel tout en modifiant débit et pertes.
+
+C'est pourquoi les dimensions copiées déçoivent : elles sont sorties du système pot-combustible-puissance-évacuation pour lequel elles avaient été développées.
 
 ## 1982 : la lignée moderne Winiarski/Aprovecho
 
-Un repère général comme **1980** situe seulement le développement dans les années 1980. Aprovecho donne aujourd'hui un marqueur plus précis : la page “Improving Stove Performance” associe le Rocket stove de Larry Winiarski à **1982**. Cette date doit rester étroite.
+Un repère général comme **1980** situe seulement le développement dans les années 1980.
 
-Winiarski n'a pas inventé le poêle à bois, la combustion isolée ou la cuisson efficace à biomasse. Ces pratiques sont bien plus anciennes. 1982 marque la lignée moderne Rocket liée à Winiarski et Aprovecho. Le récit d'Aprovecho montre aussi pourquoi il ne faut pas sacraliser une seule géométrie. Winiarski travaillait avec des chambres réfractaires légères, de l'isolation telle que cendre de bois et des principes adaptables aux cuisines locales. L'héritage essentiel n'est pas une dimension unique.
+Aprovecho donne aujourd'hui un marqueur plus précis : la page “Improving Stove Performance” associe le Rocket stove de Larry Winiarski à **1982**.
+
+Cette date doit rester étroite.
+
+Winiarski n'a pas inventé le poêle à bois, la combustion isolée ou la cuisson efficace à biomasse. Ces pratiques sont bien plus anciennes. 1982 marque la lignée moderne Rocket liée à Winiarski et Aprovecho.
+
+Le récit d'Aprovecho montre aussi pourquoi il ne faut pas sacraliser une seule géométrie. Winiarski travaillait avec des chambres réfractaires légères, de l'isolation telle que cendre de bois et des principes adaptables aux cuisines locales.
+
+L'héritage essentiel n'est pas une dimension unique.
 
 C'est une méthode pour contrôler **combustion, pertes thermiques et transfert de chaleur**.
 
@@ -95,7 +107,7 @@ Un Rocket fonctionne mieux si combustible, air, température, section de passage
 
 **Température :** Aprovecho insiste sur l'isolation légère. La chaleur absorbée par un corps lourd ne va pas encore au récipient.
 
-**Section de flux :** coudes, riser, écart, skirt et sortie créent de la résistance. Une seule zone étroite peut devenir le principal étranglement.
+**Section de flux :** coudes, riser, écart, jupe et sortie créent de la résistance. Une seule zone étroite peut devenir le principal étranglement.
 
 **Récipient :** le but n'est pas de frapper directement le fond avec la flamme. Il faut déplacer des gaz chauds rapidement et près de la surface utile après avoir donné à la combustion espace et temps.
 
@@ -111,7 +123,7 @@ C'est un bon cas de diagnostic.
 | --- | --- |
 | Le feu meurt lorsque l'entrée est restreinte | Le combustible ou la grille bloquent-ils l'air primaire ? |
 | Fumée/flamme ressort par l'alimentation | Restriction en aval, tirage froid/faible, sortie bloquée ou production excessive de gaz ? |
-| Fonctionne sans récipient mais échoue avec | Écart ou skirt étranglent-ils le parcours ? |
+| Fonctionne sans récipient mais échoue avec | Écart ou jupe étranglent-ils le parcours ? |
 | Feu fort, cuisson lente | Les gaz évitent-ils le récipient, vont-ils trop lentement ou chauffent-ils trop de masse ? |
 | Ébullition rapide mais forte fumée/suie | A-t-on gagné de l'efficacité en étranglant l'air ou en refroidissant une combustion incomplète ? |
 | Chaque charge se comporte autrement | Taille, humidité et chargement du bois varient-ils ? |
@@ -134,17 +146,27 @@ Dans cette famille d'essais :
 - mais l'écart de **1/4 in limitait parfois tellement le tirage que la flamme ressortait par l'alimentation** ;
 - la perlite améliorait l'efficacité d'environ **2–5%** par rapport à la version non isolée ;
 - encore plus d'isolation/masse n'améliorait pas indéfiniment les performances ;
-- le skirt avait un fort effet sur le transfert thermique.
+- la jupe avait un fort effet sur le transfert thermique.
 
-C'est une excellente illustration du problème d'ingénierie. Un écart plus petit peut être meilleur — jusqu'à devenir trop petit. Un conduit ascendant plus haut peut produire plus de tirage — sans donner nécessairement le meilleur rendement de cuisson.
+C'est une excellente illustration du problème d'ingénierie.
+
+Un écart plus petit peut être meilleur — jusqu'à devenir trop petit.
+
+Un conduit ascendant plus haut peut produire plus de tirage — sans donner nécessairement le meilleur rendement de cuisson.
 
 L'isolation aide — mais “plus de matériau” n'est pas “meilleure isolation”.
 
-## Écart au récipient et skirt : transférer la chaleur sans étouffer le tirage
+## Écart au récipient et jupe : transférer la chaleur sans étouffer le tirage
 
-Une jupe est une paroi métallique autour d'une partie du récipient qui force les gaz chauds dans un canal contrôlé. Aprovecho explique cela par la **section de passage**. Si le chemin autour du récipient s'élargit brusquement, les gaz ralentissent et le transfert diminue. S'il est trop étroit, la résistance augmente et le tirage peut chuter.
+Une jupe est une paroi métallique autour d'une partie du récipient qui force les gaz chauds dans un canal contrôlé.
 
-Donc “toujours 6 mm” n'est pas une règle complète. Aprovecho a utilisé environ **6–8 mm** dans certains appareils à tirage naturel ; la règle Winiarski de **0,75 de la section de référence** a servi de point de départ dans certaines familles. Ce sont des outils, pas des dimensions universelles.
+Aprovecho explique cela par la **section de passage**.
+
+Si le chemin autour du récipient s'élargit brusquement, les gaz ralentissent et le transfert diminue. S'il est trop étroit, la résistance augmente et le tirage peut chuter.
+
+Donc “toujours 6 mm” n'est pas une règle complète.
+
+Aprovecho a utilisé environ **6–8 mm** dans certains appareils à tirage naturel ; la règle Winiarski de **0,75 de la section de référence** a servi de point de départ dans certaines familles. Ce sont des outils, pas des dimensions universelles.
 
 L'écart correct dépend de :
 - section de référence ;
@@ -160,14 +182,14 @@ Règle d'atelier : **calculez depuis le design choisi puis testez l'appareil com
 
 1. **Définissez la tâche avant la géométrie.** Choisissez le récipient réel, le combustible, la plage de puissance et le type portable extérieur ou institutionnel. Ne mélangez pas les dimensions de systèmes différents.
 2. **Partez d'une famille documentée.** Utilisez un plan Rocket d'Aprovecho ou équivalent technique, notez source/révision et traitez les photos web comme inspiration, pas cotes.
-3. **Dessinez tout le parcours avant de couper.** Marquez entrée, combustion, riser, écart/skirt et sortie. Identifiez section de référence et tout rétrécissement.
+3. **Dessinez tout le parcours avant de couper.** Marquez entrée, combustion, riser, écart/jupe et sortie. Identifiez section de référence et tout rétrécissement.
 4. **Choisissez un cœur léger et résistant à la chaleur.** Isolez le trajet chaud sans transformer le corps en masse thermique. N'utilisez pas de ferraille peinte, galvanisée ou au revêtement inconnu dans le flux chaud.
 5. **Conservez une route d'air à côté du combustible.** La charge ne doit pas remplir tout le passage primaire. Si fermer l'alimentation étouffe la flamme, corrigez l'air avant d'allonger la cheminée.
 6. **Montez à blanc riser, sortie et support.** Vérifiez chaque coude et chaque jeu pour un étranglement accidentel. Le récipient doit être stable et ne pas pouvoir fermer la sortie.
-7. **Réglez écart/skirt selon le plan choisi.** Ne copiez pas 6 mm, 1/4 in ou 0,75 hors contexte. Préservez la section prévue et la géométrie du récipient.
+7. **Réglez écart/jupe selon le plan choisi.** Ne copiez pas 6 mm, 1/4 in ou 0,75 hors contexte. Préservez la section prévue et la géométrie du récipient.
 8. **Faites les premiers feux dehors avec combustible sec et cohérent.** Gardez type, taille et humidité comparables sur une base non combustible stable.
-9. **Observez toute la combustion.** Notez fumée au démarrage, back-puffing, flamme par l'entrée, changement de tirage avec le récipient, chaleur/temps utile, combustible et état de sortie. Si possible, CO/PM2.5 valent plus que “semble sans fumée”.
-10. **Changez une seule variable à la fois.** Modifiez un écart, une isolation, une entrée ou une pratique de chargement puis répétez le même essai. Arrêtez en cas de fissure, instabilité, fuite, backdraft répété ou flamme/fumée par l'entrée.
+9. **Observez toute la combustion.** Notez fumée au démarrage, refoulements intermittents, flamme par l'entrée, changement de tirage avec le récipient, chaleur/temps utile, combustible et état de sortie. Si possible, CO/PM2.5 valent plus que “semble sans fumée”.
+10. **Changez une seule variable à la fois.** Modifiez un écart, une isolation, une entrée ou une pratique de chargement puis répétez le même essai. Arrêtez en cas de fissure, instabilité, fuite, retour de flamme répété ou flamme/fumée par l'entrée.
 
 C'est une méthode de contrôle de prototype, pas une liste universelle de dimensions.
 
@@ -182,7 +204,7 @@ Recherchez :
 - alimentation laissant l'air prévu avec combustible ;
 - trajet chaud isolé sans masse lourde inutile ;
 - aucune réduction accidentelle brutale de section ;
-- géométrie récipient/skirt qui ne tue pas le tirage ;
+- géométrie récipient/jupe qui ne tue pas le tirage ;
 - joints ne fuyant pas vers l'utilisateur ;
 - sortie libre ;
 - comportement répétable avec même combustible/charge ; et
@@ -202,13 +224,21 @@ Elle a rapporté :
 - **99,5% de PM2.5 en moins** ; et
 - **43% de consommation spécifique de combustible en moins**.
 
-Ce sont des résultats utiles pour ce prototype et cet essai. Ils ne signifient pas que “les Rocket stoves économisent 43% de combustible” universellement. Géométrie, combustible, récipient, puissance, opérateur et méthode modifient le résultat. Le laboratoire ne prédit pas automatiquement l'exposition réelle en cuisine.
+Ce sont des résultats utiles pour ce prototype et cet essai.
+
+Ils ne signifient pas que “les Rocket stoves économisent 43% de combustible” universellement.
+
+Géométrie, combustible, récipient, puissance, opérateur et méthode modifient le résultat. Le laboratoire ne prédit pas automatiquement l'exposition réelle en cuisine.
 
 Les chiffres montrent qu'un système soigneusement conçu **peut** dépasser un feu trois pierres dans des conditions définies — pas que le nom Rocket garantit la performance.
 
 ## Biomasse améliorée ne signifie pas automatiquement propre
 
-Les directives actuelles de l'OMS établissent une distinction importante. La biomasse n'est pas automatiquement propre au point d'utilisation. Un appareil doit satisfaire des objectifs d'émissions basés sur la santé dans des essais reconnus avant que le couple combustible/technologie soit traité comme propre. Un Rocket peut visiblement moins fumer tout en émettant CO et particules fines.
+Les directives actuelles de l'OMS établissent une distinction importante.
+
+La biomasse n'est pas automatiquement propre au point d'utilisation. Un appareil doit satisfaire des objectifs d'émissions basés sur la santé dans des essais reconnus avant que le couple combustible/technologie soit traité comme propre.
+
+Un Rocket peut visiblement moins fumer tout en émettant CO et particules fines.
 
 L'OMS estimait en 2025 qu'environ **2,1 milliards de personnes** cuisinaient encore avec feux ouverts ou appareils inefficaces et combustibles/technologies polluants. Là où c'est possible, combustibles et technologies plus propres restent préférables.
 
@@ -222,13 +252,13 @@ Un appareil intérieur exige évacuation, installation et performances mesurées
 
 Un Rocket peut perdre ses performances après avoir bien fonctionné.
 
-Cendres réduisent l'air. Suie rétrécit les canaux. Réfractaires fissurent. Supports se déforment. Skirt bouge. Joint s'ouvre. Les cycles thermiques desserrent la structure.
+Cendres réduisent l'air. Suie rétrécit les canaux. Réfractaires fissurent. Supports se déforment. La jupe bouge. Joint s'ouvre. Les cycles thermiques desserrent la structure.
 
 Inspectez :
 - entrée/grille pour blocages ;
 - chambre pour fissures/érosion ;
 - isolation pour effondrement/humidité ;
-- support/skirt pour déformation ;
+- support/jupe pour déformation ;
 - sortie/conduit pour suie, débris et fuites ; et
 - structure proche pour dommages thermiques.
 
@@ -238,15 +268,27 @@ Si le chemin s'est rétréci, plus de combustible ne fait qu'ajouter des gaz à 
 
 ## Poêle-fusée de cuisson et rocket mass heater sont différents
 
-Le mot “rocket” crée de la confusion. Un **Rocket cookstove** sert surtout à transférer la chaleur au récipient et s'évalue par combustion, combustible, émissions, puissance de cuisson, transfert et usage. Un **rocket mass heater** chauffe un espace, stocke la chaleur dans une masse thermique et possède un chemin d'évacuation/échange beaucoup plus long.
+Le mot “rocket” crée de la confusion.
 
-Ils peuvent partager combustion isolée et flux contrôlé, mais ce ne sont pas des constructions interchangeables. Ne copiez pas cotes, hypothèses de cheminée ou matériaux d'un mass heater vers un cookstove parce qu'ils ont tous deux un conduit ascendant ou un son similaire.
+Un **Rocket cookstove** sert surtout à transférer la chaleur au récipient et s'évalue par combustion, combustible, émissions, puissance de cuisson, transfert et usage.
+
+Un **rocket mass heater** chauffe un espace, stocke la chaleur dans une masse thermique et possède un chemin d'évacuation/échange beaucoup plus long.
+
+Ils peuvent partager combustion isolée et flux contrôlé, mais ce ne sont pas des constructions interchangeables.
+
+Ne copiez pas cotes, hypothèses de cheminée ou matériaux d'un mass heater vers un cookstove parce qu'ils ont tous deux un conduit ascendant ou un son similaire.
 
 ## Ce qu'il faut retenir
 
-Un Rocket n'est pas un tube J magique. C'est un système couplé où alimentation, air, isolation légère, section de passage, géométrie du récipient et évacuation se modifient mutuellement. La lignée moderne Winiarski/Aprovecho s'ancre mieux en **1982**. Les recherches suivantes rendent la leçon plus claire : plus petit, plus chaud et plus rapide peut améliorer le transfert, mais chaque restriction coûte du tirage et chaque gain doit être testé dans l'appareil complet.
+Un Rocket n'est pas un tube J magique.
 
-Si votre poêle ne “fait pas rocket”, ne commencez pas par rehausser le conduit ascendant. Demandez d'abord par quoi l'air et les gaz chauds essaient de passer.
+C'est un système couplé où alimentation, air, isolation légère, section de passage, géométrie du récipient et évacuation se modifient mutuellement.
+
+La lignée moderne Winiarski/Aprovecho s'ancre mieux en **1982**. Les recherches suivantes rendent la leçon plus claire : plus petit, plus chaud et plus rapide peut améliorer le transfert, mais chaque restriction coûte du tirage et chaque gain doit être testé dans l'appareil complet.
+
+Si votre poêle ne “fait pas rocket”, ne commencez pas par rehausser le conduit ascendant.
+
+Demandez d'abord par quoi l'air et les gaz chauds essaient de passer.
 
 ## Sources
 
