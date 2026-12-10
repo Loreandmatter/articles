@@ -46,7 +46,6 @@ featured: false
 readTime: 10
 ---
 
-
 A hand mill does not make flour merely because one stone rubs another. It creates a **controlled grinding zone**. The working surface has to catch and fracture kernels; the moving part has to remain aligned; the space between the surfaces has to suit the desired product; and grain has to enter slowly enough that the mill can process it rather than simply packing full.
 
 That mechanical chain explains most of what a user sees. If grain passes through nearly whole, do not automatically push harder. If the handle suddenly becomes difficult to turn, do not automatically tighten the mill. The useful question is: **which part of the grinding zone stopped doing its job?**
