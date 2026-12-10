@@ -43,6 +43,11 @@ dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-26T00:00:00.000Z"
 featured: false
 readTime: 10
+video:
+  youtubeId: "I5mcT942dcw"
+  title: "A lavagem da roupa antes da máquina — lixívia de cinza e lavadouros"
+  description: "Este resumo em italiano aborda a lixívia de cinza por volta de 3:02 e enquadra-a na história da lavagem manual e dos lavadouros. O artigo explica a filtração com pano descrita no manuscrito de Nuremberga. O vídeo serve de contexto histórico."
+  url: "https://www.youtube.com/watch?v=I5mcT942dcw"
 ---
 
 
