@@ -38,6 +38,11 @@ sources:
     url: "https://www.iter.org/fusion-energy/making-it-work"
   - title: "ITER — Remote maintenance of blanket and divertor assemblies"
     url: "https://www.iter.org/machine/supporting-systems/remote-handling"
+video:
+  youtubeId: "nWjatlsTnV4"
+  title: "KSTAR — kako istraživači proučavaju režime rada plazme"
+  description: "Korejski institut za energiju fuzije objašnjava kako istraživači na KSTAR-u proučavaju održavanje plazme visokih performansi. Video je o eksperimentalnom tokamaku koji prethodi istraživanju buduće elektrane. Originalni snimak je na korejskom."
+  url: "https://www.youtube.com/watch?v=nWjatlsTnV4"
 ---
 
 Tokamak može pomoću magnetnih polja da zadrži gas topliji od središta Sunca. Pred elektranom je teži zadatak: može li toplota iz te plazme da pokrije rad postrojenja, a da ipak ostane struje za mrežu? Južnokorejski program pokazuje šta treba savladati između eksperimenta sa plazmom i rada elektrane.
