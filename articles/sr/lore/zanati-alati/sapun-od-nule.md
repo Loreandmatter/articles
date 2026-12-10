@@ -70,7 +70,7 @@ Kontrolisana formulacija beleži najmanje:
 - da li se koristi natrijum-hidroksid, kalijum-hidroksid ili definisana kombinacija;
 - izračunatu količinu alkalije za tu tačnu mešavinu;
 - planiranu količinu vode ili koncentraciju rastvora lužine;
-- planirani lye discount ili superfat pristup;
+- planirano smanjenje alkalije (engl. *lye discount*) ili višak masnoće (*superfat*);
 - dodatke i njihove predviđene količine;
 - kalup, veličinu serije i plan sazrevanja.
 
@@ -78,11 +78,11 @@ Ako se zameni ulje, promeni njegova masa ili promeni vrsta alkalije, promenio se
 
 ## Hladni, topli i melt-and-pour postupak nisu isti
 
-**Hladni postupak** spaja pripremljen alkalni rastvor sa formulisanom mešavinom masti ili ulja, a reakcija se nastavlja nakon sipanja u kalup. Toplota se može koristiti za topljenje čvrstih masti ili vođenje procesa, ali nema posebne faze kuvanja čija je svrha da masu provede kroz hot-process kuvanje.
+**Hladni postupak** spaja pripremljen alkalni rastvor sa formulisanom mešavinom masti ili ulja, a reakcija se nastavlja nakon sipanja u kalup. Toplota se može koristiti za topljenje čvrstih masti ili vođenje procesa, ali nema posebne faze kuvanja čija je svrha da masu provede kroz kuvanje toplim postupkom.
 
 **Topli postupak** namerno koristi fazu zagrevanja ili kuvanja tokom saponifikacije. I on počinje proračunatom formulom masti i alkalije, pa nije prečica oko proračuna.
 
-**Melt-and-pour** počinje već saponifikovanom bazom. Pogodan je za oblikovanje, bojenje i mirisanje gotove baze, ali ne uči ključnu veštinu izrade od nule: usklađivanje alkalije sa izabranim mastima i kontrolu nove saponifikacione serije.
+**Melt-and-pour** (topljenje gotove baze) počinje već saponifikovanom bazom. Pogodan je za oblikovanje, bojenje i mirisanje gotove baze, ali ne uči ključnu veštinu izrade od nule: usklađivanje alkalije sa izabranim mastima i kontrolu nove saponifikacione serije.
 
 ## Kontrolisan hladni postupak
 
@@ -140,7 +140,7 @@ Sazrevanje ne popravlja pogrešan proračun alkalije. Dodatne nedelje ne pretvar
 
 ### 10. Zatvorite evidenciju serije
 
-Dobra evidencija prati sapun i nakon sipanja. HSCG cold-process proizvodnju posmatra kao sled koji može obuhvatiti izradu i kalupljenje, vađenje i sečenje, a zatim završnu obradu i pakovanje.
+Dobra evidencija prati sapun i nakon sipanja. HSCG proizvodnju hladnim postupkom posmatra kao sled koji može obuhvatiti izradu i kalupljenje, vađenje i sečenje, a zatim završnu obradu i pakovanje.
 
 Zabeležite:
 
@@ -172,7 +172,7 @@ Pri rešavanju problema menjajte jednu promenljivu odjednom i zapišite je. U su
 
 Serija zahteva proveru kada stvarni proces više ne odgovara master formulaciji — na primer kada postoji velika greška pri vaganju, masa se uporno razdvaja, identitet sastojka nije siguran ili gotovi komadi pokazuju neobjašnjivu neujednačenost.
 
-Ne procenjujte neizvesnu seriju samo po izgledu. Profesionalna HSCG evaluacija uključuje dokumentovane proračune, opis procesa i kriterijume za rezidualnu alkalnost. Koristan princip je unapred definisati šta znači prihvatljiva serija i primeniti odgovarajuću proveru ili stručnu procenu kada je bezbednost neizvesna.
+Ne procenjujte neizvesnu seriju samo po izgledu. Profesionalna HSCG evaluacija uključuje dokumentovane proračune, opis procesa i kriterijume za zaostalu alkalnost. Koristan princip je unapred definisati šta znači prihvatljiva serija i primeniti odgovarajuću proveru ili stručnu procenu kada je bezbednost neizvesna.
 
 ## Bezbednost natrijum-hidroksida je deo procesa
 
@@ -184,7 +184,7 @@ Alkaliju čuvajte u originalnoj ili drugoj odgovarajućoj jasno označenoj ambal
 
 ## Dokumentovan kontekst moderne hemije: Pariz, 1823.
 
-Izrada sapuna starija je hiljadama godina od moderne organske hemije. OpenStax navodi sapunoliki materijal u Vavilonu oko 2800. p. n. e, dok American Chemical Society navodi da je hemiju saponifikacije tek u 19. veku opisao francuski hemičar Mišel-Ežen Ševrel.
+Izrada sapuna starija je hiljadama godina od moderne organske hemije. OpenStax navodi sapunoliki materijal u Vavilonu oko 2800. p. n. e., dok American Chemical Society navodi da je hemiju saponifikacije tek u 19. veku opisao francuski hemičar Mišel-Ežen Ševrel.
 
 Ševrelovo delo *Recherches chimiques sur les corps gras d'origine animale* objavljeno je u Parizu **1823. godine**. Ono pripada razvoju hemije masti, masnih kiselina i saponifikacije i dokumentuje deo prelaza od nasleđenog zanata ka hemijskom razumevanju na kome počivaju izračunate formulacije. To nije datum izuma sapuna niti dokaz da je hladni postupak jedinstveno nastao u Francuskoj.
 
