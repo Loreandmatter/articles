@@ -52,7 +52,6 @@ readTime: 10
 
 <aside class="article-warning" role="note"><strong>Das Vorbereiten von Talg und das Seifenmachen haben unterschiedliche Gefahren.</strong> Beim Auslassen arbeitet man mit sehr heißem, flüssigem Fett, das schwere Verbrennungen verursachen kann. Bei der Umwandlung von Talg in Seife wird häufig ätzendes Natriumhydroxid eingesetzt, das Haut und Augen schwer verletzen kann. Halten Sie Auslassen und Laugenarbeit als kontrollierte, getrennte Arbeitsschritte, verwenden Sie geeignete Ausrüstung und Schutz und behandeln Sie historische Mischungsverhältnisse nicht als moderne Formulierung.</aside>
 
-
 Talg ist ein **Rohstoff**, keine Methode der Seifenherstellung. Es handelt sich um ausgelassenes tierisches Fett, traditionell vor allem von Rindern und Schafen, das einen Teil oder die gesamte Fettphase einer Seifenformulierung bilden kann. Entscheidend ist nicht nur seine tierische Herkunft: Die Mischung aus langkettigen gesättigten und einfach ungesättigten Fettsäuren verleiht ihm ein anderes physikalisches Verhalten als vielen flüssigen Pflanzenölen.
 
 Derselbe Talg kann daher in einem modernen Kalt- oder Heißverfahren eingesetzt werden, während historische Hersteller Tierfett auch mit aus Asche gewonnenem Alkali kombinierten. Talg bezeichnet das Material; die spätere Verseifung bezeichnet die Methode.
