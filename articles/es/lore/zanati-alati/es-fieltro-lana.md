@@ -1,6 +1,4 @@
 ---
-
-
 title: "Afieltrado de lana: de fibras sueltas a fieltro húmedo"
 slug: "es-fieltro-lana"
 conceptId: "valjanje-vune-pust"
@@ -48,8 +46,6 @@ video:
   url: "https://www.youtube.com/watch?v=OKAarPqhnaM"
 featured: false
 readTime: 12
-
-
 ---
 
 El afieltrado húmedo transforma fibras de lana sueltas directamente en un textil no tejido. No hace falta hilar primero ni partir de una tela tejida. Las fibras se colocan de forma controlada, se humedecen y reciben presión y movimiento cada vez mayores hasta que la masa suelta se convierte en una lámina coherente y más densa.
@@ -75,7 +71,7 @@ El jabón ayuda, pero no es un adhesivo. En una pequeña práctica manual facili
 | Proceso | Material inicial | Acción principal | Resultado típico |
 |---|---|---|---|
 | **Afieltrado húmedo directo** | Lana suelta apta para afieltrar | Agua, presión progresiva, frotado y enrollado | Nueva lámina no tejida u objeto formado |
-| **Abatanado / fulling** | Textil de lana ya tejido o de punto | Acción mecánica húmeda y encogimiento controlados | Tela más densa y consolidada |
+| **Abatanado (*fulling*)** | Textil de lana ya tejido o de punto | Acción mecánica húmeda y encogimiento controlados | Tela más densa y consolidada |
 | **Afieltrado con aguja** | Lana suelta o lana añadida a una base | Penetraciones repetidas con agujas de púas | Formas escultóricas, detalles o decoración superficial |
 
 La diferencia es práctica. Una receta de abatanado da por hecho que ya existen hilo y estructura textil. Un tutorial de aguja da por hecho que se usan herramientas muy afiladas. Ninguno sustituye a aprender cuándo una disposición húmeda de lana suelta empieza a sostenerse como una sola lámina.
@@ -98,7 +94,7 @@ Antes de gastar mucha lana desconocida, haz una pequeña prueba. Si una lana se 
 
 | Fibra inicial | Qué esperar |
 |---|---|
-| Lana cardada / mecha conocida por afieltrar | Mejor referencia para aprender el proceso |
+| Lana cardada o mecha conocida por afieltrar | Mejor referencia para aprender el proceso |
 | Lana muy fina | Puede dar una superficie suave y compacta; sigue exigiendo disposición uniforme |
 | Lana más gruesa | Suele producir textura más marcada y tacto más firme |
 | Lana superwash o antiencogimiento | Está diseñada para resistir el encogimiento que aquí se busca |
@@ -171,7 +167,7 @@ Si un borde sigue suelto mientras el centro ya está duro, deja de trabajar el c
 
 Aclara bien el jabón con agua de temperatura igualmente agradable. Sostén el fieltro mojado durante el enjuague; la lana saturada se deforma con mayor facilidad. Presiona o exprime el agua sin retorcer agresivamente una muestra delgada.
 
-Coloca la pieza plana, escuádralo o ajusta los bordes como necesites y deja secar con buena circulación de aire. Toma las dimensiones finales después de dar forma. Comparar la disposición seca inicial con la medida final produce un dato práctico de encogimiento para **esa lana y ese grado de afieltrado**.
+Coloca la pieza plana, escuádrala o ajusta los bordes como necesites y deja secar con buena circulación de aire. Toma las dimensiones finales después de dar forma. Comparar la disposición seca inicial con la medida final produce un dato práctico de encogimiento para **esa lana y ese grado de afieltrado**.
 
 **Señal de acabado:** la muestra seca mantiene la forma, no se separa en capas con una flexión normal y no conserva residuos jabonosos resbaladizos.
 
@@ -180,7 +176,7 @@ Coloca la pieza plana, escuádralo o ajusta los bordes como necesites y deja sec
 | Problema | Causa probable | Corrección útil |
 |---|---|---|
 | **Las fibras se desplazan y aparecen agujeros al mojar por primera vez** | Demasiada agua libre o demasiado movimiento lateral antes de formar el prefieltro | Añade mechones finos en zonas débiles, presiona verticalmente y reduce la agitación inicial |
-| **La lana queda suelta y no forma lámina** | Lana superwash/antiencogimiento, mezcla inadecuada, poca humedad o trabajo mecánico insuficiente | Compara con una lana conocida por afieltrar antes de cambiar todas las demás variables |
+| **La lana queda suelta y no forma lámina** | Lana superwash o antiencogimiento, mezcla inadecuada, poca humedad o trabajo mecánico insuficiente | Compara con una lana conocida por afieltrar antes de cambiar todas las demás variables |
 | **Los bordes quedan finos u ondulados** | Disposición seca desigual o trabajo repetido en una sola dirección | Corrige el borde mientras aún sea prefieltro y gira regularmente la pieza |
 | **El centro está denso y los bordes sueltos** | La presión se concentró en el centro | Trabaja deliberadamente el perímetro y deja de sobretrabajar el centro |
 | **La muestra encoge mucho más en una dirección** | Enrollado o frotado con sesgo direccional | Gira aproximadamente 90° entre ciclos y mide ambos ejes |
