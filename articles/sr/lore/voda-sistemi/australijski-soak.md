@@ -37,6 +37,11 @@ dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
 related: []
+video:
+  youtubeId: "zwRpZ_gKANE"
+  title: "Kwatja Ngkama — starosedeoci o vodi u centralnoj Australiji"
+  description: "Starešine i čuvari mesta naroda Arernte i Varlpiri govore o svom odnosu prema mestima sa vodom i o prenošenju znanja. Njihova svedočenja daju kulturni kontekst priči o vodi ispod peska."
+  url: "https://www.youtube.com/watch?v=zwRpZ_gKANE"
 ---
 
 
