@@ -46,12 +46,11 @@ dateUpdated: "2026-09-15T00:00:00.000Z"
 video:
   youtubeId: "K7F27OgJ7Cs"
   title: "From Hive to Candle: How to Make Hand-Dipped Beeswax Taper Candles"
-  description: "Povezani video naslovljen From Hive to Candle: How to Make Hand-Dipped Beeswax Taper Candles, uz temu sveća od pčelinjeg voska. Topljenje, izbor fitilja, umakanje i hlađenje na originalnom snimku nisu nezavisno provereni; vreo vosak može izazvati opekotine, a pregrejan vosak ili upaljena sveća požar."
+  description: "Povezani video naslovljen From Hive to Candle: How to Make Hand-Dipped Beeswax Taper Candles, uz temu sveća od pčelinjeg voska. Topljenje, izbor stenja, umakanje i hlađenje na originalnom snimku nisu nezavisno provereni; vreo vosak može izazvati opekotine, a pregrejan vosak ili upaljena sveća požar."
   url: "https://www.youtube.com/watch?v=K7F27OgJ7Cs"
 featured: false
 readTime: 10
 ---
-
 
 <aside class="article-warning" role="note"><strong>Vruć vosak i otvoreni plamen predstavljaju dve različite opasnosti.</strong> Rastopljen pčelinji vosak može izazvati ozbiljne opekotine, dok je gotova sveća izvor paljenja. Vosak topite kontrolisanom indirektnom toplotom u odgovarajućoj opremi i nikada direktno iznad otvorenog plamena. Tokom upotrebe sveću držite u stabilnom nezapaljivom držaču, najmanje 30 cm od svega što može da gori, i ugasite je kada napuštate prostoriju ili odlazite na spavanje [9].</aside>
 
@@ -71,15 +70,28 @@ Sirovo saće takođe nije automatski spremno za sveću. U njemu mogu ostati med,
 
 Čvrsto telo sveće je rezervoar goriva, ali ne sagoreva direktno kao blok. Toplota plamena stvara mali bazen rastopljenog voska. Tečni vosak se kroz vlakna stenja podiže **kapilarnim dejstvom**, pri vrhu isparava, a upravo ta gasovita faza sagoreva [6].
 
+Upravo zbog te povratne sprege stenj nije samo „kanap koji drži vatru“:
+
 **toplota plamena → rastopljen vosak → kapilarni tok → isparavanje → sagorevanje → nova toplota**
 
-Zbog toga stenj nije samo „kanap koji drži vatru“. Ako dovodi previše goriva, može povećati brzinu sagorevanja i plamen; ako ga dovodi premalo, plamen može oslabiti ili ne formirati odgovarajući bazen voska. Eksperimentalni rad sa pčelinjim, parafinskim i sojinim voskom pokazuje da izbor stenja i goriva značajno utiče na brzinu sagorevanja i prečnik rastopljenog bazena [7].
+Odnos dovoda mora ostati uravnotežen. Ako stenj dovodi previše goriva, može povećati brzinu sagorevanja i plamen; ako ga dovodi premalo, plamen može oslabiti ili ne formirati odgovarajući bazen voska. Eksperimentalni rad sa pčelinjim, parafinskim i sojinim voskom pokazuje da izbor stenja i goriva značajno utiče na brzinu sagorevanja i prečnik rastopljenog bazena [7].
 
 ## Zašto ne postoji univerzalna veličina stenja
 
 Konstrukcija stenja, njegova izložena dužina, prečnik sveće, sastav voska i dodaci rade zajedno. FAO takođe navodi da debljina stenja mora biti usklađena sa prečnikom sveće i da se tačan odnos utvrđuje eksperimentom [4].
 
-Za svaki probni komad zabeležite izvor ili seriju voska, konkretan stenj, završni prečnik, izloženu dužinu stenja, dodatke i predviđeni držač. Uspešan test važi za tu kombinaciju; promena stenja, serije voska, prečnika, boje, mirisa ili mešavine znači novi dizajn koji treba ponovo proveriti.
+Za ponovljivu probu zabeležite najmanje:
+
+| Promenljiva | Zašto je važna |
+|---|---|
+| Izvor ili serija voska | Prirodni pčelinji vosak varira, a nečistoće menjaju ponašanje pri sagorevanju. |
+| Tip i izrada stenja | Različito pletenje i struktura vlakana različito dovode i troše gorivo. |
+| Završni prečnik sveće | Prečnik menja količinu voska oko plamena i geometriju bazena topljenja. |
+| Izložena dužina stenja | Utiče na visinu i stabilnost plamena i mora se kontrolisati tokom probe. |
+| Dodaci | Boja, miris ili mešanje voskova stvaraju novo gorivo i zahtevaju novi test. |
+| Držač i okruženje | Nagib, promaja i bliska toplota menjaju ponašanje plamena. |
+
+Uspešan test sagorevanja važi samo za tu ispitanu kombinaciju; promena stenja, serije voska, prečnika, boje, mirisa ili mešavine znači novi dizajn koji treba ponovo proveriti.
 
 ## Istorija: direktan trag, a ne „datum izuma“
 
@@ -90,6 +102,8 @@ Plinije Stariji u 1. veku n. e. opisuje pranje, topljenje, ceđenje i prečišć
 To nije tvrdnja o izumu. Svetla sa stenjem su starija, upotreba pčelinjeg voska je starija, a tradicije voštanih sveća razvijale su se u mnogim područjima.
 
 ## Praktični postupak: ručno uranjana sveća
+
+Cilj nije kopiranje jedne drevne formule, već izrada male, dokumentovane probe kod koje mogu da se ocene čistoća voska, položaj stenja i postepena izgradnja tela.
 
 1. **Odredite poreklo i pripremite vosak.** Koristite pčelinji vosak poznatog porekla. Uklonite vidljive nečistoće i po potrebi ponovo filtrirajte vosak od pčelara. Materijal sa nepoznatim dodacima, zadržanom vodom ili očiglednom kontaminacijom ne tretirajte kao čisto gorivo za sveću [3][4].
 
@@ -111,7 +125,7 @@ To nije tvrdnja o izumu. Svetla sa stenjem su starija, upotreba pčelinjeg voska
 
 10. **Odbacite nestabilan rezultat.** Trajno dimljenje, neuobičajeno veliki ili nepravilan plamen, ponovljeno gašenje, jako jednostrano topljenje, gubitak stabilnosti stenja ili sveća koja više ne stoji sigurno u držaču razlog su da test prekinete, ohladite sveću i promenite dizajn pre novog pokušaja.
 
-## Šta burn-test može, a šta ne može da dokaže
+## Šta test sagorevanja može, a šta ne može da dokaže
 
 Test može pokazati da jedna konkretna kombinacija voska, stenja i prečnika radi prihvatljivo u posmatranim uslovima. Ne može garantovati isti rezultat sa drugom serijom voska, drugim stenjem, mirisom, većim prečnikom ili u drugoj prostoriji.
 
@@ -128,6 +142,8 @@ Za proizvode namenjene tržištu postoje dodatni zahtevi. Američki CPSC navodi 
 ## Bezbednost od požara je deo dizajna
 
 NFPA svaku zapaljenu sveću tretira kao otvoreni plamen. Držite je najmanje 30 cm od zapaljivih materijala, koristite čvrst držač na stabilnoj površini, udaljite kosu, široku odeću, decu i kućne ljubimce i ugasite je pre napuštanja prostorije ili spavanja [9]. Ne koristite sveće tamo gde se koristi medicinski kiseonik; za nestanak struje koristite baterijsko osvetljenje [9].
+
+Najbezbednija sveća nije ona sa najtradicionalnijim voskom, već ona čiji su materijali poznati, čiji su stenj i geometrija zajedno provereni, čiji je držač stabilan i čiji je plamen stalno pod nadzorom.
 
 ## Zaključak
 
