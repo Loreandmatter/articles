@@ -79,9 +79,9 @@ El afieltrado explota otro comportamiento de la misma lana. CCI señala que hume
 
 ## Empieza con fibra limpia y preparada
 
-Para una primera práctica con huso, empieza con **roving de lana limpio y seco u otra preparación lista para hilar**, no con un vellón crudo y sucio. University of Wisconsin Extension trata el lavado, el abierto, el cardado y el hilado con huso como habilidades distintas y usa roving procesado para principiantes ([UW Extension](https://washington.extension.wisc.edu/welcome-to-4-h/choosing-4-h-projects/wool-spinning-project/)).
+Para una primera práctica con huso, empieza con **mecha peinada o *roving* de lana limpia y seca u otra preparación lista para hilar**, no con un vellón crudo y sucio. University of Wisconsin Extension trata el lavado, el abierto, el cardado y el hilado con huso como habilidades distintas y usa *roving* procesado para principiantes ([UW Extension](https://washington.extension.wisc.edu/welcome-to-4-h/choosing-4-h-projects/wool-spinning-project/)).
 
-Si el roving está muy compacto, divídelo suavemente a lo largo o preestira un tramo corto para que las fibras puedan deslizarse sin tirones bruscos. No conviertas toda la preparación en una cinta fina de una vez; deja suficiente cuerpo para que las manos puedan dosificar la fibra.
+Si el *roving* está muy compacto, divídelo suavemente a lo largo o preestira un tramo corto para que las fibras puedan deslizarse sin tirones bruscos. No conviertas toda la preparación en una cinta fina de una vez; deja suficiente cuerpo para que las manos puedan dosificar la fibra.
 
 El lavado de vellón crudo es una operación distinta porque grasa, suciedad, temperatura, detergente y agitación pueden cambiar la fibra antes de hilar. Las recetas históricas de lavado quedan fuera de este método; el objetivo es hacer visible el **sistema estirado-torsión** con fibra ya preparada.
 
@@ -165,7 +165,7 @@ No son simplemente formas más rápidas de llegar al mismo producto. El hilo es 
 |---|---|---|
 | El simple se rompe repetidamente en puntos finos | Llega poca fibra o poca torsión a la zona estirada más débil | Acorta el estirado y deja entrar suficiente torsión antes de cargar la hebra |
 | El hilo forma sacacorchos apretados al relajarlo | Queda mucha torsión activa en el simple o el retorcido | Deja relajar una muestra corta y revisa el sentido antes de añadir más torsión |
-| Hilo muy grueso-fino o con grandes bultos | La alimentación o el estirado son irregulares | Abre/preestira la reserva y libera cantidades más pequeñas y repetibles |
+| Hilo muy grueso-fino o con grandes bultos | La alimentación o el estirado son irregulares | Abre o preestira la reserva y libera cantidades más pequeñas y repetibles |
 | La fibra deja de estirarse de repente | La torsión ha entrado en la reserva sin estirar | Pinza antes, abre la fibra detrás de la pinza, estira y solo después libera torsión |
 | El huso se detiene, bambolea o invierte a menudo | Arranque pobre, caída muy larga, cop descentrado o huso demasiado cargado pueden reducir la estabilidad | Acorta la longitud de trabajo y revisa cómo está enrollado el hilo en la varilla |
 | La unión con fibra nueva se separa | Solape insuficiente o la torsión no alcanza la unión | Aumenta el solape suelto y deja entrar torsión antes de cargar todo el peso del huso |
