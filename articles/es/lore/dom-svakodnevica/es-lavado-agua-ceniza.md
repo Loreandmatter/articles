@@ -43,6 +43,11 @@ dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-26T00:00:00.000Z"
 featured: false
 readTime: 10
+video:
+  youtubeId: "I5mcT942dcw"
+  title: "La colada antes de la lavadora — lejía de ceniza y lavaderos"
+  description: "Este repaso en italiano habla de la lejía de ceniza a partir de aproximadamente 3:02 y la sitúa en el contexto del lavado a mano y los lavaderos. El artículo explica el filtrado con tela descrito en el manuscrito de Núremberg. El vídeo aporta contexto histórico."
+  url: "https://www.youtube.com/watch?v=I5mcT942dcw"
 ---
 
 
