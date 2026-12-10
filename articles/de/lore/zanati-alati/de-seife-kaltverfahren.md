@@ -82,7 +82,7 @@ Beim **Kaltverfahren** wird eine vorbereitete Laugenlösung mit der formulierten
 
 Das **Heißverfahren** nutzt bewusst eine Heiz- oder Kochphase während der Verseifung. Auch hier steht am Anfang eine berechnete Fett-Alkali-Formel.
 
-**Melt-and-Pour** beginnt mit einer bereits verseiften Basis. Damit lassen sich Form, Farbe und Duft gestalten, doch der zentrale From-scratch-Schritt entfällt: Alkali und ausgewählte Fette werden nicht für eine neue Verseifungscharge aufeinander abgestimmt.
+**Melt-and-Pour** beginnt mit einer bereits verseiften Basis. Damit lassen sich Form, Farbe und Duft gestalten, doch der zentrale Schritt der Herstellung von Grund auf entfällt: Alkali und ausgewählte Fette werden nicht für eine neue Verseifungscharge aufeinander abgestimmt.
 
 ## Kontrollierter Ablauf im Kaltverfahren
 
@@ -112,7 +112,7 @@ Lassen Sie sie den in der Formulierung vorgesehenen Arbeitszustand erreichen. Ei
 
 ### 5. Öle und Fette vorbereiten
 
-Wiegen Sie jedes Öl oder Fett einzeln. Feste Fette nur so weit wie nötig sanft schmelzen, die Fettphase zusammenführen und in den vorgesehenen Arbeitsbereich kommen lassen. Bedeutende Abweichungen wie Überhitzung, Wiegekorrektur oder ein anderer Rohstoff-Lot gehören ins Protokoll.
+Wiegen Sie jedes Öl oder Fett einzeln. Feste Fette nur so weit wie nötig sanft schmelzen, die Fettphase zusammenführen und in den vorgesehenen Arbeitsbereich kommen lassen. Bedeutende Abweichungen wie Überhitzung, Wiegekorrektur oder eine andere Rohstoffcharge gehören ins Protokoll.
 
 ### 6. Emulsion bilden
 
@@ -145,7 +145,7 @@ Ein gutes Protokoll begleitet die Seife über das Einfüllen hinaus. HSCG beschr
 Dokumentieren Sie:
 
 - Formelversion und Chargencode;
-- Rohstoffidentitäten oder Lots und tatsächliche Gewichte;
+- Rohstoffidentitäten oder Chargennummern und tatsächliche Gewichte;
 - relevante Zeiten und Prozessbeobachtungen;
 - Abweichungen von der Masterformel;
 - Ausform- und Schneidedatum;
@@ -160,7 +160,7 @@ So wird der Prozess reproduzierbar. Tritt später ein Problem auf, liefert das P
 Einige Änderungen wirken klein, verändern Chemie oder Prozess aber so stark, dass neu gerechnet oder getestet werden muss:
 
 - ein Öl durch ein anderes ersetzen;
-- die Gesamtölmasse ändern, ohne abhängige Zutaten mitzuskalierten;
+- die Gesamtölmasse ändern, ohne abhängige Zutaten mitzuskalieren;
 - zwischen NaOH und KOH wechseln;
 - den Wassergehalt ändern, weil eine frühere Charge zu schnell oder zu langsam andickte;
 - ungeplante Säure, Salz, Zucker, Duftstoffe oder andere reaktive Zusätze einbringen;
@@ -194,7 +194,7 @@ Die FDA definiert traditionelle Seife in den USA über Alkalisalze von Fettsäur
 
 Diese Grenze ist rechtssystemabhängig. Wer Seife verkauft, muss daher die Vorschriften am Herstellungs- und Verkaufsort prüfen. Präzise Zutaten- und Chargenunterlagen erleichtern in jedem Fall Kennzeichnung, Rückverfolgbarkeit und Problemanalyse.
 
-## Die Fähigkeit, die From-scratch-Seife reproduzierbar macht
+## Die Fähigkeit, die Seife von Grund auf reproduzierbar macht
 
 Das Kaltverfahren wird zuverlässig, wenn jede Stufe auf dieselbe kontrollierte Formulierung zurückgreift: für die exakten Öle rechnen, genau das Berechnete wiegen, die Laugenlösung korrekt ansetzen, die Emulsion führen, tatsächliche Beobachtungen dokumentieren, unter bekannten Bedingungen reifen und nur eine Charge freigeben, die die festgelegten Qualitätskriterien erfüllt.
 
