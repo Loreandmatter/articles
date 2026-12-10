@@ -39,6 +39,11 @@ dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-27T00:00:00.000Z"
 featured: false
 readTime: 11
+video:
+  youtubeId: "Ln6vwHlcADQ"
+  title: "Grnčar pravi dvodelnu posudu za puter"
+  description: "Jonthepotter pokazuje kako se pravi keramička posuda za puter. Snimak pomaže da se vidi kako se dva dela uklapaju. Članak objašnjava vodenu barijeru i kako bezbedno čuvati puter."
+  url: "https://www.youtube.com/watch?v=Ln6vwHlcADQ"
 ---
 
 
