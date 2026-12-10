@@ -39,6 +39,11 @@ dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 11
 related: ["prirodno-susenje-voca-i-povrca"]
+video:
+  youtubeId: "pYpQyFDuAzQ"
+  title: "UC Davis – einen Solartrockner mit Kamin nutzen"
+  description: "Das Team zeigt die Vorbereitung der Lebensmittel, das Einsetzen der Trockensiebe und den Freiraum, in dem sich die Luft vor dem Trocknen erwärmt. Das Video zeigt eine Bauart. Der Artikel erklärt, wie man je nach Lebensmittel Trocknung, Feuchteausgleich und Lagerung beurteilt."
+  url: "https://www.youtube.com/watch?v=pYpQyFDuAzQ"
 ---
 <aside class="article-warning" role="note"><strong>Grenze des sicheren Verfahrens.</strong> Dieses Verfahren behandelt den Betrieb eines geschlossenen Solartrockners für Obst, Gemüse und Kräuter. Es ist kein allgemeines Verfahren für rohes Fleisch, Geflügel oder Fisch. Dafür sind produktspezifisch validierte Kontrollen nötig; USDA FSIS rät vom Sonnentrocknen von Fleisch für Jerky ab, weil eine gleichmäßige Erhitzung nicht gewährleistet werden kann. Trocknen sterilisiert Lebensmittel außerdem nicht. Chargen mit Schimmel, Schleim, Fehlgeruch oder anderen eindeutigen Verderbniszeichen gehören entsorgt.</aside>
 
