@@ -115,17 +115,17 @@ Diese fünf Variablen sind hilfreicher als die Frage, ob der Riser „hoch genug
 
 ## Warum ein Ofen „nicht raketet“
 
-Eine aktuelle Community-Frage beschrieb einen Ofen, dessen Feuer beim Schließen der Zuführung ausging und der keinen erwarteten Zug entwickelte.
+Eine aktuelle Praxisfrage beschrieb einen Ofen, dessen Feuer beim Schließen der Zuführung ausging und der keinen erwarteten Zug entwickelte.
 
 Das ist ein guter Diagnosefall, weil mehrere typische Fehler sichtbar werden.
 
 | Symptom | Zuerst prüfen |
 | --- | --- |
 | Feuer geht aus, sobald die Zufuhr eingeschränkt wird | Blockieren Brennstoff oder Rost den größten Teil des Primärluftwegs? |
-| Rauch/Flamme kommt aus dem Feed zurück | Gibt es eine nachgeschaltete Drossel, kalten/schwachen Zug, blockierten Auslass oder zu viel Brennstoffgas? |
+| Rauch/Flamme kommt aus der Brennstoffzufuhr zurück | Gibt es eine nachgeschaltete Drossel, kalten/schwachen Zug, blockierten Auslass oder zu viel Brennstoffgas? |
 | Ohne Topf funktioniert es, mit Topf nicht | Drosseln Topfabstand oder Skirt den Heißgasweg? |
 | Starkes Feuer, langsames Kochen | Umströmen die Gase den Topf, bewegen sie sich zu langsam oder heizen sie einen schweren Körper auf? |
-| Schnelles Kochen, aber viel Rauch/Ruß | Wurde Effizienz durch zu starke Luftdrossel oder Quenching unvollständiger Verbrennung erkauft? |
+| Schnelles Kochen, aber viel Rauch/Ruß | Wurde Effizienz durch zu starke Luftdrossel oder Abschrecken unvollständiger Verbrennung erkauft? |
 | Jeder Brennstoffsatz verhält sich anders | Variieren Größe, Feuchte und Beschickung des Holzes? |
 
 Diagnostizieren Sie nicht über das Geräusch.
@@ -184,12 +184,12 @@ Die Werkstattregel lautet: **vom gewählten Design aus berechnen, dann den kompl
 2. **Mit einer dokumentierten Designfamilie beginnen.** Nutzen Sie einen Aprovecho- oder anderen technisch dokumentierten Rocket-Plan als Basis und notieren Sie Quelle/Revision. Internetfotos sind Inspiration, keine Maße.
 3. **Kompletten Gasweg vor dem Schneiden zeichnen.** Brennstoffeinlass, Brennweg, Riser, Topfspalt/Skirt und Auslass markieren. Referenzquerschnitt und jede Verengung kennzeichnen.
 4. **Leichten hitzebeständigen Brennkern wählen.** Materialien passend zum dokumentierten Design einsetzen und den heißen Weg dämmen, ohne einen massiven Wärmespeicher zu bauen. Keine lackierten, verzinkten oder unbekannt beschichteten Schrotteile in den heißen Verbrennungs-/Abgasweg setzen.
-5. **Luftweg neben dem Brennstoff erhalten.** Feed/Rost so bauen, dass die vorgesehene Holzmenge nicht den gesamten Primärluftweg füllen kann. Wenn eine Abdeckung das Feuer erstickt, korrigieren Sie den Luftweg statt einfach den Kamin zu verlängern.
+5. **Luftweg neben dem Brennstoff erhalten.** Zufuhr/Rost so bauen, dass die vorgesehene Holzmenge nicht den gesamten Primärluftweg füllen kann. Wenn eine Abdeckung das Feuer erstickt, korrigieren Sie den Luftweg statt einfach den Kamin zu verlängern.
 6. **Riser, Auslass und Topfauflage trocken montieren.** Vor dem Feuer jede Kurve und jeden Spalt auf unbeabsichtigte Drossel prüfen. Der Topf muss stabil stehen und darf den Abgasweg nicht verschließen.
 7. **Topfspalt/Skirt aus dem konkreten Plan übernehmen.** 6 mm, 1/4 in oder 0,75-Flächenregel nicht ohne Kontext kopieren. Beabsichtigten Strömungsquerschnitt und Topfgeometrie erhalten.
 8. **Erste Brände draußen mit konsistent trockenem Brennstoff durchführen.** Für Vergleiche gleiche Brennstoffart, ähnliche Stückgröße und ähnliche Feuchte verwenden. Prototyp stabil auf nicht brennbarer Fläche mit Freiraum betreiben.
-9. **Den ganzen Abbrand beobachten, nicht nur die Flamme.** Startqualm, Rückpuffen, Flamme aus dem Feed, Zugänderung beim Aufsetzen des Topfs, Zeit/Nutzwärme, Brennstoffmenge und Zustand des Auslasses dokumentieren. Wenn möglich sind CO- und PM2.5-Messungen aussagekräftiger als „sieht rauchfrei aus“.
-10. **Nur eine Variable gleichzeitig ändern.** Einen Spalt, eine Dämmung, einen Einlasszustand oder eine Beschickungsart verändern und denselben Test wiederholen. Bei Rissen, Instabilität, Abgasleck, wiederholtem Backdraft oder Flamme/Rauch aus dem Feed nicht weiter betreiben.
+9. **Den ganzen Abbrand beobachten, nicht nur die Flamme.** Startqualm, Rückpuffen, Flamme aus der Zufuhr, Zugänderung beim Aufsetzen des Topfs, Zeit/Nutzwärme, Brennstoffmenge und Zustand des Auslasses dokumentieren. Wenn möglich sind CO- und PM2.5-Messungen aussagekräftiger als „sieht rauchfrei aus“.
+10. **Nur eine Variable gleichzeitig ändern.** Einen Spalt, eine Dämmung, einen Einlasszustand oder eine Beschickungsart verändern und denselben Test wiederholen. Bei Rissen, Instabilität, Abgasleck, wiederholtem Rückschlag oder Flamme/Rauch aus der Zufuhr nicht weiter betreiben.
 
 Das ist bewusst ein Verfahren zur Prototypkontrolle und keine universelle Zuschnittsliste.
 
@@ -201,7 +201,7 @@ Ein gut gebauter Rocket-Prototyp sollte mechanisch und thermisch lesbar sein.
 
 Achten Sie auf:
 - stabilen Sockel und Topfauflage;
-- einen Feed, der trotz Brennstoff den vorgesehenen Luftweg offen lässt;
+- eine Brennstoffzufuhr, die trotz Brennstoff den vorgesehenen Luftweg offen lässt;
 - gedämmten Heißweg ohne unnötige schwere Masse;
 - keine unbeabsichtigte plötzliche Querschnittsverengung;
 - Topf-/Skirt-Geometrie, die den Zug nicht zusammenbrechen lässt;
@@ -242,7 +242,7 @@ Das ist wichtig, weil ein Rocket stove sichtbar weniger rauchen und trotzdem CO 
 
 WHO schätzt in der Aktualisierung von 2025, dass etwa **2,1 Milliarden Menschen** weiterhin mit offenen Feuern oder ineffizienten Geräten und belastenden Brennstoffen/Technologien kochen. Wo verfügbar, sind sauberere Brennstoffe und Technologien vorzuziehen.
 
-Für Crafts & Tools gilt praktisch:
+Für die Werkstattpraxis gilt:
 
 **Verarbeitungsqualität und thermischer Wirkungsgrad sind nicht dieselbe Messgröße wie Gesundheitsschutz.**
 
@@ -255,7 +255,7 @@ Ein Rocket stove kann nach guter Anfangsleistung schlechter werden.
 Asche verengt den Luftweg. Ruß verkleinert Kanäle am Topf oder Auslass. Feuerfeste Teile reißen. Metallauflagen verziehen sich. Ein Skirt verschiebt sich. Eine Abgasfuge öffnet sich. Temperaturzyklen lockern eine Struktur.
 
 Prüfen Sie:
-- Feed und Rost auf Blockade;
+- Zufuhr und Rost auf Blockade;
 - Brennkammer auf Risse/Erosion;
 - Dämmung auf Einbruch oder Feuchtigkeit;
 - Topfauflage und Skirt auf Verformung;
