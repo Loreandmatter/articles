@@ -49,7 +49,6 @@ related: ["fr-prirodne-boje"]
 howToHeading: "Une méthode documentée à l’alun de potassium pour la laine et la soie"
 ---
 
-
 L’alun n’est pas un colorant. En teinture naturelle, c’est un **mordant** : un sel métallique qui prépare la fibre afin que de nombreux colorants puissent s’y fixer plus efficacement et plus uniformément. Le point important est de savoir de quel alun, de quelle fibre et de quel procédé il s’agit. Une recette adaptée à la laine ne doit pas être transposée telle quelle au coton ou au lin.
 
 Pour travailler de façon reproductible, la référence est le poids de la fibre sèche. Les teinturiers expriment souvent les ajouts en **WOF — weight of fibre**, c’est-à-dire en pourcentage du poids de fibre. Ainsi, 15% WOF signifie 15 g de produit pour 100 g de fibre sèche, et non 15% de l’eau du bain.
