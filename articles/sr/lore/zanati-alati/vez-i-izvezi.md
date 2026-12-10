@@ -50,7 +50,6 @@ featured: false
 readTime: 11
 ---
 
-
 <aside class="article-warning" role="note"><strong>Bezbednost:</strong> Vez koristi oštre igle i makaze. Radite uz dobro svetlo, igle čuvajte tamo gde se na njih ne može stati niti ih neko može progutati, i pravite pauze ako ponavljani pokreti šake postanu neprijatni.</aside>
 
 ## Vez počinje kada je podloga već napravljena
@@ -107,7 +106,7 @@ Ovaj sled je namenjen običnom savremenom vežbovnom komadu, ne istorijskom teks
 2. **Uskladite iglu i konac sa podlogom.** Ušica treba da primi konac bez krzanja, a igla da prolazi kroz tkaninu bez nepotrebno velike rupe. Kombinaciju najpre isprobajte na otpatku.
 3. **Prenesite ili označite motiv metodom primerenom tkanini.** Svaku uklonjivu olovku, transfer ili drugi način označavanja prvo testirajte na otpatku. Crtež vodi položaj bodova; ne sme oštetiti podlogu.
 4. **Postavite tkaninu u obruč ili ram.** Centrirajte radnu zonu i postepeno zatežite obruč. DMC savetuje čvrsto zategnutu površinu i upozorava da prejako zatezanje samih bodova može naborati tkaninu i izobličiti motiv. Ako pravac niti počne da se krivi ili motiv menja proporcije, ponovo namestite tkaninu umesto da samo jače zategnete obruč.
-5. **Učvrstite radni konac.** Za ravan dekorativni rad privremeni „waste/away knot“ ili prošivanje preko slobodnog kraja mogu izbeći trajnu kvržicu. DMC dokumentuje više načina i preporučuje da se završni kraj provuče ispod nekoliko postojećih bodova na naličju. Komad odeće koji se često pere može zahtevati drugačije učvršćivanje jer mu je namena drugačija.
+5. **Učvrstite radni konac.** Za ravan dekorativni rad privremeni pomoćni čvor (*waste* ili *away knot*) ili prošivanje preko slobodnog kraja mogu izbeći trajnu kvržicu. DMC dokumentuje više načina i preporučuje da se završni kraj provuče ispod nekoliko postojećih bodova na naličju. Komad odeće koji se često pere može zahtevati drugačije učvršćivanje jer mu je namena drugačija.
 6. **Najpre radite linije i tek onda procenjujte ispune.** Za konturu upotrebite bod unazad ili stabljikasti bod i pratite pravac svakog boda. Na krivini skratite bod umesto da dug ravni segment pokušavate da savijete oko luka.
 7. **Dodajte male pune površine uz kontrolisanu zategnutost.** Kod satenskog boda susedni bodovi treba da imaju dosledan pravac. Povucite konac samo dok ne legne na površinu; nema koristi od dodatnog zatezanja kada je bod već seo. Ako okolna tkanina počne da se uvlači, stanite i ispravite zategnutost pre dodavanja još guste ispune.
 8. **Pogledajte naličje pri promeni konca.** Dugi labavi prelazi mogu da se zakače, a gomila čvorova pravi tvrde izbočine. Naličje ne mora izgledati izložbeno, ali ne treba da bude toliko glomazno da menja način na koji lice leži.
@@ -135,9 +134,9 @@ To je ujedno i provera kvaliteta. Ujednačen razmak jeste važan, ali tehnički 
 |---|---|---|
 | Brojani vez | Mreža podloge | Ponavljani geometrijski ili šematski motivi |
 | Slobodni površinski vez | Nacrtan oblik i izbor položaja boda | Krivine, konture, senčeni ili puni motivi |
-| Beli vez i ažur | Struktura podloge, svetao konac i izvučene/isečene zone | Tekstura nastala i odsustvom i dodavanjem niti |
+| Beli vez i ažur | Struktura podloge, svetao konac i izvučene ili isečene zone | Tekstura nastala i odsustvom i dodavanjem niti |
 | Reljefni, perlasti ili metalni vez | Dodati materijali, podloga ili pričvršćeni elementi | Reljef, sjaj i teža površinska struktura |
-| Ukrasno krpljenje i darnovanje | Oštećenje, oslabljena zona i put ojačanja | Popravka koja može postati vidljiv ukras |
+| Ukrasno krpljenje i štopanje | Oštećenje, oslabljena zona i put ojačanja | Popravka koja može postati vidljiv ukras |
 
 Granice se mogu preklapati. Prednji bod može biti i konstrukcioni i ukrasni. Popravljena rupa može namerno ostati vidljiva. Ali vez ne treba da preuzme čitave procese predenja, tkanja ili bojenja vlakana; to su zasebni zanati sa sopstvenim odlukama o materijalima.
 
