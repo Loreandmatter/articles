@@ -50,10 +50,9 @@ readTime: 10
 related: []
 ---
 
-
 <aside class="article-warning" role="note"><strong>Préparer le suif et fabriquer du savon présentent des risques différents.</strong> La fonte travaille avec de la graisse liquide très chaude, capable de provoquer de graves brûlures. Transformer le suif en savon implique généralement de l'hydroxyde de sodium corrosif, susceptible de léser gravement la peau et les yeux. Gardez la fonte et le travail avec l'alcali comme deux opérations contrôlées et distinctes, utilisez du matériel et une protection adaptés et ne transformez pas une proportion historique en formulation moderne.</aside>
 
-Le suif est une **matière première**, pas une méthode de savonnerie. Il s'agit d'une graisse animale fondue et séparée, traditionnellement surtout bovine ou ovine, qui peut constituer une partie ou la totalité de la phase grasse d'une formulation. Son intérêt ne vient pas uniquement de son origine animale : son mélange d'acides gras saturés à longue chaîne et mono-insaturés lui donne un comportement physique différent de nombreux huiles végétales liquides.
+Le suif est une **matière première**, pas une méthode de savonnerie. Il s'agit d'une graisse animale fondue et séparée, traditionnellement surtout bovine ou ovine, qui peut constituer une partie ou la totalité de la phase grasse d'une formulation. Son intérêt ne vient pas uniquement de son origine animale : son mélange d'acides gras saturés à longue chaîne et mono-insaturés lui donne un comportement physique différent de nombreuses huiles végétales liquides.
 
 Le même suif peut donc être employé dans un procédé moderne à froid, à chaud ou dans un autre système contrôlé. Historiquement, des graisses animales ont aussi été combinées à des alcalis issus de cendres. Le suif est le matériau ; la méthode est ce qu'on lui fait ensuite.
 
@@ -136,7 +135,7 @@ Tissu conjonctif, solides brunis et autres débris ne font pas partie d'une grai
 
 La graisse évolue pendant le stockage. Une odeur forte de vieux, de rance, aigre ou autrement anormale est une raison de mettre le lot en doute ou de le rejeter, pas de la masquer avec un parfum. Les critères de qualité du Codex pour le suif comestible comprennent indice d'acide, indice de peroxyde, matières volatiles et impuretés insolubles précisément parce que la qualité d'une graisse ne se résume pas à son apparence.
 
-Ces limites alimentaires ne sont pas utilisées ici comme spécifications du savon fini. Elles montrent que humidité, acides gras libres, oxydation et impuretés sont des propriétés mesurables de la matière première.
+Ces limites alimentaires ne sont pas utilisées ici comme spécifications du savon fini. Elles montrent que l'humidité, les acides gras libres, l'oxydation et les impuretés sont des propriétés mesurables de la matière première.
 
 ### Identité et historique du lot
 
