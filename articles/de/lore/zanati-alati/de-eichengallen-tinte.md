@@ -147,7 +147,7 @@ Nicht sofort große Mengen Eisen hinzufügen. Sofortige Dunkelheit und chemische
 
 ### Partikel oder verstopfte Feder
 
-Das ist vor allem ein Trennungs- und Handhabungsproblem. Grobe Stoffe absetzen lassen, sorgfältiger filtrieren und prüfen, ob ungelöste Bestandteile aus dem Gallauszug oder der Eisenquelle stammen. Mehr Gummi arabicum entfernt keinen Gries.
+Das ist vor allem ein Trennungs- und Handhabungsproblem. Grobe Stoffe absetzen lassen, sorgfältiger filtrieren und prüfen, ob ungelöste Bestandteile aus dem Gallauszug oder der Eisenquelle stammen. Mehr Gummi arabicum entfernt keinen Grieß.
 
 ### Die Tinte blutet stark im Papier aus
 
@@ -206,7 +206,7 @@ Die Herstellung lässt sich am besten als Kette kontrollierter Umwandlungen vers
 
 **Gallmaterial → Tanninauszug → Eisen-Tannin-Reaktion → Fließeinstellung → filtrierte Tinte → getesteter Schriftzug**
 
-Jeder Übergang hat einen anderen Fehlermodus. Schwache Extraktion wird nicht durch mehr Bindemittel repariert. Gries wird nicht durch mehr Eisen beseitigt. Schlecht geleimtes Papier wird nicht durch dunklere Tinte verbessert. Zu viel Gummi arabicum verbessert keine Tanninextraktion.
+Jeder Übergang hat einen anderen Fehlermodus. Schwache Extraktion wird nicht durch mehr Bindemittel repariert. Grieß wird nicht durch mehr Eisen beseitigt. Schlecht geleimtes Papier wird nicht durch dunklere Tinte verbessert. Zu viel Gummi arabicum verbessert keine Tanninextraktion.
 
 Diese Prozesssicht ist nützlicher als die Suche nach einem legendären "perfekten mittelalterlichen Rezept". Sie erklärt auch, wie historische Hersteller mit schwankenden Rohstoffen arbeiten konnten: Erfolgreiche Praxis bedeutete, die Charge zu beobachten und die tatsächlich problematische Stufe anzupassen.
 
