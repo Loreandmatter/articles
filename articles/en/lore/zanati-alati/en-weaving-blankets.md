@@ -48,7 +48,6 @@ readTime: 10
 related: ["tkanje"]
 ---
 
-
 <aside class="article-warning" role="note">
 **A loom stores tension, and weaving involves repetitive movement, pinch points, and sharp tools.** Secure the loom, keep fingers clear when advancing or releasing a tensioned warp, use scissors and threading hooks deliberately, and take breaks during long sessions. Fibre dust or dyes can also irritate sensitive skin or airways. Follow the instructions for the specific loom and yarn you use.
 </aside>
