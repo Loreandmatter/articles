@@ -52,7 +52,6 @@ featured: false
 readTime: 10
 ---
 
-
 <aside class="article-warning" role="note"><strong>Hot wax and an open flame are separate hazards.</strong> Molten beeswax can cause serious burns, while a finished candle is an ignition source. Melt wax with controlled indirect heat in suitable equipment, keep water and unstable containers out of the hot-wax setup, and never heat wax over an exposed flame. During use, keep the candle in a stable non-combustible holder, at least 30 cm (1 ft) from anything that can burn, and extinguish it whenever you leave the room or go to sleep [9].</aside>
 
 A beeswax candle looks simple because most of its engineering is hidden in two materials: **fuel and wick**. The wax has to melt near the flame, move through the wick, vaporize and burn at a rate that the candle geometry can sustain. If any part of that chain is mismatched, the same wax can produce a weak flame, persistent smoke, excessive dripping, tunnelling or an oversized flame.
