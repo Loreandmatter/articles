@@ -48,7 +48,6 @@ readTime: 10
 related: ["tkanje"]
 ---
 
-
 <aside class="article-warning" role="note">
 **Un métier à tisser emmagasine de la tension et le travail comporte des gestes répétitifs, des zones de pincement et des outils coupants.** Stabilisez le métier, gardez les doigts à l'écart du mécanisme lorsque vous avancez ou relâchez une chaîne tendue, manipulez ciseaux et crochets avec contrôle et faites des pauses lors des longues séances. La poussière de fibres et certains colorants peuvent aussi irriter la peau ou les voies respiratoires sensibles. Suivez les consignes du métier et du fil réellement utilisés.
 </aside>
@@ -77,7 +76,7 @@ Comme contexte archéologique concret explicitement catalogué comme couverture,
 
 Des pièces plus tardives montrent d'autres façons de produire chaleur et structure. Le Metropolitan Museum of Art catalogue par exemple un fragment égyptien de couverture ou de dessus des IIIe–Ve siècles, en lin et laine ; une frange et une lisière conservées indiquent qu'il s'agissait du coin d'une pièce plus grande, tandis qu'un velours de boucles de trame ajoutait de la chaleur.
 
-Les traditions historiques et vivantes répondent aussi différemment au problème du grand textile. L'Arizona State Museum documente des couvertures navajo tissées sur métier vertical Pueblo-Navajo en tapisserie, avec quatre bords finis et des cordons de renfort intégrés pendant le tissage. Les coverlets du Smithsonian comprennent overshot, sergé, double étoffe et d'autres structures sur métiers à cadres. Les collections galloises montrent à la fois des couvertures étroites assemblées et de larges doubles étoffes plus tardives. Ce sont des traditions distinctes, non les étapes d'une évolution universelle.
+Les traditions historiques et vivantes répondent aussi différemment au problème du grand textile. L'Arizona State Museum documente des couvertures navajo tissées sur métier vertical Pueblo-Navajo en tapisserie, avec quatre bords finis et des cordons de renfort intégrés pendant le tissage. Les couvre-lits (*coverlets*) du Smithsonian comprennent l'*overshot*, sergé, double étoffe et d'autres structures sur métiers à cadres. Les collections galloises montrent à la fois des couvertures étroites assemblées et de larges doubles étoffes plus tardives. Ce sont des traditions distinctes, non les étapes d'une évolution universelle.
 
 ## Choisir fil, armure et métier comme un seul système
 
