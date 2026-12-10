@@ -136,8 +136,8 @@ Für die historische Rekonstruktion besteht die verlässlichste Arbeit darin, Au
 
 Aschenalkali liegt zeitlich und verfahrenstechnisch vor mehreren nachfolgenden Anwendungen. Diese Grenzen müssen gewahrt bleiben:
 
-- **Seifenherstellung:** Aschenlauge liefert das Alkali für die Reaktion mit Fetten. Die Chemie und Ausgewogenheit von Fett und Lauge gehören in den eigenen Artikel [Seife aus Fett und Asche](/de/lore/dom-svakodnevni-zivot/sapun-mast-pepeo-lye/).
-- **Wäsche und Reinigung:** Aschenlaugen dienten traditionell als Waschflüssigkeit, wobei Textilverträglichkeit, Schmutzlösung und Spülen im Vordergrund stehen. Dies gehört zu [Aschewaschmittel](/de/lore/dom-svakodnevni-zivot/deterdzent-od-pepela/) und [Aschenwäsche mit Tuchfilter](/de/lore/dom-svakodnevni-zivot/pranje-pepelnom-vodom-cedilo/).
+- **Seifenherstellung:** Aschenlauge liefert das Alkali für die Reaktion mit Fetten. Die Chemie und Ausgewogenheit von Fett und Lauge gehören in den eigenen Artikel [Seife aus Fett und Asche](/de/lore/haus-alltag/de-fett-asche-laugenseife/).
+- **Wäsche und Reinigung:** Aschenlaugen dienten traditionell als Waschflüssigkeit, wobei Textilverträglichkeit, Schmutzlösung und Spülen im Vordergrund stehen. Dies gehört zu [Aschewaschmittel](/de/lore/haus-alltag/de-asche-waschmittel/) und [Aschenwäsche mit Tuchfilter](/de/lore/haus-alltag/de-aschewasser-waesche/).
 - **Textilveredlung:** Auch dort kamen alkalische Bäder zum Einsatz; Faserverhalten und Prozessführung bilden jedoch eigenständige Bereiche.
 
 Hier bleibt der Fokus auf dem **Material vor diesen Anwendungen**: Wie wird aus Asche eine alkalische Flüssigkeit, was kann sie enthalten, warum schwankt jede Charge und wie wurde sie historisch eingeschätzt?
