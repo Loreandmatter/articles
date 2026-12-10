@@ -42,7 +42,6 @@ readTime: 11
 related: ["prirodne-boje"]
 ---
 
-
 <aside class="article-warning" role="note">
 **La tinta ferrogálica es un material de escritura reactivo, no una mezcla doméstica inofensiva.** Las sales de hierro pueden irritar la piel y los ojos, y una tinta mal equilibrada puede dañar papel, pergamino, plumillas metálicas, tejido y superficies de trabajo. Siga la información de seguridad del proveedor para cualquier sal de hierro que utilice, proteja ojos y piel, emplee utensilios claramente etiquetados y no destinados a alimentos, y trabaje solo con pequeñas cantidades controladas. Nunca pruebe una reconstrucción sobre un documento original o valioso. Los tratamientos de conservación corresponden a especialistas formados.
 </aside>
@@ -112,7 +111,7 @@ No use "hacerla lo más negra posible" como regla de control. Añadir más hierr
 
 ### 4. Ajustar el manejo con goma arábiga
 
-La goma arábiga no está principalmente para crear el color. Modifica el flujo, la suspensión, la adhesión y el comportamiento bajo la pluma. Añádala o ajústela después de observar cómo se comporta el líquido reaccionado.
+La goma arábiga no está principalmente para crear el color. Modifica el flujo, la suspensión, la adhesión y el comportamiento bajo la pluma. Añádala o ajústela después de observar cómo se comporta el líquido tras la reacción.
 
 El objetivo es un fluido que llegue a la punta, deje un trazo controlado y no se comporte como pegamento. Si la pluma arrastra, la tinta forma hilos o aparece una película gruesa en la plumilla, aumentar el aglutinante va en la dirección equivocada.
 
@@ -122,7 +121,7 @@ Filtre de nuevo si quedan partículas visibles. Pase la tinta únicamente a un r
 
 Los lotes de prueba pequeños son preferibles a producir un gran volumen antes de saber cómo interactúan los materiales.
 
-### 6. Probar en papel prescindible antes de escribir algo importante
+### 6. Probar en papel de prueba antes de escribir algo importante
 
 Use papel de prueba parecido al soporte previsto. Haga varios trazos, deje que se sequen y oscurezcan y después inspeccione tanto la línea como el papel.
 
@@ -152,7 +151,7 @@ Es principalmente un problema de separación y manejo. Deje sedimentar la materi
 
 ### La tinta se abre demasiado sobre el papel
 
-Pruebe primero el papel. Un papel muy absorbente o poco encolado puede dispersar casi cualquier tinta acuosa. Compare la misma tinta en otra hoja desechable antes de reformular. Si el papel es adecuado, examine después la dilución general y el comportamiento del aglutinante.
+Pruebe primero el papel. Un papel muy absorbente o poco encolado puede dispersar casi cualquier tinta acuosa. Compare la misma tinta en otra hoja de prueba antes de reformular. Si el papel es adecuado, examine después la dilución general y el comportamiento del aglutinante.
 
 ### La tinta está pegajosa, arrastra o se seca pesadamente en la plumilla
 
