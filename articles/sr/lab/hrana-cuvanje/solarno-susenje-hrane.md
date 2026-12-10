@@ -39,6 +39,11 @@ dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 11
 related: ["prirodno-susenje-voca-i-povrca"]
+video:
+  youtubeId: "pYpQyFDuAzQ"
+  title: "UC Davis — upotreba solarne sušare sa dimnjakom"
+  description: "Ekipa sa UC Davis pokazuje pripremu namirnica, raspored poslužavnika i prostor u kome se vazduh zagreva pre nego što pređe preko hrane. Prikazan je jedan tip sušare. Provere osušenosti, kondicioniranje i čuvanje zavise od namirnice i opisani su u članku."
+  url: "https://www.youtube.com/watch?v=pYpQyFDuAzQ"
 ---
 <aside class="article-warning" role="note"><strong>Granica bezbednog postupka.</strong> Ovaj postupak se odnosi na rad zatvorene solarne sušare za voće, povrće i začinsko bilje. Nije opšti postupak za sirovo meso, živinu ili ribu. Za te namirnice potrebne su posebno proverene temperature i drugi kontrolni koraci; USDA FSIS ne preporučuje sušenje mesa na suncu za jerky zato što se ne može obezbediti stalna toplota. Sušenje takođe ne steriliše hranu. Seriju sa buđi, sluzi, neprijatnim mirisom ili drugim jasnim znakovima kvarenja treba baciti.</aside>
 
