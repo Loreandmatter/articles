@@ -18,7 +18,7 @@ originCanonical: true
 originCountries: ["Iraq"]
 tags: ["ofícios", "ferramentas", "métodos tradicionais", "lã", "fiação", "têxteis", "história"]
 coverImage: "/images/pt/lore/zanati-alati/pt-la-fiacao-feltro/cover.webp"
-coverImageAlt: "Mãos a fiar lã com uma fusaiola"
+coverImageAlt: "Mãos a fiar lã com um fuso"
 gallery: []
 sources:
   - title: "Penn Museum — Spindle Whorl 31-52-378, Tepe Gawra"
@@ -79,9 +79,9 @@ A feltragem explora outro comportamento da mesma lã. O CCI assinala que humidad
 
 ## Comece com fibra limpa e preparada
 
-Para um primeiro exercício, use **roving de lã limpo e seco ou outra preparação pronta a fiar**, em vez de velo cru e sujo. A University of Wisconsin Extension trata lavagem, abertura, cardagem e fiação com fuso como competências distintas e fornece roving processado aos principiantes ([UW Extension](https://washington.extension.wisc.edu/welcome-to-4-h/choosing-4-h-projects/wool-spinning-project/)).
+Para um primeiro exercício, use ***roving* de lã limpo e seco ou outra preparação pronta a fiar**, em vez de velo cru e sujo. A University of Wisconsin Extension trata lavagem, abertura, cardagem e fiação com fuso como competências distintas e fornece *roving* processado aos principiantes ([UW Extension](https://washington.extension.wisc.edu/welcome-to-4-h/choosing-4-h-projects/wool-spinning-project/)).
 
-Se o roving estiver muito compacto, divida-o suavemente no sentido longitudinal ou pré-estire uma pequena secção para que as fibras deslizem sem puxões fortes. Não transforme toda a preparação numa fita fina de uma só vez; deixe material suficiente para as mãos controlarem a alimentação.
+Se o *roving* estiver muito compacto, divida-o suavemente no sentido longitudinal ou pré-estire uma pequena secção para que as fibras deslizem sem puxões fortes. Não transforme toda a preparação numa fita fina de uma só vez; deixe material suficiente para as mãos controlarem a alimentação.
 
 A lavagem de velo cru é uma operação própria porque gordura, sujidade, temperatura, detergente e agitação podem alterar a fibra antes de começar a fiação. As receitas históricas de lavagem ficam fora deste método; o objetivo é tornar visível o **sistema estiramento–torção** usando fibra já pronta para trabalhar.
 
@@ -105,7 +105,7 @@ Não procure velocidade. A rotação útil é a que consegue controlar enquanto 
 
 ### 3. Aprenda com «parar e estirar»
 
-Para principiantes, é útil separar as duas tarefas. Dê ao fuso uma rotação controlada e depois **pare-o/estacione-o** para que não caia nem inverta enquanto estira a secção seguinte. Aperte o fio já formado logo abaixo da reserva de fibra para impedir que a torção armazenada suba cedo demais.
+Para principiantes, é útil separar as duas tarefas. Dê ao fuso uma rotação controlada e depois **pare-o (estacione-o)** para que não caia nem inverta enquanto estira a secção seguinte. Aperte o fio já formado logo abaixo da reserva de fibra para impedir que a torção armazenada suba cedo demais.
 
 Com a outra mão, extraia uma pequena quantidade de fibra. Quando a espessura estiver perto do desejado, alivie gradualmente a pinça e deixe a torção entrar na zona estirada. Volte a girar o fuso e repita.
 
@@ -165,9 +165,9 @@ Não são apenas formas mais rápidas de obter o mesmo produto. O fio é uma est
 |---|---|---|
 | O fio simples parte repetidamente em zonas finas | Chega pouca fibra ou pouca torção à zona estirada mais fraca | Encurte o estiramento e deixe entrar torção suficiente antes de carregar o fio |
 | O fio forma saca-rolhas apertados quando relaxa | Fica muita torção ativa no simples ou no fio retorcido | Deixe uma amostra curta relaxar e verifique a direção antes de acrescentar mais torção |
-| Fio muito grosso-fino ou com grandes grumos | Alimentação ou estiramento irregulares | Abra/pré-estire a reserva e liberte quantidades menores e mais repetíveis |
+| Fio muito grosso-fino ou com grandes grumos | Alimentação ou estiramento irregulares | Abra ou pré-estire a reserva e liberte quantidades menores e mais repetíveis |
 | A fibra deixa subitamente de se estirar | A torção entrou na reserva não estirada | Aperte mais cedo, abra a fibra atrás da pinça, estire e só depois liberte a torção |
-| O fuso pára, oscila ou inverte com frequência | Arranque fraco, queda longa, cop descentrado ou fuso demasiado cheio pode reduzir a estabilidade | Encurte a secção de trabalho e verifique como o fio está enrolado na haste |
+| O fuso para, oscila ou inverte com frequência | Arranque fraco, queda longa, cop descentrado ou fuso demasiado cheio pode reduzir a estabilidade | Encurte a secção de trabalho e verifique como o fio está enrolado na haste |
 | A união com nova fibra separa-se | Sobreposição curta ou torção insuficiente na união | Aumente a sobreposição solta e deixe entrar torção antes de suspender todo o peso do fuso |
 | A meada começa a emaranhar-se no acabamento húmido | Humidade, calor e movimento estão a promover feltragem | Pare a agitação e manipule com mais suavidade; não continue como se fosse fio comum |
 
