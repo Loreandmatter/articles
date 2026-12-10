@@ -37,6 +37,11 @@ dateCreated: "2026-06-07T00:00:00.000Z"
 dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 9
+video:
+  youtubeId: "hrsKwoBxz1M"
+  title: "How a California vineyard dries grapes on the vine"
+  description: "California Grown follows commercial raisin production, comparing grapes dried on paper trays with grapes left to dry on the vine. The footage is a field example for grapes. The article explains when open-air drying is suitable at home and how to check the fruit."
+  url: "https://www.youtube.com/watch?v=hrsKwoBxz1M"
 ---
 
 
