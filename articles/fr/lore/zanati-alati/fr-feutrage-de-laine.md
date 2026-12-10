@@ -18,7 +18,7 @@ originDisplay: "Altaï oriental, Russie actuelle · textiles et objets de feutre
 originCanonical: true
 tags: ["artisanat", "outils", "méthodes traditionnelles", "laine", "textiles", "feutrage", "histoire"]
 coverImage: "/images/fr/lore/zanati-alati/fr-feutrage-de-laine/cover.webp"
-coverImageAlt: "Feutrage traditionnel de la laine à feutrage humide de fibres de laine"
+coverImageAlt: "Feutrage traditionnel de la laine — feutrage humide de fibres de laine"
 gallery: []
 related: ["vuna-predenje-filc"]
 sources:
@@ -48,7 +48,6 @@ featured: false
 readTime: 12
 ---
 
-
 Le feutrage humide transforme directement des fibres de laine libres en textile non tissé. Il n'est pas nécessaire de filer d'abord un fil ni de partir d'une étoffe tissée. Les fibres sont disposées de manière contrôlée, mouillées puis soumises à une pression et à des mouvements progressivement plus marqués jusqu'à ce que la masse lâche devienne une feuille cohérente et plus dense.
 
 Sous le mot *feutrage*, trois procédés différents sont souvent confondus. **Le feutrage humide direct** part de fibres libres. **Le foulage ou fulling** fait rétrécir et consolide de manière contrôlée un textile de laine déjà tissé ou tricoté. **Le feutrage à l'aiguille** utilise des aiguilles barbelées pour emmêler mécaniquement les fibres et possède une autre histoire technique. Ici, l'accent est mis sur le feutrage humide direct, car la matière donne des repères lisibles : mouvement des fibres, cohésion de la feuille, rétrécissement et densité des bords indiquent l'étape suivante.
@@ -72,7 +71,7 @@ Le savon aide, mais ce n'est pas une colle. Dans une petite pratique manuelle, i
 | Procédé | Matière de départ | Action principale | Résultat typique |
 |---|---|---|---|
 | **Feutrage humide direct** | Laine libre apte à feutrer | Eau, pression progressive, frottement et roulage | Nouvelle feuille non tissée ou objet formé |
-| **Foulage / fulling** | Textile de laine déjà tissé ou tricoté | Action mécanique humide et rétrécissement contrôlés | Étoffe plus dense et consolidée |
+| **Foulage (*fulling*)** | Textile de laine déjà tissé ou tricoté | Action mécanique humide et rétrécissement contrôlés | Étoffe plus dense et consolidée |
 | **Feutrage à l'aiguille** | Laine libre ou laine appliquée sur un support | Pénétrations répétées avec des aiguilles barbelées | Formes sculptées, détails ou décor de surface |
 
 La distinction est pratique. Une méthode de foulage suppose qu'un fil et une structure textile existent déjà. Un tutoriel de feutrage à l'aiguille suppose des outils spécialisés et très pointus. Aucun des deux ne remplace l'apprentissage du moment où une laine libre et mouillée commence à se tenir comme une seule feuille.
@@ -95,10 +94,10 @@ Avant d'utiliser beaucoup de laine inconnue, faites un petit essai. Si une laine
 
 | Fibre de départ | À quoi s'attendre |
 |---|---|
-| Laine cardée / ruban connu pour feutrer | Meilleure référence pour apprendre le processus |
+| Laine cardée ou ruban connu pour feutrer | Meilleure référence pour apprendre le processus |
 | Laine très fine | Peut donner une surface douce et compacte ; exige toujours une pose régulière |
 | Laine plus grossière | Produit souvent une texture plus marquée et une main plus ferme |
-| Laine superwash / anti-rétrécissement | Est volontairement préparée pour résister au rétrécissement recherché ici |
+| Laine superwash ou anti-rétrécissement | Est volontairement préparée pour résister au rétrécissement recherché ici |
 | Mélange inconnu | Tester d'abord ; l'étiquette seule ne prédit pas toujours le résultat |
 
 ## Méthode représentative : un petit échantillon plat de feutre humide
@@ -177,7 +176,7 @@ Posez la pièce à plat, équarrissez-la ou ajustez les bords selon le besoin et
 | Problème | Cause probable | Correction utile |
 |---|---|---|
 | **Les fibres dérivent et des trous apparaissent au premier mouillage** | Trop d'eau libre ou trop de mouvement latéral avant formation du pré-feutre | Ajouter de fines mèches aux zones faibles, appuyer verticalement et réduire l'agitation initiale |
-| **La laine reste lâche et ne forme pas de feuille** | Laine superwash/anti-rétrécissement, mélange inadapté, manque d'humidité ou d'action mécanique | Comparer avec une laine connue pour feutrer avant de modifier toutes les autres variables |
+| **La laine reste lâche et ne forme pas de feuille** | Laine superwash ou anti-rétrécissement, mélange inadapté, manque d'humidité ou d'action mécanique | Comparer avec une laine connue pour feutrer avant de modifier toutes les autres variables |
 | **Les bords deviennent fins ou ondulés** | Disposition sèche inégale ou travail répété dans une seule direction | Corriger les bords au stade du pré-feutre et tourner régulièrement la pièce |
 | **Le centre est dense et les bords restent lâches** | Pression concentrée au centre | Travailler volontairement le pourtour et cesser de surtravailler le centre |
 | **L'échantillon rétrécit beaucoup plus dans un sens** | Roulage ou frottement orienté | Tourner d'environ 90° entre les cycles et mesurer les deux axes |
