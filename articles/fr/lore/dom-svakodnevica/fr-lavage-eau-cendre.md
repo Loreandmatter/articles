@@ -43,6 +43,11 @@ dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-26T00:00:00.000Z"
 featured: false
 readTime: 10
+video:
+  youtubeId: "I5mcT942dcw"
+  title: "La lessive avant la machine — cendres et lavoirs"
+  description: "Ce survol en italien aborde la lessive de cendre vers 3:02 et la replace dans l’histoire du lavage à la main et des lavoirs. L’article explique la filtration sur toile du manuscrit de Nuremberg. La vidéo sert de repère historique."
+  url: "https://www.youtube.com/watch?v=I5mcT942dcw"
 ---
 
 
