@@ -48,7 +48,6 @@ readTime: 10
 related: ["valjanje-vune-pust"]
 ---
 
-
 <aside class="article-warning" role="note">
 <strong>Vreteno je jednostavan alat, ali je i rotirajući teg koji može da padne.</strong> Držite stopala i lomljive predmete van putanje pada i prekinite rad ako su kukica, osovina ili pršljen labavi ili oštećeni. Karde i češljevi za vunu mogu imati oštre zupce, pa radnu šaku držite van njihove putanje. Pravite pauze ako ponavljano izvlačenje ili namotavanje opterećuje šaku, ručni zglob ili rame.
 </aside>
@@ -63,7 +62,7 @@ Terakotni pršljen vretena u Penn Museum-u, predmet **31-52-378**, potiče iz **
 
 Taj dokaz ima važnu granicu. Pršljen vretena nije specifičan za jednu vrstu vlakna: ista klasa alata može da prede vunu, lan ili druga vlakna. Višeizvorna studija *The Textile Revolution* izričito upozorava da pršljenovi i tegovi za razboj sami po sebi ne mogu da pokažu koje je vlakno obrađivano. Razvoj proizvodnje vune zato se rekonstruiše spajanjem ostataka tekstila, sklopova alata, podataka o ovčarstvu, promena u okruženju i kasnijih pisanih izvora ([eTopoi](https://www.topoi.org/publication/37614/)).
 
-Datovanje Tepe Gavre zato dokumentuje **rani datovani kontekst alata za predenje**, a ne „predenje vune je izmišljeno u Iraku 3700. p. n. e.“,  a još manje „tamo je izmišljeno filcanje“. Tradicije rada sa vunom razvijale su se u mnogim oblastima, dok se organska vlakna u arheološkom zapisu čuvaju mnogo ređe od pečene gline.
+Datovanje Tepe Gavre zato dokumentuje **rani datovani kontekst alata za predenje**, a ne „predenje vune je izmišljeno u Iraku 3700. p. n. e.“, a još manje „tamo je izmišljeno filcanje“. Tradicije rada sa vunom razvijale su se u mnogim oblastima, dok se organska vlakna u arheološkom zapisu čuvaju mnogo ređe od pečene gline.
 
 ## Šta pripremljenu vunu čini pogodnom za predenje
 
@@ -80,9 +79,9 @@ Filcanje koristi drugo ponašanje iste vune. CCI navodi da vlaga, toplota i meha
 
 ## Počnite čistim, pripremljenim vlaknom
 
-Za prvu vežbu na vretenu počnite **čistom, suvom vunenom trakom/rovingom ili drugim pripremljenim vlaknom**, a ne prljavim sirovim runom. University of Wisconsin Extension razdvaja pranje, rastresanje, kardanje i predenje na vretenu kao posebne veštine, a za početnike koristi već obrađeni roving ([UW Extension](https://washington.extension.wisc.edu/welcome-to-4-h/choosing-4-h-projects/wool-spinning-project/)).
+Za prvu vežbu na vretenu počnite **čistom, suvom vunenom predivenom trakom (*rovingom*) ili drugim pripremljenim vlaknom**, a ne prljavim sirovim runom. University of Wisconsin Extension razdvaja pranje, rastresanje, grebenanje (kardiranje) i predenje na vretenu kao posebne veštine, a za početnike koristi već obrađeni *roving* ([UW Extension](https://washington.extension.wisc.edu/welcome-to-4-h/choosing-4-h-projects/wool-spinning-project/)).
 
-Ako je roving zbijen, nežno ga podelite uzdužno ili kratko predizvucite tako da vlakna mogu da klize jedno pored drugog bez snažnog cimanja. Ne istanjujte celu pripremu odjednom; ostavite dovoljno mase da ruke mogu precizno da je doziraju.
+Ako je *roving* zbijen, nežno ga podelite uzdužno ili kratko predizvucite tako da vlakna mogu da klize jedno pored drugog bez snažnog cimanja. Ne istanjujte celu pripremu odjednom; ostavite dovoljno mase da ruke mogu precizno da je doziraju.
 
 Čišćenje sirovog runa je zasebna operacija jer masnoća, prljavština, temperatura, deterdžent i mešanje mogu promeniti vlakno pre nego što predenje počne. Istorijski recepti za pranje nisu deo ovog postupka; cilj je da se na vlaknu spremnom za rad jasno vidi **sistem izvlačenja i uvoja**.
 
@@ -106,7 +105,7 @@ Ne jurite brzinu. Korisna je ona rotacija koju možete da kontrolišete dok još
 
 ### 3. Učite metodom „zaustavi pa izvuci“
 
-Početniku je lakše da razdvoji dva posla. Zavrtite vreteno kontrolisano, zatim ga **zaustavite/parkirajte** tako da ne može da padne ili promeni smer dok izvlačite sledeći kratki deo. Prstima stegnite već formiranu nit odmah ispod zalihe vlakna da se uskladišteni uvoj ne popne prerano.
+Početniku je lakše da razdvoji dva posla. Zavrtite vreteno kontrolisano, zatim ga **zaustavite (parkirajte)** tako da ne može da padne ili promeni smer dok izvlačite sledeći kratki deo. Prstima stegnite već formiranu nit odmah ispod zalihe vlakna da se uskladišteni uvoj ne popne prerano.
 
 Drugom rukom izvucite malu količinu vlakna. Kada debljina približno odgovara niti koju želite, postepeno otpustite stisak i pustite uvoj u izvučenu zonu. Zatim ponovo zavrtite vreteno i ponovite.
 
@@ -121,9 +120,9 @@ Kada kontrola postane bolja, izvlačenje i rotacija vretena mogu da se odvijaju 
 
 ### 4. Namotajte pre nego što radna dužina postane nezgodna
 
-Kada se vreteno približi podu, kada nit postane preduga za dobru kontrolu ili kada se dovoljno pređe nakupi iznad vretena, zaustavite rad i namotajte gotovu nit na osovinu. Taj namotaj se često naziva **cop**.
+Kada se vreteno približi podu, kada nit postane preduga za dobru kontrolu ili kada se dovoljno pređe nakupi iznad vretena, zaustavite rad i namotajte gotovu nit na osovinu. Taj namotaj se često naziva **namotaj (*cop*)**.
 
-Ostavite dovoljno radne dužine da nit ponovo sprovedete kroz žleb ili kukicu i nastavite. Namotavajte tako da cop ostane stabilan i ne dodiruje pršljen niti ometa rotaciju.
+Ostavite dovoljno radne dužine da nit ponovo sprovedete kroz žleb ili kukicu i nastavite. Namotavajte tako da namotaj (*cop*) ostane stabilan i ne dodiruje pršljen niti ometa rotaciju.
 
 **Znak kvaliteta:** posle namotavanja vreteno slobodno visi i ponovo se čisto pokreće, bez sklizavanja niti sa osovine.
 
@@ -166,9 +165,9 @@ To nisu samo brži načini da se dobije isti proizvod. Pređa je linearna strukt
 |---|---|---|
 | Jednostruka nit se stalno kida na tankim mestima | Premalo vlakna ili premalo uvoja stiže u najslabiju izvučenu zonu | Skratite izvlačenje i pustite dovoljno uvoja pre opterećenja niti |
 | Pređa pravi tesne spirale čim je opustite | U jednostrukoj ili upredenoj niti ostalo je mnogo aktivnog uvoja | Opustite kratak uzorak i proverite smer pre dodavanja novog uvoja |
-| Pređa je izrazito debelo-tanka ili ima velike grudvice | Zaliha vlakna ili izvlačenje nisu ravnomerni | Otvorite/predizvucite vlakno i puštajte manje, ponovljivije količine |
+| Pređa je izrazito debelo-tanka ili ima velike grudvice | Zaliha vlakna ili izvlačenje nisu ravnomerni | Otvorite ili predizvucite vlakno i puštajte manje, ponovljivije količine |
 | Vlakno odjednom ne može da se izvlači | Uvoj je ušao u neizvučenu zalihu | Stegnite ranije, otvorite vlakno iza stiska, izvucite pa tek onda pustite uvoj |
-| Vreteno često staje, klati se ili menja smer | Loš početni zamah, predugačak pad, necentriran cop ili prepunjeno vreteno mogu remetiti rotaciju | Skratite radnu dužinu i proverite kako je pređa namotana na osovinu |
+| Vreteno često staje, klati se ili menja smer | Loš početni zamah, predugačak pad, necentriran namotaj (*cop*) ili prepunjeno vreteno mogu remetiti rotaciju | Skratite radnu dužinu i proverite kako je pređa namotana na osovinu |
 | Novi spoj vlakna se razdvaja | Preklop je premali ili uvoj nije stigao do spoja | Povećajte rastreseni preklop i pustite uvoj pre nego što spoj nosi punu težinu vretena |
 | Kanura počinje da se slepljuje pri mokroj završnoj obradi | Vlaga, toplota i kretanje podstiču filcanje | Zaustavite mehaničko kretanje i rukujte nežnije; nemojte nastaviti kao da je to obična pređa |
 
