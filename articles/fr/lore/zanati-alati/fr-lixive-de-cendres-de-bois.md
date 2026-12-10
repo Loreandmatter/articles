@@ -136,8 +136,8 @@ Pour une reconstitution historique, le travail le plus rigoureux consiste à doc
 
 L’alcali tiré des cendres se situe en amont de plusieurs pratiques artisanales. Il convient de bien délimiter chaque sujet :
 
-- **Savonnerie :** la lessive fournissait l’alcali pour réagir avec les corps gras. La chimie et l’équilibrage de ces matières relèvent de l’article dédié [Savon traditionnel de suif et de cendre](/fr/lore/dom-svakodnevni-zivot/sapun-mast-pepeo-lye/).
-- **Blanchissage et nettoyage :** les liqueurs de cendres servaient d’agent de lavage, où la compatibilité textile, le décollement des souillures et le rinçage sont essentiels. Cela correspond à [Lessive à la cendre](/fr/lore/dom-svakodnevni-zivot/deterdzent-od-pepela/) et [Lavage à l’eau de cendre filtrée](/fr/lore/dom-svakodnevni-zivot/pranje-pepelnom-vodom-cedilo/).
+- **Savonnerie :** la lessive fournissait l’alcali pour réagir avec les corps gras. La chimie et l’équilibrage de ces matières relèvent de l’article dédié [Savon traditionnel de suif et de cendre](/fr/lore/maison-quotidien/fr-savon-de-graisse-et-de-cendres/).
+- **Blanchissage et nettoyage :** les liqueurs de cendres servaient d’agent de lavage, où la compatibilité textile, le décollement des souillures et le rinçage sont essentiels. Cela correspond à [Lessive à la cendre](/fr/lore/maison-quotidien/fr-detergent-de-cendres/) et [Lavage à l’eau de cendre filtrée](/fr/lore/maison-quotidien/fr-lavage-eau-cendre/).
 - **Traitements textiles :** les bains alcalins intervenaient dans le traitement des fibres avec des exigences propres de conduite de procédé.
 
 Cet article se concentre sur le **matériau en amont de ces usages** : comment la cendre devient une liqueur alcaline, ce qu’elle renferme, pourquoi elle varie d’un lot à l’autre et comment on tentait jadis de l’évaluer.
