@@ -3,7 +3,7 @@ title: "Solarni dimnjak: fizika uzgona, aerodinamika zgrade i pasivno hlađenje"
 slug: "solarni-dimnjak"
 conceptId: "solarni-dimnjak"
 description: "Kako solarni dimnjak koristi sunčevu toplotu za pojačavanje prirodne ventilacije uzgonom. Dinamika fluida, ravan neutralnog pritiska, zaštita od povratnog toka i bezbednost ložišta."
-excerpt: "Solarni dimnjak je toplotni i vazdušni motor integrisan u omotač zgrade. Saznajte kako razlika gustine vazduha, visina stuba i pritisak vetra obezbeđuju kontinuirano provetravanje bez potrošnje električne energije."
+excerpt: "Solarni dimnjak koristi vazduh zagrejan suncem i uzgon da pomogne prirodnoj ventilaciji. Stvarni protok i efekat hlađenja zavise od zgrade, vremena, otvora i načina projektovanja."
 legacyCategory: "energija"
 era: "lore"
 topic: "gradnja-energija"
@@ -55,19 +55,16 @@ sources:
 ---
 
 <aside class="article-warning" role="note">
-**Kritična bezbednosna upozorenja za izmene na zgradi i potpritisak:**
-1. **Opasnost od povrata smrtonosnog ugljen-monoksida (CO):** Solarni dimnjak stvara stalni uzgonski potpritisak u objektu. Ako u kući postoje uređaji za grejanje sa prirodnom vučom (plinski bojleri, peći na drva ili pelet, otvoreni kamini), solarni dimnjak može nadjačati dimnjak ložišta i povući produkte sagorevanja nazad u boravišne prostorije. Klasični dimnjaci sa prirodnom vučom mogu popustiti već pri potpritisku od samo 3 do 5 Pa. Pre puštanja u rad solarnog dimnjaka obavezno ugradite sertifikovane elektronske detektore ugljen-monoksida i obezbedite direktan, nezavisan dovod spoljašnjeg vazduha za svako ložište.
-2. **Zaštita od širenja požara i dima:** Vertikalni vazdušni kanal deluje kao idealan put za širenje požara između spratova i krova. Na svim mestima gde kanal prolazi kroz protivpožarne zone ili međuspratne konstrukcije moraju se ugraditi sertifikovane protivpožarne i dimne klapne sa termičkim osiguračem.
-3. **Konstruktivni spojevi, termičko širenje i hidroizolacija:** Unutrašnjost solarnog dimnjaka tokom leta dostiže temperature od 70 °C do preko 85 °C. Standardne bitumenske trake i jeftini silikoni pucaju i cure pod ovim toplotnim naprezanjem. Koristite visokotemperaturne EPDM zaptivke, limene opšivke sa kliznim spojnicama za termičku dilataciju i kaljeno solarno staklo otporno na toplotne šokove.
+**Napomena o bezbednosti zgrade:** Solarni dimnjak može promeniti pritisak i strujanje vazduha u zgradi. Ako postoje uređaji na gorivo sa prirodnom vučom, stručnjak za zgrade ili ventilaciju treba da proceni i ispita zajednički rad ventilacije i ložišta; potpritisak u određenim uslovima može izazvati povrat produkata sagorevanja. Ulazak zemljišnog gasa, uključujući radon, zavisi od lokacije, otvora u temeljima i pritisnog bilansa i ne može se zaključiti samo na osnovu solarnog dimnjaka. Za prodore kanala i protivpožarno zaptivanje pratite lokalne propise i projekat za konkretnu zgradu. Ne postoji jedan prag pritiska ili temperatura aktiviranja klapne koji važi za sve zgrade.
 </aside>
 
-Solarni dimnjak je lako zamisliti kao običan crni limeni kanal postavljen na osunčanu fasadu ili krov. Međutim, u građevinskoj fizici on funkcioniše kao **termofluidni toplotni motor bez pokretnih delova**. Njegov rad ne zavisi samo od toplote apsorbera, već od hidrauličkog balansa celokupne zgrade.
+Solarni dimnjak koristi vazduh zagrejan suncem u uspravnom kanalu kako bi pomogao ventilaciji uzgonom. Njegov učinak zavisi od strujnih puteva i raspodele pritiska u celoj zgradi, a ne samo od temperature apsorbera.
 
-Vazduh koji dimnjak izbaci u atmosferu mora odnekud da se nadoknadi. Ako u zgradi nema pravilno dimenzionisanih otvora za svež vazduh, dimnjak će stvoriti potpritisak koji usisava prašinu kroz pukotine, uvlači vlagu iz podruma ili izaziva opasan povrat dimnih gasova iz peći. Koristan solarni dimnjak je zatvoren aerodinamički lanac:
+Vazduh koji napušta zgradu mora biti nadoknađen, ali može da ulazi kroz projektovane otvore ili nekontrolisane pukotine. Ako predviđeni put za nadoknadni vazduh nije dovoljan, promena pritiska može povući zemljišni gas, uključujući radon, kroz otvore u temeljima ili u određenim zgradama doprineti povratnom toku kod ložišta sa prirodnom vučom. To nisu neizbežne posledice svakog solarnog dimnjaka; rizik zavisi od zgrade, otvora, vremena, uređaja i načina rada. Dijagram prikazuje predviđeni put vazduha, a ne garanciju:
 
-$$\text{Ulaz svežeg vazduha} \longrightarrow \text{Boravišni prostor} \longrightarrow \text{Transferni otvori} \longrightarrow \text{Apsorberski kanal} \longrightarrow \text{Aspiracioni krovni izlaz}$$
+$$\text{Projektovani dovod spoljašnjeg vazduha} \longrightarrow \text{Boravišna zona} \longrightarrow \text{Transferni put} \longrightarrow \text{Sunčevo zagrejani kanal} \longrightarrow \text{Krovni izlaz}$$
 
-Kada se pravilno projektuje, solarni dimnjak obezbeđuje besplatnu ventilaciju, izvlači pregrejan vazduh iz potkrovlja i snižava temperaturu zgrade tokom letnjih žega.
+Kada je dobro projektovan, solarni dimnjak može doprineti prirodnoj ventilaciji i odvoditi topao vazduh iz zgrade. Ne garantuje određeni broj izmena vazduha niti manju potrebu za hlađenjem: učinak zavisi od sunčevog zračenja, razlike unutrašnje i spoljašnje temperature, vetra, otvora, geometrije kanala i regulacije.
 
 ## Fizika uzgona: kako sunčeva toplota pokreće vazduh
 
@@ -85,13 +82,13 @@ gde je:
 - $H$ — efektivna vertikalna visina solarnog dimnjaka ($\text{m}$),
 - $T_i$ i $T_o$ — apsolutna prosečna temperatura vazduha u kanalu i spoljašnjeg vazduha ($\text{K}$).
 
-Iz ove jednačine proističu dva ključna inženjerska pravila:
-1. **Visina stuba je presudna:** Uzgonski pritisak linearno raste sa vertikalnom visinom ($H$). Vertikalni dimnjak visine 4 metra stvara dvostruko jači potisak od kanala visine 2 metra pri istoj temperaturi.
-2. **Korisni protok vazduha:** Zapreminski protok ($Q$, u $\text{m}^3\text{/s}$) zavisi od raspoloživog pritiska i hidrauličkog otpora celog sistema:
+Pri istoj prosečnoj temperaturnoj razlici i referentnim uslovima, teorijski uzgonski pritisak raste sa vertikalnom visinom. Poređenje dimnjaka od 4 m i 2 m zato važi samo za teorijski pritisak pod tim pretpostavkama; ne znači da će protok vazduha biti dvostruko veći.
+
+Pojednostavljena procena protoka kroz jedan otvor glasi:
 
 $$Q = C_d \cdot A \cdot \sqrt{\frac{2 \cdot \Delta P}{\rho_0}}$$
 
-gde je $C_d$ koeficijent isticanja otvora (tipično $0{,}60\text{--}0{,}65$ za oštre ivice i rešetke), a $A$ efektivna slobodna površina poprečnog preseka.
+Ovde je $C_d$ koeficijent protoka, $A$ efektivna slobodna površina otvora, a $\rho_0$ referentna gustina vazduha; $\Delta P$ je razlika pritiska preko tog otvora. Koeficijent zavisi od geometrije otvora i uslova strujanja, pa ne postoji jedna vrednost koja važi za sve rešetke. Ova jednačina ne predviđa protok kroz celu zgradu: stvarni sistem ima gubitke na ulazu, transfernim otvorima, kanalu i izlazu, dok vetar i raspored temperatura menjaju pritisni bilans. Koristi je kao objašnjenje principa, ne kao jedini osnov za dimenzionisanje ventilacije.
 
 ### Geometrijski odnos dubine i visine kanala
 
@@ -102,22 +99,13 @@ Jedna od najčešćih grešaka u samogradnji je pravljenje preširokog ili preus
 
 ## Ravan neutralnog pritiska i dinamika vetra
 
-Da bi solarni dimnjak efikasno izvlačio vazduh iz prostorija, zgrada mora imati jasan pritisni profil.
-
-U svakoj prirodno ventilisanoj zgradi postoji **ravan neutralnog pritiska (NPP — Neutral Pressure Plane)**. To je horizontalna visina na kojoj je unutrašnji statički pritisak jednak spoljašnjem atmosferskom pritisku:
-- **Ispod NPP-a:** Unutrašnji pritisak je niži od spoljašnjeg (potpritisak), pa vazduh prirodno ulazi kroz prozore i otvore.
-- **Iznad NPP-a:** Unutrašnji pritisak je viši od spoljašnjeg (nadpritisak), pa vazduh teži da izađe napolje.
-
-Solarni dimnjak namerno podiže ravan neutralnog pritiska visoko u zgradi, iznad boravišnih prostora. Time se obezbeđuje da svi prozori i usisni otvori u zoni boravka ostanu u režimu usisavanja svežeg vazduha.
+Ravan neutralnog pritiska (NPP) korisna je teorijska predstava u analizi efekta dimnjaka: to je visina na kojoj su unutrašnji i spoljašnji statički pritisak jednaki. U stvarnoj zgradi njen položaj i raspored pritiska menjaju se u zavisnosti od pukotina i otvora, temperature, vetra, ventilatora i povezanih kanala. Solarni dimnjak utiče na to polje pritiska, ali ne postavlja pouzdano NPP uz krov niti garantuje da su sve boravišne prostorije u potpritisku.
 
 ### Pritisak vetra na krovu: pomoć ili opstrukcija
 
-Vetar stvara dinamičko polje pritiska oko zgrade koje može drastično pojačati ili potpuno poništiti rad solarnog dimnjaka:
-- **Navetna strana (pozitivan pritisak):** Ako se izlaz dimnjaka nalazi u zoni gde vetar udara direktno u krov ili parapet, stvara se nadpritisak koji gura vazduh nazad niz dimnjak (*backdrafting*).
-- **Zavetna strana i sleme (negativan pritisak):** Strujanje vetra preko slemena stvara usisavanje (Bernulijev efekat).
-- **Rešenje za krovni izlaz:** Na vrhu dimnjaka obavezno se postavlja aerodinamička kapa — rotirajući deflektor, kapa tipa H-pot ili statički aspirator. Ove kape pretvaraju kinetičku energiju vetra iz bilo kog pravca u negativan pritisak, sprečavajući udare vetra da blokiraju uzgon.
+Vetar stvara različite pritiske oko krova: može da pomogne uzgonu ili da mu se suprotstavi, a u nekim uslovima i da obrne smer strujanja. Efekat zavisi od smera i brzine vetra, oblika krova, položaja izlaza i ostatka puta vazduha. Krovna kapa može pomoći ako je odabrana za konkretno mesto, ali nijedan tip ne garantuje usisavanje pri svim uslovima vetra. Izbor i položaj izlaza zahtevaju projektovanje za konkretnu zgradu.
 
-## Noćni rad i problem obrnutog termosifona
+
 
 Česta zabluda je da solarni dimnjak može nesmetano da hladi kuću tokom cele noći. Nakon zalaska sunca fizika sistema se radikalno menja:
 1. **Obrnuti termosifon:** Noću staklena površina dimnjaka zrači toplotu ka vedrom nebu i brzo se hladi ispod temperature vazduha u kući. Vazduh u kanalu se hladi, postaje gust i težak, te počinje da propada naniže. Hladan vazduh se vraća u sobu, a izlaz dimnjaka počinje da usisava spoljašnji vazduh.
@@ -149,16 +137,16 @@ Ovaj vodič pruža sistematski pregled za inženjersku specifikaciju i puštanje
 4. **Izbor materijala apsorbera:** Koristite perforirani aluminijumski lim debljine 1–1,5 mm premazan mat crnom solarnom bojom bez VOC isparenja. Perforacija omogućava vazduhu da struji sa obe strane lima, čime se površina prenosa toplote udvostručuje.
 5. **Zastakljenje i zaptivanje:** Ugradite kaljeno solarno staklo niske emisije (debljine 4–6 mm). Zaptivanje izvedite UV-stabilnim i visokotemperaturnim EPDM profilima; izbegavajte standardne plastične lajsne koje se krive na temperaturama iznad 60 °C.
 6. **Dimenzionisanje ulaza i transfernih otvora:** Slobodna površina ulaznih otvora za svež vazduh u zgradi mora biti najmanje jednaka površini poprečnog preseka dimnjaka ($A_{\text{ulaz}} \ge A_{\text{kanal}}$). Unutrašnja vrata u boravišnim zonama moraju imati transferne rešetke sa prigušivačima zvuka.
-7. **Montaža nepovratnih i sigurnosnih klapni:** Na dnu kanala postavite gravitacionu nepovratnu klapnu, a na prodorima kroz krov protivpožarnu klapnu sa topljivim elementom (koji se aktivira na 72 °C).
+7. **Predvideti zaštitu od povratnog toka i požara:** Prepustite stručnom projektantu izbor zaštite od povratnog toka i protivpožarnih mera koje zahtevaju trasa kanala, uređaji i lokalni propisi. Ne pretpostavljajte da jedna vrsta klapne ili temperatura aktiviranja odgovara svakoj ugradnji.
 8. **Instalacija aspiracione kape i zaštitnih mreža:** Na vrhu izlaza ugradite aerodinamičku H-kapu i prohromsku zaštitnu mrežu sa otvorima od 2–3 mm (AISI 304) protiv ptica, glodara i insekata.
-9. **Funkcionalni test ventilacije dimnim ampulama:** Pre useljenja aktivirajte bezopasnu dimnu ampulu na ulazu u sobu tokom sunčanog dana. Pratite kretanje dima: dim mora ravnomerno proći kroz zonu disanja bez stvaranja mrtvih uglova, ući u dimnjak i biti potpuno izbačen na krovu u roku od nekoliko minuta.
-10. **Ispitivanje sigurnosti ložišta:** Uključite sve kuhinjske aspiratore, ventilatore u kupatilima i solarni dimnjak istovremeno. Profesionalnim mikromanometrom izmerite potpritisak u prostoriji sa peći ili bojlerom: razlika pritiska ne sme preći 3 Pa.
+9. **Ispitati protok vazduha:** Stručno lice treba da proveri protok i pritisak u reprezentativnim uslovima rada odgovarajućim metodama. Vizuelizacija dima, ako je primerena i bezbedno izvedena, samo je kvalitativna; ne utvrđuje broj izmena vazduha niti dokazuje bezbednost.
+10. **Proveriti bezbednost ložišta:** Ako postoje uređaji na gorivo sa prirodnom vučom, kvalifikovani tehničar treba da primeni odgovarajući postupak za proveru vuče i izlivanja dimnih gasova prema konkretnom uređaju. Ne postoji univerzalni granični pritisak; sistem ne treba koristiti ako dolazi do izlivanja produkata sagorevanja dok se uzrok ne otkloni.
 
 ## Dijagnostika kvarova i rešavanje problema
 
 | Simptom | Uzrok problema | Inženjerska korekcija |
 | --- | --- | --- |
-| **Miris dima iz peći ili kamina** | Opasan potpritisak u kući; dimnjak vuče vazduh kroz dimovod ložišta. | Odmah zatvorite dimnjak. Obezbedite zaptiveno, direktno spoljašnje ložišno napajanje vazduhom i ugradite CO detektore. |
+| **Izlivanje produkata sagorevanja ili alarm CO detektora** | Promena pritiska ili kvar uređaja/dimovoda može stvoriti opasnu situaciju; uzrok se ne može utvrditi samo na osnovu simptoma. | Ako se aktivira CO alarm ili se neko ne oseća dobro, napustite zgradu i pozovite hitnu službu. Kada je bezbedno, obustavite rad solarnog dimnjaka i pre ponovnog korišćenja zatražite stručnu proveru ložišta i strujanja vazduha. |
 | **Hladan vazduh duva iz dimnjaka noću** | Obrnuti termosifon usled noćnog hlađenja stakla na krovu. | Ugradite ili zamenite gravitacionu laku nepovratnu klapnu na dnu kanala; zatvorite izolovanu noćnu klapnu. |
 | **Dimnjak je vreo, ali vazduh u sobi stoji** | Premali ulazni otvori ili zatvorena unutrašnja vrata blokiraju pritisni put. | Povećajte slobodnu površinu usisnih rešetki ($A \ge A_{\text{kanal}}$) i ugradite transferne rešetke na sobnim vratima. |
 | **Kondenzacija i kapljanje vode niz staklo** | Unutrašnji vlažan vazduh udara u hladno staklo tokom jutra ili proleća. | Proverite nagib kanala i očistite kanale za odvod kondenzata na dnu rama; poboljšajte toplotnu izolaciju leđa dimnjaka. |
