@@ -12,7 +12,7 @@ body:
     attributes:
       label: Article URL, slug, or conceptId
       description: Paste the page link on loreandmatter.com or the Markdown file path under articles/.
-      placeholder: "e.g., https://loreandmatter.com/en/lore/crafts-tools/en-embroidery/ or articles/en/lore/zanati-alati/en-embroidery.md"
+      placeholder: "e.g., https://loreandmatter.com/en/lore/crafts-tools/en-embroidery/ or articles/en/lore/crafts-tools/en-embroidery.md"
     validations:
       required: true
   - type: dropdown
