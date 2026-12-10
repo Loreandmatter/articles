@@ -48,7 +48,6 @@ readTime: 10
 related: ["tkanje"]
 ---
 
-
 <aside class="article-warning" role="note">
 **Razboj drži osnovu pod naponom, a tkanje podrazumeva ponavljane pokrete, mesta priklještenja i oštre alatke.** Razboj mora biti stabilan; prste držite dalje od mehanizma pri zatezanju i popuštanju osnove, a makaze i kukice koristite kontrolisano. Kod dugog rada pravite pauze. Prašina od vlakana i pojedine boje mogu nadražiti osetljivu kožu ili disajne puteve. Pratite uputstvo konkretnog razboja i pređe koju koristite.
 </aside>
@@ -65,7 +64,7 @@ Zato tri odluke pripadaju početku, a ne kraju projekta:
 
 - **Završne mere:** odredite veličinu posle pranja ili druge završne obrade, ne samo širinu koju vidite u brdu razboja.
 - **Konstrukciona širina:** tkajte iz jednog komada ako razboj to omogućava, ili unapred projektujte dva ili više panela i način njihovog spajanja. Museum Wales dokumentuje starija velška ćebad od dve uske, ručno spojene tkane dužine, pre nego što su širi razboji postali uobičajeni.
-- **Završna obrada:** ista vuna, pamuk, lan ili mešana pređa može se različito ponašati posle pranja, valjanja/pustovanja, presovanja ili četkanja. Način održavanja je deo dizajna.
+- **Završna obrada:** ista vuna, pamuk, lan ili mešana pređa može se različito ponašati posle pranja, valjanja ili pustovanja, presovanja ili četkanja. Način održavanja je deo dizajna.
 
 Fokus je zato na odlukama specifičnim za ćebe. Opšte provlačenje niti i čitanje tkačkog nacrta jesu posebne veštine; ovde je glavno pitanje kako odabrano tkanje preneti na veliki tekstil bez gubitka željene mere, pada i kvaliteta ivice.
 
@@ -73,7 +72,7 @@ Fokus je zato na odlukama specifičnim za ćebe. Opšte provlačenje niti i čit
 
 Ćebe nije izmišljeno jednom, na jednom mestu. Organski tekstil se neravnomerno čuva, nazivi poput ćebeta, pokrivača, ogrtača, prostirke i prekrivača kreveta preklapaju se, a mnoge tkačke tradicije razvijale su se nezavisno.
 
-Kao konkretan arheološki kontekst koji je izričito označen kao ćebe, Museo Egizio katalogizuje laneno **„Blanket found on Merit's bed“** iz grobnice Khe i Merit u Deir el-Medini u Egiptu, datirano u **1425–1353. godinu p. n. e.** Muzej navodi lan kao materijal i mere 206 × 110 cm. Pošto je predmet katalogizovan baš kao ćebe, pruža čvrst dokumentovan kontekst; to nije tvrdnja da je Egipat „izumeo“ tkanje ćebadi niti da raniji pokrivači nisu postojali.
+Kao konkretan arheološki kontekst koji je izričito označen kao ćebe, Museo Egizio katalogizuje laneno **ćebe s Meritinog kreveta** (*„Blanket found on Merit's bed“*) iz grobnice Khe i Merit u Deir el-Medini u Egiptu, datirano u **1425–1353. godinu p. n. e.** Muzej navodi lan kao materijal i mere 206 × 110 cm. Pošto je predmet katalogizovan baš kao ćebe, pruža čvrst dokumentovan kontekst; to nije tvrdnja da je Egipat „izumeo“ tkanje ćebadi niti da raniji pokrivači nisu postojali.
 
 Kasniji sačuvani primeri pokazuju koliko se različito mogla graditi toplota i struktura. Metropolitan Museum of Art, na primer, čuva egipatski fragment pokrivača ili ćebeta iz 3–5. veka, od lana i vune; sačuvane rese i ivica pokazuju da je to bio ugao većeg komada, dok je petljasta potka doprinosila toploti.
 
@@ -85,7 +84,7 @@ Pređa za ćebe ne može se oceniti samo po tome kako klupko deluje pod prstima.
 
 | Izbor | Šta menja | Šta proveriti pre pune veličine |
 |---|---|---|
-| Vuna | Toplotu, elastičnost, mogućnost valjanja/pustovanja | Promenu površine, skupljanje, postojanost boje, željeni stepen zbijanja |
+| Vuna | Toplotu, elastičnost, mogućnost valjanja i pustovanja | Promenu površine, skupljanje, postojanost boje, željeni stepen zbijanja |
 | Pamuk | Težinu, upijanje, mekoću ili čvrstinu u zavisnosti od pređe | Pad posle obrade, težinu kada je mokar, skupljanje |
 | Lan i druga likasta vlakna | Čvrstinu, malu rastegljivost, specifičan opip | Ponašanje osnove pod naponom, gužvanje, habanje ivice, pad |
 | Mešavine i sintetika | Reakciju na toplotu, elastičnost, način održavanja | Ograničenja proizvođača i ponašanje stvarno obrađenog uzorka |
@@ -142,7 +141,7 @@ Preterano uvlačenje ivica često nastaje kada potka nema dovoljno dužine da pr
 Pomerajte osnovu u razumnim koracima i periodično ponavljajte iste provere:
 
 - merite širinu na liniji tkanja, ne samo pogledom;
-- gledajte obe strane zbog promašenih potki, dugih flotova, greške boje ili puknute osnove;
+- gledajte obe strane zbog promašenih potki, dugih slobodnih niti (flotova), greške boje ili puknute osnove;
 - upoređujte gustinu pribijanja sa odobrenim uzorkom;
 - pratite habanje ili olabavljivanje krajnjih niti;
 - kontrolišite napetost po celoj širini, posebno posle svakog pomeranja osnove.
