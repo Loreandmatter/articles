@@ -38,6 +38,11 @@ sources:
     url: "https://www.iter.org/fusion-energy/making-it-work"
   - title: "ITER — Remote maintenance of blanket and divertor assemblies"
     url: "https://www.iter.org/machine/supporting-systems/remote-handling"
+video:
+  youtubeId: "nWjatlsTnV4"
+  title: "KSTAR — how researchers study plasma operating modes"
+  description: "The Korea Institute of Fusion Energy discusses how KSTAR researchers study ways to sustain a high-performance plasma. It covers the experimental tokamak, a step toward researching a future power plant. The original video is in Korean."
+  url: "https://www.youtube.com/watch?v=nWjatlsTnV4"
 ---
 
 A tokamak can keep a gas hotter than the centre of the Sun suspended in magnetic fields. Running a power station asks more of it: can that hot plasma provide enough heat for the station to run itself and still supply the grid? South Korea’s programme offers a useful way to follow the steps between a plasma experiment and a power plant.
