@@ -37,6 +37,11 @@ dateCreated: "2026-06-07T00:00:00.000Z"
 dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 9
+video:
+  youtubeId: "hrsKwoBxz1M"
+  title: "Wie kalifornische Trauben am Rebstock trocknen"
+  description: "California Grown begleitet die gewerbliche Rosinenproduktion und vergleicht die Trocknung auf Papierunterlagen mit der Trocknung am Rebstock. Das Video bietet ein Beispiel aus dem Weinbau. Der Artikel erklärt, wann Obst zu Hause im Freien trocknen kann und wie man den Trocknungsgrad prüft."
+  url: "https://www.youtube.com/watch?v=hrsKwoBxz1M"
 ---
 
 
