@@ -58,6 +58,11 @@ featured: false
 readTime: 13
 related: ["spori-pescani-filter", "keramic-filter-voda"]
 howToHeading: "Postavite ogled sa peskom i aktivnim ugljem za nepitku vodu"
+video:
+  youtubeId: "Yv2lfSaeirw"
+  title: "Kako komunalno postrojenje koristi granulirani aktivni ugalj"
+  description: "Komunalno preduzeće Cape Fear objašnjava kako postrojenje Sweeney koristi granulirani aktivni ugalj za smanjenje koncentracije pojedinih jedinjenja PFAS. To je primer adsorpcije u sistemu sa nadzorom. Učinak tog postrojenja ne može se pripisati kućnom filteru od peska i uglja."
+  url: "https://www.youtube.com/watch?v=Yv2lfSaeirw"
 ---
 
 <aside class="article-warning" role="note"><strong>Samo za demonstraciju:</strong> vodu iz ovog filtera u boci nemojte piti niti koristiti za pripremu hrane. Ogled pokazuje filtraciju, ali ne potvrđuje mikrobiološku ni hemijsku bezbednost.</aside>
