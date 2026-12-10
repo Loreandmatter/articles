@@ -39,6 +39,11 @@ dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 11
 related: ["prirodno-susenje-voca-i-povrca"]
+video:
+  youtubeId: "pYpQyFDuAzQ"
+  title: "UC Davis — utiliser un séchoir solaire à cheminée"
+  description: "L’équipe montre la préparation des aliments, la disposition des claies et l’espace laissé à l’air pour se réchauffer avant de traverser le séchoir. La vidéo illustre un modèle précis. L’article détaille les vérifications de séchage, l’équilibrage de l’humidité et le stockage selon l’aliment."
+  url: "https://www.youtube.com/watch?v=pYpQyFDuAzQ"
 ---
 <aside class="article-warning" role="note"><strong>Limite de sécurité.</strong> Cette méthode concerne l'utilisation d'un séchoir solaire fermé pour les fruits, les légumes et les herbes. Il ne constitue pas un protocole générique pour la viande, la volaille ou le poisson crus. Ces aliments exigent des contrôles validés propres au produit ; l'USDA FSIS déconseille le séchage de la viande au soleil pour le jerky, car une chaleur régulière ne peut pas être garantie. Le séchage ne stérilise pas non plus les aliments. Jetez tout lot présentant moisissure, texture visqueuse, odeur anormale ou autre signe net d'altération.</aside>
 
