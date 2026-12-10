@@ -30,8 +30,6 @@ sources:
     url: "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-iron.html"
   - title: "Historic England — Webinar on the Conservation of Architectural Metalwork, Part 1"
     url: "https://historicengland.org.uk/education/training-skills/training/webinars/recordings/webinar-on-conservation-of-architectural-metalwork-part-1/"
-  - title: "Historic England — Practical Building Conservation: Glass and Glazing"
-    url: "https://historicengland.org.uk/images-books/publications/glass-glazing-conservation/glass-marketing-spreads/"
   - title: "Health Canada — Consumer Chemicals and Containers Regulations Reference Manual"
     url: "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/reference-manual-consumer-chemicals-containers-regulations/updates.html"
 language: "sr"
@@ -45,7 +43,6 @@ video:
 featured: false
 readTime: 10
 ---
-
 
 <aside class="article-warning" role="note">
 **Otpad natopljen sušivim uljem predstavlja stvaran požarni rizik.** Laneno ulje očvršćava oksidacijom, a ta reakcija oslobađa toplotu. Tanak film na metalu može da predaje tu toplotu okolini, dok ulje u zgužvanoj ili nagomilanoj krpi može da je zadrži i samostalno se zagreva. Nikada ne ostavljajte masne krpe zgužvane ili na gomili. Držite rad dalje od izvora paljenja i pratite uputstvo proizvoda i lokalna pravila protivpožarne zaštite za rukovanje i odlaganje. Ne zagrevajte nepoznat premaz i ne improvizujte mešavine rastvarača na osnovu ovih smernica.
@@ -182,7 +179,7 @@ Premaz može usporiti vlagu i kiseonik, ali ne može beskonačno nadoknađivati 
 
 ### Rđa je duboka, praškasta ili se ljušti
 
-To nije problem podešavanja premaza. Teška porozna korozija može zadržavati kontaminante, a vosak se naročito teško uklanja. Važne ili istorijske predmete treba da proceni konzervator.
+To nije problem podešavanja premaza. Duboka porozna korozija može zadržavati kontaminante, a vosak se naročito teško uklanja. Važne ili istorijske predmete treba da proceni konzervator.
 
 ## Mešani metali i legure bakra zahtevaju dodatni oprez
 
@@ -206,6 +203,6 @@ U Britaniji dokumentacija 19. veka čvrsto smešta laneno ulje u etabliranu prak
 
 ## Zaključak
 
-Vosak i laneno ulje najbolje je razumeti kao članove šire porodice barijernih završnih slojeva, a ne kao sastojke jednog čudesnog recepta protiv rđe. Pouzdano načelo je sistem održavanja: upoznajte metal, sačuvajte važne postojeće površine, kontrolišite aktivnu koroziju i kontaminaciju, tanko nanesite kompatibilan film, pustite ga da se ponaša ili očvrsne kako je predviđeno, čuvajte predmet suvim i ponovo ga pregledajte.
+Vosak i laneno ulje najbolje je razumeti kao članove šire porodice zaštitnih (barijernih) premaza, a ne kao sastojke jednog čudesnog recepta protiv rđe. Pouzdano načelo je sistem održavanja: upoznajte metal, sačuvajte važne postojeće površine, kontrolišite aktivnu koroziju i kontaminaciju, tanko nanesite kompatibilan film, pustite ga da se ponaša ili očvrsne kako je predviđeno, čuvajte predmet suvim i ponovo ga pregledajte.
 
 Za običan čelični alat taj pristup je korisniji od potrage za tačnim istorijskim odnosom sastojaka. Kod aktivne korozije, vrednih istorijskih površina, mešanih metala ili spoljašnjeg arhitektonskog gvožđa pravi odgovor može biti drugi sistem premaza — ili stručni konzervatorski savet — a ne još voska ili ulja.
