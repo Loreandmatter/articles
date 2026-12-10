@@ -3,7 +3,7 @@ slug: "fr-cheminee-solaire"
 conceptId: "solarni-dimnjak"
 title: "Cheminée solaire : physique de tirage, aérodynamique du bâtiment et rafraîchissement passif"
 description: "Comment une cheminée solaire exploite la chaleur solaire pour amplifier la ventilation naturelle par tirage thermique. Dynamique des fluides, plan de pression neutre et sécurité des appareils à combustion."
-excerpt: "Une cheminée solaire est un moteur thermique sans pièces mobiles intégré à l'enveloppe du bâtiment. Découvrez comment les écarts de masse volumique, la hauteur de gaine et la dynamique du vent assurent un rafraîchissement passif continu sans électricité."
+excerpt: "Une cheminée solaire utilise l'air chauffé par le soleil et le tirage thermique pour contribuer à la ventilation naturelle. Le débit et le rafraîchissement réels dépendent du bâtiment, de la météo, des ouvertures et de la conception."
 coverImage: "/images/fr/lore/gradnja-energija/fr-cheminee-solaire/cover.webp"
 coverImageAlt: "Cheminée solaire sur le toit d'un bâtiment"
 legacyCategory: "energija"
@@ -55,19 +55,16 @@ sources:
 ---
 
 <aside class="article-warning" role="note">
-**Avertissements critiques de sécurité bâtiment et gestion des dépressions :**
-1. **Risque mortel de refoulement de monoxyde de carbone (CO) :** Une cheminée solaire induit une dépression thermique permanente dans le bâtiment. Si le logement comporte des appareils de combustion à tirage naturel (chaudières ou chauffe-eau gaz, poêles à bois, cheminées ouvertes), la cheminée solaire peut vaincre le tirage des conduits de fumée et aspirer les gaz d'échappement toxiques dans les pièces de vie. Un tirage atmosphérique peut s'inverser dès 3 à 5 Pa de dépression. Installez impérativement des détecteurs de monoxyde de carbone certifiés et assurez une amenée d'air comburant étanche et indépendante pour chaque appareil de chauffage.
-2. **Propagation du feu et des fumées :** Une gaine verticale constitue un conduit d'évacuation idéal pour les flammes et les gaz chauds en cas d'incendie. Des clapets coupe-feu et pare-flammes certifiés avec fusible thermique (72 °C) doivent obligatoirement équiper toutes les traversées de planchers et séparations coupe-feu.
-3. **Étanchéité à l'eau et dilatation thermique :** À l'intérieur de la gaine vitrée, la température de l'air monte couramment entre 70 °C et 85 °C en plein été. Les mastics silicone bas de gamme et les bandes bitumineuses cuisent et se décollent sous ces contraintes thermiques répétées. Utilisez des joints en EPDM pour haute température, des solins métalliques avec coulisses de dilatation et du verre trempé solaire résistant aux chocs thermiques.
+**Note de sécurité du bâtiment :** Une cheminée solaire peut modifier les pressions et les parcours de l'air dans un bâtiment. En présence d'appareils à combustion à tirage naturel, un professionnel qualifié doit évaluer et vérifier leur fonctionnement conjoint avec la ventilation ; une dépression peut provoquer un refoulement des produits de combustion dans certaines conditions. L'entrée de gaz du sol, dont le radon, dépend du site, des ouvertures des fondations et de l'équilibre des pressions ; elle ne peut pas être déduite de la seule présence d'une cheminée solaire. Les traversées de conduit et la protection incendie doivent respecter les règles locales et le projet propre au bâtiment. Il n'existe pas de limite de pression ni de température de déclenchement de clapet universelle pour tous les bâtiments.
 </aside>
 
-On imagine souvent une cheminée solaire comme un banal conduit métallique noirci posé sur un pan de toiture ensoleillé. Du point de vue de la physique du bâtiment, il s'agit pourtant d'un **moteur thermique thermofluidique sans pièces en mouvement**. Son efficacité réelle dépend de l'équilibre aéraulique de l'ensemble de l'édifice, et non pas seulement de la température de sa plaque réceptrice.
+Une cheminée solaire utilise un conduit vertical réchauffé par le soleil pour contribuer à la ventilation par tirage thermique. Son effet dépend des parcours de l'air et de l'équilibre des pressions dans l'ensemble du bâtiment, pas seulement de la température de l'absorbeur.
 
-Chaque mètre cube d'air évacué en toiture doit obligatoirement être remplacé. Si les ouvertures d'admission d'air frais sont sous-dimensionnées, la cheminée met le logement en dépression, aspirant les poussières des cloisons, le radon du sous-sol ou les fumées toxiques des chaudières. Une installation fonctionnelle forme une chaîne aéraulique continue :
+L'air évacué d'un bâtiment doit être remplacé, mais l'air de compensation peut entrer par des ouvertures prévues ou par des fuites non maîtrisées. Si le parcours d'admission est insuffisant, les variations de pression peuvent faire entrer des gaz du sol, dont le radon, par des ouvertures dans les fondations ou, dans certains bâtiments, favoriser le refoulement des appareils à combustion à tirage naturel. Ce sont des risques conditionnels, pas des effets inévitables de toute cheminée solaire ; ils dépendent du bâtiment, des ouvertures, de la météo, des appareils et du fonctionnement. Le schéma représente un parcours prévu, pas une garantie :
 
-$$\text{Admission d'air frais} \longrightarrow \text{Espaces de vie} \longrightarrow \text{Grilles de transfert} \longrightarrow \text{Gaine réceptrice chauffée} \longrightarrow \text{Extracteur statique en toiture}$$
+$$\text{Entrée d'air extérieur prévue} \longrightarrow \text{Zone occupée} \longrightarrow \text{Parcours de transfert} \longrightarrow \text{Conduit chauffé par le soleil} \longrightarrow \text{Sortie en toiture}$$
 
-Bien dimensionnée, la cheminée solaire garantit un renouvellement d'air hygiénique et silencieux, évacue les masses d'air surchauffées sous toiture et allège considérablement la climatisation en période estivale.
+Bien conçue, une cheminée solaire peut contribuer à la ventilation naturelle et évacuer l'air intérieur chaud. Elle ne garantit ni un taux de renouvellement d'air donné ni une baisse des besoins de refroidissement : les résultats varient selon l'ensoleillement, l'écart de température intérieur–extérieur, le vent, les ouvertures, la géométrie du conduit et les dispositifs de régulation.
 
 ## Physique du tirage thermique : comment le soleil meut l'air
 
@@ -83,13 +80,13 @@ Où :
 - $H$ — hauteur verticale utile du conduit ($\text{m}$),
 - $T_i$ et $T_o$ — température moyenne absolue dans la gaine et à l'extérieur ($\text{K}$).
 
-Deux impératifs d'ingénierie se dégagent immédiatement de cette formule :
-1. **La hauteur verticale est déterminante :** La pression motrice croît de façon strictement linéaire avec la hauteur verticale ($H$). Un conduit vertical de 4 mètres engendre une force de tirage double de celle d'une gaine de 2 mètres pour un même gradient thermique.
-2. **Débit d'air extrait :** Le débit volumique réel d'air évacué ($Q$, en $\text{m}^3\text{/s}$) dépend de la force de tirage et des pertes de charge du circuit :
+À différence moyenne de température et conditions de référence identiques, la pression théorique de tirage augmente avec la hauteur verticale. La comparaison entre 4 m et 2 m décrit donc seulement la pression théorique dans ces conditions ; elle ne signifie pas que le débit d'air sera doublé.
+
+Une estimation simplifiée du débit à travers une ouverture unique s'écrit :
 
 $$Q = C_d \cdot A \cdot \sqrt{\frac{2 \cdot \Delta P}{\rho_0}}$$
 
-Où $C_d$ désigne le coefficient de décharge (typiquement $0{,}60\text{--}0{,}65$ pour les grilles et orifices à arêtes vives) et $A$ représente la surface libre effective de passage.
+Ici, $C_d$ est le coefficient de débit, $A$ la section libre effective de l'ouverture et $\rho_0$ la masse volumique de référence de l'air ; $\Delta P$ est la différence de pression de part et d'autre de cette ouverture. Le coefficient dépend de la géométrie de l'ouverture et des conditions d'écoulement : aucune valeur universelle ne convient à toutes les grilles. Cette équation ne prédit pas le débit d'un bâtiment entier : un système réel comporte aussi des pertes aux entrées, dans les parcours de transfert, le conduit et la sortie ; le vent et la répartition des températures modifient l'équilibre des pressions. Elle illustre le principe, mais ne suffit pas à dimensionner une installation de ventilation.
 
 ### Rapport géométrique optimal entre profondeur et hauteur
 
@@ -100,22 +97,13 @@ Une erreur classique en auto-construction consiste à réaliser une lame d'air t
 
 ## Le plan de pression neutre et la dynamique éolienne
 
-Pour que l'air soit efficacement extrait des pièces habitées, le bâtiment doit respecter un schéma de pression cohérent.
-
-Dans tout bâtiment ventilé naturellement, il existe un **Plan de Pression Neutre (PPN ou NPP — Neutral Pressure Plane)**. C'est le plan horizontal où la pression statique intérieure équivaut exactement à la pression atmosphérique extérieure :
-- **Sous le PPN :** La pression intérieure est inférieure à la pression extérieure (dépression) ; l'air extérieur entre naturellement par les fenêtres et grilles de ventilation.
-- **Au-dessus du PPN :** La pression intérieure est supérieure à la pression extérieure (surpression) ; l'air a tendance à s'échapper.
-
-La cheminée solaire a pour rôle de remonter artificiellement le plan de pression neutre au sommet du bâtiment. Toutes les pièces de vie restent ainsi en zone de dépression, garantissant que les entrées d'air fonctionnent en admission continue et non en refoulement.
+Le plan de pression neutre (PPN) est une simplification utile pour analyser l'effet de tirage : il désigne la hauteur où les pressions statiques intérieure et extérieure sont égales. Dans un bâtiment réel, sa position et le champ de pression varient selon la répartition des ouvertures et des fuites, la température, le vent, les ventilateurs d'extraction et les conduits reliés. Une cheminée solaire modifie ce champ de pression, mais ne place pas de manière fiable le PPN en toiture et ne garantit pas que toutes les pièces habitées soient en dépression.
 
 ### Impact des pressions du vent en toiture
 
-Le vent engendre des champs de pression dynamique qui peuvent assister ou contrecarrer le tirage :
-- **Pression au vent (surpression) :** Si la bouche d'extraction se situe dans une zone où le vent frappe la pente du toit, la surpression refoule l'air vers le bas du conduit (*tirage inversé dynamique*).
-- **Aspiration sous le vent (dépression) :** Le flux d'air rasant le faîtage crée une dépression dynamique selon le principe de Bernoulli.
-- **Terminaux statiques auto-aspirants :** Le sommet de la cheminée doit être muni d'un extracteur statique profilé — tel qu'un chapeau en H ou un aspirateur giratoire. Ces dispositifs exploitent les vents de toutes directions pour créer une dépression constante, interdisant tout refoulement d'air.
+Le vent crée des zones de pression différentes sur la toiture. Il peut renforcer ou contrarier le tirage et, dans certaines conditions, inverser le sens de l'écoulement. L'effet dépend de la direction et de la vitesse du vent, de la forme du toit, de l'emplacement de la sortie et des autres parcours d'air. Un terminal peut aider s'il est choisi pour le site, mais aucun ne garantit une aspiration dans toutes les conditions de vent. Le choix et le positionnement doivent être étudiés pour le bâtiment concerné.
 
-## Dynamique nocturne et phénomène de thermosiphon inversé
+
 
 Croire qu'une cheminée solaire refroidit passivement une habitation en continu 24 h sur 24 est une illusion. Dès le coucher du soleil, la thermodynamique s'inverse :
 1. **Thermosiphon inversé :** La vitre extérieure rayonne vers le ciel nocturne et refroidit rapidement en dessous de la température intérieure. L'air contenu dans la cheminée devient froid, lourd, et retombe par gravité dans les pièces de vie, aspirant de l'air frais par la toiture.
@@ -143,16 +131,16 @@ La cheminée solaire ne fabrique pas de froid par elle-même ; elle assure uniqu
 4. **Matériau de l'absorbeur :** Utiliser une tôle d'aluminium perforée de 1 à 1,5 mm revêtue d'une peinture solaire noir mat sans solvants volatils. Les perforations doublent la surface de contact thermique en laissant circuler l'air sur les deux faces.
 5. **Vitrage et étanchéité :** Installer un verre de sécurité trempé à faible teneur en fer (4 à 6 mm). Assurer la pose avec des profilés en EPDM haute température résistant aux cycles thermiques jusqu'à 85 °C.
 6. **Équilibrage des sections d'air :** La section libre cumulée des entrées d'air frais dans le bâtiment doit être au moins égale à la section transversale de la gaine ($A_{\text{entrée}} \ge A_{\text{gaine}}$). Munir les portes intérieures de grilles de détalonnage acoustiques.
-7. **Organes de sécurité :** Fixer un clapet anti-retour souple au pied du conduit et un clapet coupe-feu à déclenchement thermique (72 °C) aux traversées de planchers.
+7. **Prévoir les protections contre les refoulements et l'incendie :** Un concepteur qualifié doit définir les mesures nécessaires selon le tracé du conduit, les appareils et les règles locales. Ne supposez pas qu'un type de clapet ou une température de déclenchement convienne à toutes les installations.
 8. **Chapeau d'extraction et grille anti-nuisibles :** Coiffer la sortie d'un aspirateur statique en H et d'un grillage en inox AISI 304 (mailles de 2–3 mm) pour stopper les oiseaux, rongeurs et insectes.
-9. **Test aéraulique à la fumée :** Par journée ensoleillée, déclencher un générateur de fumée froide non toxique à l'entrée d'air principale. Vérifier que la fumée balaie les zones de respiration sans stagner dans les angles morts et s'évacue par le toit en moins de 3 à 5 minutes.
-10. **Contrôle de dépression des appareils de combustion :** Mettre en service simultanément hottes aspirantes, ventilateurs sanitaires et cheminée solaire. Mesurer avec un micro-manomètre la dépression au droit des poêles ou chaudières ; elle ne doit jamais dépasser 3 Pa.
+9. **Faire vérifier le débit d'air :** Un professionnel doit évaluer le débit et les pressions dans des conditions de fonctionnement représentatives, avec des méthodes adaptées. La visualisation par fumée, si elle est appropriée et réalisée sans danger, reste qualitative ; elle ne mesure pas le taux de renouvellement d'air et ne démontre pas la sécurité.
+10. **Vérifier la sécurité des appareils à combustion :** En présence d'appareils à tirage naturel, un technicien qualifié doit appliquer la procédure adaptée à l'appareil pour contrôler le tirage et les refoulements. Il n'existe pas de seuil de pression universel ; n'utilisez pas le système en cas de refoulement des produits de combustion avant correction du problème.
 
 ## Diagnostic des pannes et solutions correctives
 
 | Symptôme observé | Cause identifiée | Intervention technique requise |
 | --- | --- | --- |
-| **Odeur de fumée ou refoulement d'appareil à gaz** | Dépression excessive dans l'habitation tirant sur les conduits de cheminée. | Fermer immédiatement la cheminée solaire. Créer une prise d'air comburant directe vers l'appareil et tester les avertisseurs de CO. |
+| **Refoulement de produits de combustion ou alarme CO** | Une interaction de pression ou un défaut de l'appareil/du conduit peut créer une situation dangereuse ; le symptôme seul ne permet pas d'en déterminer la cause. | Si l'alarme CO se déclenche ou si des occupants se sentent mal, quittez le bâtiment et contactez les services d'urgence. Arrêtez la cheminée solaire lorsque cela peut être fait sans risque et faites contrôler l'appareil et les parcours d'air par un professionnel avant toute remise en service. |
 | **Courant d'air froid descendant du conduit la nuit** | Thermosiphon inversé provoqué par le refroidissement nocturne du vitrage. | Remplacer ou réparer le clapet anti-retour de pied de gaine ; fermer le registre d'isolation thermique nocturne. |
 | **Le conduit est brûlant mais l'air ne circule pas** | Blocage aéraulique : entrées d'air insuffisantes ou portes intérieures fermées. | Augmenter la section libre des grilles d'admission ($A \ge A_{\text{gaine}}$) et installer des grilles de transfert sous portes. |
 | **Condensation et coulures d'eau derrière le vitrage** | Air humide de la maison heurtant le verre froid lors des matinées de mi-saison. | Vérifier et déboucher les rainures de drainage en bas de feuillure ; renforcer l'isolation arrière de la gaine. |
