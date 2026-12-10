@@ -37,6 +37,11 @@ dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
 related: []
+video:
+  youtubeId: "zwRpZ_gKANE"
+  title: "Kwatja Ngkama — First Nations voices on water in Central Australia"
+  description: "Arrernte and Warlpiri elders and custodians describe their relationships with water places and how water knowledge is passed on. Their accounts give cultural context for the article’s discussion of soakages."
+  url: "https://www.youtube.com/watch?v=zwRpZ_gKANE"
 ---
 
 
