@@ -46,6 +46,11 @@ sources:
     url: "https://elt.eso.org/about/workinggroups/"
   - title: "NASA — Reading an exoplanet transmission spectrum"
     url: "https://science.nasa.gov/asset/webb/reading-an-earth-like-exoplanets-transmission-spectrum/"
+video:
+  youtubeId: "EKdFO8EgPEM"
+  title: "ESO’s ELT — aligning 798 mirror segments"
+  description: "ESO explains how the Phasing and Diagnostics Station will monitor the alignment of 798 segments so they work as one primary mirror. The clip illustrates how the telescope collects light before instruments can analyse it."
+  url: "https://www.youtube.com/watch?v=EKdFO8EgPEM"
 ---
 
 From Cerro Armazones in Chile’s Atacama Desert, ESO’s Extremely Large Telescope (ELT) will look for clues about distant worlds in the light they send our way. Its primary mirror will span 39 metres, but the most revealing result may be a small dip in a spectrum. That dip can help identify a gas in a planet’s atmosphere. Finding out where it came from takes more work.
