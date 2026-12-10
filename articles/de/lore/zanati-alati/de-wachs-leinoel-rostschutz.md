@@ -29,8 +29,6 @@ sources:
     url: "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-iron.html"
   - title: "Historic England — Webinar on the Conservation of Architectural Metalwork, Part 1"
     url: "https://historicengland.org.uk/education/training-skills/training/webinars/recordings/webinar-on-conservation-of-architectural-metalwork-part-1/"
-  - title: "Historic England — Practical Building Conservation: Glass and Glazing"
-    url: "https://historicengland.org.uk/images-books/publications/glass-glazing-conservation/glass-marketing-spreads/"
   - title: "Health Canada — Consumer Chemicals and Containers Regulations Reference Manual"
     url: "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/reference-manual-consumer-chemicals-containers-regulations/updates.html"
 language: "de"
@@ -135,7 +133,7 @@ Einen sehr dünnen, durchgehenden Film verteilen, ohne Pfützen, Läufer oder di
 
 - **Öl:** gleichmäßig geschützt, aber keine nassen Pfützen oder Läufer.
 - **Wachs:** nach dem Polieren kein weißlicher oder schmieriger Rückstand.
-- **Trocknender Ölfilm:** keine dicken glänzenden Reservoire, die wesentlich langsamer härten.
+- **Trocknender Ölfilm:** keine dicken glänzenden Ansammlungen, die wesentlich langsamer härten.
 
 Dicker ist nicht automatisch besser; eine schwere Schicht kann klebrig bleiben, Staub binden und spätere Kontrolle erschweren.
 
@@ -177,7 +175,7 @@ Das ist kein Problem der Filmeinstellung. Stark poröse Korrosion kann Verunrein
 
 ## Mischmetalle und Kupferlegierungen brauchen zusätzliche Vorsicht
 
-Eine Eisenbehandlung nicht automatisch auf Messing, Bronze, Kupfer oder Mischkonstruktionen übertragen. CCI weist darauf hin, dass Naturprodukte einschließlich Bienenwachs und Leinöl in bestimmten Kupferlegierungs-Kontexten unerwünschte Kupferseifenbildung fördern können. Was für blanken Stahl sinnvoll ist, ist nicht automatisch für jedes benachbarte Metall geeignet.
+Eine Eisenbehandlung nicht automatisch auf Messing, Bronze, Kupfer oder Mischkonstruktionen übertragen. CCI weist darauf hin, dass Naturprodukte einschließlich Bienenwachs und Leinöl bei bestimmten Kupferlegierungen unerwünschte Kupferseifenbildung fördern können. Was für blanken Stahl sinnvoll ist, ist nicht automatisch für jedes benachbarte Metall geeignet.
 
 ## Lebensmittel- und Präzisionsflächen
 
