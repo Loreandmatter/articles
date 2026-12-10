@@ -50,7 +50,6 @@ featured: false
 readTime: 10
 ---
 
-
 <aside class="article-warning" role="note"><strong>Fabricar jabón con hidróxido de sodio implica trabajar con una sustancia corrosiva.</strong> El hidróxido de sodio puede causar quemaduras graves en la piel y los ojos y libera mucho calor al disolverse en agua. Utiliza una formulación calculada para los aceites y el álcali exactos, protección adecuada para ojos, manos y piel, ventilación y equipo compatible; mantén a niños, animales y alimentos fuera de la zona de trabajo. No improvises la proporción de sosa, no uses aluminio y no supongas que un curado más largo puede reparar un lote fundamentalmente mal calculado. Si entra en contacto con la piel o los ojos, enjuaga inmediatamente con abundante agua y sigue las indicaciones de toxicología o asistencia médica en exposiciones importantes; no intentes neutralizar la sosa sobre el cuerpo con vinagre u otro ácido.</aside>
 
 El jabón de aceite de oliva se entiende mejor como una **tradición de material dentro del oficio más amplio de fabricar jabón**. El aceite de oliva aporta la fase grasa; un álcali transforma sus triglicéridos en sales de ácidos grasos —jabón— y glicerol. El cálculo general y el control del proceso pertenecen al oficio del jabón en conjunto. Aquí interesa específicamente cómo se comporta una pastilla rica en aceite de oliva, cómo se relacionan las antiguas tradiciones mediterráneas con el nombre posterior de Castilla y cómo evaluar el resultado sin atajos folclóricos.
@@ -155,7 +154,7 @@ Para prolongar la vida normal de una pastilla, deja que escurra y se seque entre
 El jabón de aceite de oliva pertenece a un sistema de materiales más amplio:
 
 - **Jabón desde cero** cubre el flujo general controlado del proceso en frío y los registros de lote.
-- **Jabón de sebo** cubre el renderizado de grasa animal y lo que aporta el sebo como materia prima.
+- **Jabón de sebo** cubre la fundición y purificación de grasa animal y lo que aporta el sebo como materia prima.
 - **Lejía de ceniza de madera** explica por qué la lejía histórica de ceniza es un material alcalino variable y no es intercambiable con un hidróxido moderno estandarizado.
 
 Mantener visibles estas fronteras hace el oficio más comprensible. El aceite de oliva explica la materia prima y el comportamiento característico de envejecimiento/espuma; el artículo general de jabón explica el proceso transferible.
