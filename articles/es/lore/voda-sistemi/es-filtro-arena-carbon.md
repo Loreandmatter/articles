@@ -58,6 +58,11 @@ featured: false
 readTime: 13
 related: ["spori-pescani-filter", "keramic-filter-voda"]
 howToHeading: "Montar un ensayo de arena y carbón para agua no potable"
+video:
+  youtubeId: "Yv2lfSaeirw"
+  title: "Cómo utiliza carbón activo granular una planta de tratamiento"
+  description: "La empresa de aguas de Cape Fear explica el uso de carbón activo granular en la planta de Sweeney para reducir determinados PFAS. Es un ejemplo de adsorción en una instalación supervisada. Su rendimiento no se puede atribuir al filtro casero de arena y carbón."
+  url: "https://www.youtube.com/watch?v=Yv2lfSaeirw"
 ---
 
 <aside class="article-warning" role="note"><strong>Solo para demostración:</strong> no beba el agua de este filtro de botella ni la use para preparar alimentos. El ensayo muestra la filtración, pero no acredita la seguridad microbiológica ni química.</aside>
