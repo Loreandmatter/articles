@@ -46,6 +46,11 @@ sources:
     url: "https://elt.eso.org/about/workinggroups/"
   - title: "NASA — Reading an exoplanet transmission spectrum"
     url: "https://science.nasa.gov/asset/webb/reading-an-earth-like-exoplanets-transmission-spectrum/"
+video:
+  youtubeId: "EKdFO8EgPEM"
+  title: "L’ELT de l’ESO — aligner les 798 segments du miroir"
+  description: "L’ESO explique comment une station de diagnostic surveillera l’alignement des 798 segments pour qu’ils fonctionnent comme un seul miroir primaire. La vidéo montre comment le télescope recueille la lumière que les instruments analyseront ensuite."
+  url: "https://www.youtube.com/watch?v=EKdFO8EgPEM"
 ---
 
 Au sommet du Cerro Armazones, dans le désert chilien de l’Atacama, l’Extremely Large Telescope (ELT) de l’Observatoire européen austral cherchera des indices sur des mondes lointains dans la lumière qui nous parvient. Son miroir principal fera 39 mètres de diamètre. L’un de ses résultats les plus révélateurs pourrait pourtant tenir à un minuscule creux dans un spectre. Ce creux peut signaler un gaz dans l’atmosphère d’une planète. Pour déterminer d’où il vient, il faut pousser l’enquête.
