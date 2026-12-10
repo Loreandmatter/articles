@@ -42,7 +42,6 @@ readTime: 11
 related: ["fr-prirodne-boje"]
 ---
 
-
 <aside class="article-warning" role="note">
 **L'encre ferro-gallique est un matériau d'écriture réactif, pas un mélange domestique inoffensif.** Les sels de fer peuvent irriter la peau et les yeux, et une encre mal équilibrée peut endommager le papier, le parchemin, les plumes métalliques, les tissus et les surfaces de travail. Suivez les informations de sécurité du fournisseur pour tout sel de fer utilisé, protégez les yeux et la peau, employez du matériel clairement étiqueté et non destiné aux aliments, et ne travaillez qu'avec de petites quantités contrôlées. Ne testez jamais une reconstitution sur un document original ou précieux. Les traitements de conservation relèvent de spécialistes formés.
 </aside>
