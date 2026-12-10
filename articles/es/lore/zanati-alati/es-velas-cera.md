@@ -52,7 +52,6 @@ featured: false
 readTime: 10
 ---
 
-
 <aside class="article-warning" role="note"><strong>La cera caliente y la llama abierta son riesgos distintos.</strong> La cera de abeja fundida puede causar quemaduras graves y una vela terminada es una fuente de ignición. Funda la cera con calor indirecto y controlado, en equipo adecuado, nunca directamente sobre una llama. Durante el uso, coloque la vela en un soporte estable y no combustible, al menos a 30 cm de cualquier material que pueda arder, y apáguela al salir de la habitación o antes de dormir [9].</aside>
 
 Una vela de cera de abeja parece sencilla porque casi toda su ingeniería está escondida en dos elementos: **combustible y mecha**. La cera debe fundirse junto a la llama, ascender como líquido por la mecha, vaporizarse y arder a una velocidad compatible con la geometría de la vela. Si el equilibrio falla, la misma cera puede producir una llama débil, humo persistente, goteo excesivo, túneles o una llama sobredimensionada.
@@ -71,33 +70,59 @@ El panal crudo tampoco es automáticamente cera apta para velas. Puede contener 
 
 El cuerpo sólido es el depósito de combustible. El calor forma un pequeño baño de cera alrededor de la mecha; el líquido asciende por **capilaridad**, se vaporiza cerca de la punta caliente y es ese vapor el que arde [6].
 
+Por esa retroalimentación, la mecha no es solo una cuerda que sostiene fuego:
+
 **calor de la llama → cera líquida → flujo capilar → vapor → combustión → más calor**
 
-La mecha, por tanto, no es solo una cuerda. Una mecha que aporta demasiado combustible puede elevar la velocidad de combustión; una demasiado pequeña puede producir una llama débil o un baño insuficiente. Experimentos con cera de abeja, parafina y soja muestran que la mecha y el combustible modifican de forma importante la velocidad de combustión y el diámetro del baño fundido [7].
+La tasa de suministro debe mantenerse equilibrada. Una mecha que aporta demasiado combustible puede elevar la velocidad de combustión; una demasiado pequeña puede producir una llama débil o un baño insuficiente. Experimentos con cera de abeja, parafina y soja muestran que la mecha y el combustible modifican de forma importante la velocidad de combustión y el diámetro del baño fundido [7].
 
 ## Por qué no existe una mecha universal
 
 La construcción de la mecha, su longitud expuesta, el diámetro de la vela, la cera y los aditivos forman un solo sistema. La FAO también indica que el grosor de la mecha debe guardar proporción con el diámetro de la vela y que la relación exacta se determina experimentalmente [4].
 
-Registre en cada prueba el lote de cera, la mecha concreta, el diámetro final, la longitud expuesta, los aditivos y el soporte previsto. Un resultado satisfactorio solo pertenece a esa combinación; cambiar cera, mecha, diámetro, colorante, perfume o mezcla exige una prueba nueva.
+Para una prueba reproducible, registre al menos:
+
+| Variable | Por qué importa |
+|---|---|
+| Origen o lote de cera | La cera real varía y las impurezas modifican el comportamiento de combustión. |
+| Tipo y trenzado de mecha | Cada trenzado y estructura fibrosa transporta y consume el combustible de distinto modo. |
+| Diámetro final de la vela | El diámetro cambia la cera disponible alrededor de la llama y la geometría del baño fundido. |
+| Longitud expuesta de mecha | Influye en la llama y debe controlarse durante el ensayo. |
+| Aditivos | Tinte, perfume o mezcla de ceras crean un nuevo sistema y exigen una prueba nueva. |
+| Soporte y entorno | La inclinación, las corrientes de aire y el calor cercano alteran la llama. |
+
+Una prueba de combustión satisfactoria solo pertenece a esa combinación ensayada; cambiar cera, mecha, diámetro, colorante, perfume o mezcla exige una prueba nueva.
 
 ## Un contexto histórico documentado, no una leyenda de invención
 
 Las sociedades antiguas utilizaron grasas, aceites, juncos, antorchas y lámparas, pero eso no demuestra una única fecha ni lugar de invención de la vela de cera. Conviene separar el uso del material de la evidencia de la vela como objeto luminoso.
 
-Plinio el Viejo describió en el siglo I d. C. cómo se lavaba, fundía, filtraba y refinaba la cera de los panales en el mundo romano [2]. Más directamente, el libro XIV de los *Epigramas* de Marcial, publicado hacia 84–85 d. C., incluye un **Cereus**, una vela de cera descrita expresamente como luz nocturna [1]. Por ello, la Italia romana de finales del siglo I ofrece un contexto documental conservador para este objeto concreto, no una reivindicación de invención.
+Plinio el Viejo describió en el siglo I d. C. cómo se lavaba, fundía, filtraba y refinaba la cera de los panales en el mundo romano [2]. Más directamente, el libro XIV de los *Epigramas* de Marcial, publicado hacia 84–85 d. C., incluye un **Cereus**, una vela de cera descrita expresamente como luz nocturna [1]. Por ello, la Italia romana de finales del siglo I ofrece un contexto documental directo y conservador para una vela de cera como objeto de iluminación.
+
+No se trata de una reivindicación de invención. La iluminación con mecha es más antigua, el uso de la cera es más antiguo y las tradiciones de velas de cera se desarrollaron después en muchas regiones.
 
 ## Proceso práctico: vela de cera de abeja sumergida a mano
 
+El objetivo no es copiar una única fórmula antigua, sino hacer una vela de prueba pequeña y documentada que permita evaluar limpieza de cera, centrado de mecha y engrosamiento gradual.
+
 1. **Identifique y limpie la cera.** Use cera de origen conocido, elimine residuos visibles y vuelva a filtrar la cera del apicultor si es necesario. Material con aditivos desconocidos, agua persistente o contaminación visible no es un combustible controlado [3][4].
+
 2. **Defina una sola prueba.** Anote lote de cera, producto de mecha, forma y diámetro final aproximado. Empiece con una unidad o una serie muy pequeña.
+
 3. **Prepare una mecha recta y centrada.** Use mecha de vela adecuada como punto de partida y manténgala tensa. La FAO describe también el encerado previo y el enfriamiento recto de la mecha en algunas técnicas [4].
+
 4. **Funda con calor indirecto controlado.** Use baño maría/doble recipiente o equipo específico. No ponga la cera directamente sobre una llama [4].
+
 5. **Funda suavemente, sin perseguir una cifra mágica.** La FAO cita unos 65 °C como ejemplo para el sumergido tradicional [4], pero la cera real tiene un intervalo de fusión y transiciones anteriores [3][5]. Deténgase si humea, se quema, espuma de forma anormal o el equipo pierde estabilidad.
+
 6. **Construya mediante inmersiones repetidas.** Sumerja la mecha recta, retírela de forma uniforme, deje que la capa nueva se asiente y repita. Cada ciclo debe añadir una capa fina; la técnica de inmersión y el enfriamiento entre capas afectan a la superficie [4].
+
 7. **Vigile forma y simetría.** Corrija a tiempo bultos, partículas, ondas profundas y bases torcidas. Una piel exterior endurecida no significa que toda la cera esté térmicamente fría [5].
+
 8. **Termine, enfríe por completo e identifique la prueba.** Solidifique en vertical, ajuste la base al soporte previsto y registre cera y mecha. No fuerce el enfriamiento en frigorífico o congelador solo por rapidez.
+
 9. **Haga una prueba de combustión supervisada.** Use el soporte previsto sobre una superficie despejada y no combustible. Observe estabilidad de llama, humo visible, goteo, túneles, comportamiento de la mecha y estabilidad física.
+
 10. **Rechace resultados inestables.** Humo persistente, llama anormalmente grande o errática, apagados repetidos, fusión muy unilateral, pérdida de estabilidad de la mecha o del soporte son motivos para terminar la prueba, enfriar y rediseñar.
 
 ## Lo que una prueba puede demostrar
@@ -117,6 +142,8 @@ Para productos comercializados existen requisitos adicionales. La CPSC estadouni
 ## La seguridad contra incendios forma parte del diseño
 
 La NFPA recomienda mantener la vela al menos a 30 cm de materiales combustibles, usar un soporte estable sobre una superficie despejada y apagarla antes de salir o dormir [9]. No use velas donde se emplee oxígeno médico; durante cortes de electricidad, utilice iluminación a batería [9].
+
+La vela más segura no es la que usa la cera más tradicional, sino aquella cuyos materiales se conocen, cuya mecha y geometría se han probado juntas, cuyo soporte es estable y cuya llama permanece bajo supervisión activa.
 
 ## Conclusión
 
