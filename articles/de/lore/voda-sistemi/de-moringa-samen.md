@@ -49,6 +49,11 @@ dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
 related: []
+video:
+  youtubeId: "V2WXA4kKUNg"
+  title: "Wie sich Schwebstoffe bei der Wasseraufbereitung zusammenlagern"
+  description: "Ab etwa 0:18 zeigt Denver Water Koagulation, Flockenbildung und Absetzen in einem Wasserwerk. Filtration und Desinfektion folgen als eigene Stufen. Das Video zeigt, warum sich Teilchen nach der Flockenbildung besser absetzen. Die Anlage verwendet andere Koagulanzien. Moringa allein macht Wasser nicht trinkbar."
+  url: "https://www.youtube.com/watch?v=V2WXA4kKUNg"
 ---
 <aside class="article-warning" role="note"><strong>Wichtiger Hinweis.</strong> Samen können Schwebstoffe bündeln und absetzen, aber Flockung, Sedimentation und Filtration sind keine Desinfektion. Trinkwasser braucht eine geprüfte Nachbehandlung nach örtlichen Vorgaben. Dieses Verfahren darf nicht zur Behandlung von Wasser verwendet werden, das vermutlich Treibstoff, Industriechemikalien, Pestizide, Schwermetalle oder radioaktive Stoffe enthält.</aside>
 
