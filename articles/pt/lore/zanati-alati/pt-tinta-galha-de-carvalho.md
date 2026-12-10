@@ -42,7 +42,6 @@ readTime: 11
 related: ["prirodne-boje"]
 ---
 
-
 <aside class="article-warning" role="note">
 **A tinta ferrogálica é um material de escrita reativo, não uma mistura doméstica inofensiva.** Os sais de ferro podem irritar a pele e os olhos, e uma tinta mal equilibrada pode danificar papel, pergaminho, penas metálicas, tecido e superfícies de trabalho. Siga as informações de segurança do fornecedor para qualquer sal de ferro utilizado, proteja os olhos e a pele, use equipamento claramente identificado e não destinado a alimentos, e trabalhe apenas com pequenas quantidades controladas. Nunca teste uma reconstrução num documento original ou valioso. O tratamento de conservação pertence a especialistas formados.
 </aside>
