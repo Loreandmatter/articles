@@ -1,0 +1,58 @@
+name: Report an error in an article
+description: Flag a factual inaccuracy, broken source link, translation mistake, or missing safety note.
+title: "[Error]: "
+labels: ["triage", "article-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Lore & Matter. Please provide as much detail as possible so editors can verify and fix the issue across affected languages.
+  - type: input
+    id: article
+    attributes:
+      label: Article URL, slug, or conceptId
+      description: Paste the page link on loreandmatter.com or the Markdown file path under articles/.
+      placeholder: "e.g., https://loreandmatter.com/en/lore/crafts-tools/en-embroidery/ or articles/en/lore/zanati-alati/en-embroidery.md"
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Primary language affected
+      options:
+        - English (en)
+        - Serbian (sr)
+        - German (de)
+        - Spanish (es)
+        - French (fr)
+        - Portuguese (pt)
+        - Multiple / All 6 languages
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Issue category
+      options:
+        - Factual error or outdated claim
+        - Historical date / origin attribution
+        - Safety or YMYL warning gap
+        - Translation / terminology / grammar
+        - Broken link or weak source
+        - Accessibility / formatting
+    validations:
+      required: true
+  - type: textarea
+    id: passage
+    attributes:
+      label: Affected passage and what is wrong
+      description: Quote the sentence or section heading and explain why it needs revision.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Suggested correction and supporting sources
+      description: Link credible primary documents, institutional guidance, standards, or peer-reviewed studies.
+    validations:
+      required: false
