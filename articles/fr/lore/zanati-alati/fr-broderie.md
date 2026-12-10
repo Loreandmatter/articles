@@ -50,7 +50,6 @@ readTime: 11
 related: ["tkanje", "vuna-predenje-filc", "prirodne-boje"]
 ---
 
-
 <aside class="article-warning" role="note"><strong>Sécurité :</strong> la broderie utilise des aiguilles et des ciseaux pointus. Travaillez avec un bon éclairage, rangez les aiguilles là où personne ne peut marcher dessus ni les avaler, et faites des pauses si les gestes répétés de la main deviennent inconfortables.</aside>
 
 ## La broderie commence après la fabrication du support
@@ -107,7 +106,7 @@ Cette séquence concerne une pièce d'exercice moderne ordinaire, pas un textile
 2. **Adaptez l'aiguille et le fil au support.** Le chas doit accepter le fil sans l'effilocher et l'aiguille doit traverser le tissu sans forcer un trou inutilement grand. Testez d'abord la combinaison sur une chute.
 3. **Transférez ou marquez le motif avec une méthode adaptée au tissu.** Testez tout stylo effaçable, matériau de transfert ou autre marquage sur une chute. Le dessin guide le placement des points ; il ne doit pas endommager le support.
 4. **Montez le tissu dans un tambour ou un cadre.** Centrez la zone de travail et serrez progressivement. DMC recommande une surface bien tendue et avertit que des points trop serrés peuvent froncer et déformer le dessin. Si le droit-fil commence à se courber ou si le motif change de proportions, replacez le tissu au lieu de simplement tendre davantage.
-5. **Fixez le fil de travail.** Pour une pièce décorative plate, un waste/away knot temporaire ou le fait de broder par-dessus une extrémité peut éviter un nœud permanent volumineux. DMC documente ces méthodes et recommande de terminer en passant la queue sous plusieurs points existants sur l'envers. Un vêtement lavable peut justifier une autre fixation parce que l'usure répétée change l'exigence.
+5. **Fixez le fil de travail.** Pour une pièce décorative plate, un nœud temporaire (*waste* ou *away knot*) ou le fait de broder par-dessus une extrémité peut éviter un nœud permanent volumineux. DMC documente ces méthodes et recommande de terminer en passant la queue sous plusieurs points existants sur l'envers. Un vêtement lavable peut justifier une autre fixation parce que l'usure répétée change l'exigence.
 6. **Travaillez les lignes avant de juger les remplissages.** Utilisez le point arrière ou le point de tige pour un contour et observez la direction de chaque point. Dans une courbe, raccourcissez le point plutôt que de forcer un long segment droit autour de l'arc.
 7. **Ajoutez de petites zones remplies avec une tension contrôlée.** Pour le passé plat, placez les points voisins dans une direction cohérente. Tirez seulement jusqu'à ce que le fil repose sur la surface ; continuer à tirer une fois le point posé ne l'améliore pas. Si le tissu alentour commence à rentrer, arrêtez-vous et corrigez la tension avant d'ajouter davantage de points denses.
 8. **Vérifiez l'envers en changeant de fil.** De longs passages lâches peuvent s'accrocher, tandis qu'un amas de nœuds crée des bosses dures. L'envers n'a pas besoin d'être parfait pour une exposition, mais il ne doit pas devenir si épais qu'il change la manière dont l'endroit repose.
@@ -135,9 +134,9 @@ C'est aussi un contrôle de qualité. Un espacement régulier compte, mais une l
 |---|---|---|
 | Broderie à fils comptés | La grille du support | Formes géométriques ou diagrammées répétées |
 | Broderie libre de surface | Une forme dessinée et le placement choisi des points | Courbes, contours, ombres ou motifs remplis |
-| Broderie blanche/ajourée | Structure du support, fil discret et zones tirées ou découpées | Texture créée autant par l'absence que par le fil ajouté |
+| Broderie blanche ou ajourée | Structure du support, fil discret et zones tirées ou découpées | Texture créée autant par l'absence que par le fil ajouté |
 | Relief, perles ou fils métalliques | Matériaux ajoutés, rembourrage ou éléments couchés | Relief, éclat et structure de surface plus lourde |
-| Reprisage/réparation décorative | Dommage, zone fragilisée et trajet de renforcement | Réparation pouvant devenir un ornement visible |
+| Reprisage ou réparation décorative | Dommage, zone fragilisée et trajet de renforcement | Réparation pouvant devenir un ornement visible |
 
 Les limites peuvent se chevaucher. Le point avant peut être structurel et décoratif. Un trou réparé peut rester volontairement visible. Mais la broderie ne doit pas absorber les processus complets du filage, du tissage ou de la teinture des fibres ; ce sont des métiers distincts avec leurs propres décisions matérielles.
 
