@@ -58,6 +58,11 @@ featured: false
 readTime: 13
 related: ["spori-pescani-filter", "keramic-filter-voda"]
 howToHeading: "Einen Sand-Aktivkohle-Versuch für Nichttrinkwasser aufbauen"
+video:
+  youtubeId: "Yv2lfSaeirw"
+  title: "Wie ein Wasserwerk granulierte Aktivkohle einsetzt"
+  description: "Der Wasserversorger Cape Fear erklärt, wie das Werk Sweeney mit granulierter Aktivkohle bestimmte PFAS verringert. Das ist ein Beispiel für Adsorption in einer überwachten Anlage. Ihre Leistung lässt sich nicht auf einen selbstgebauten Sand-Kohle-Filter übertragen."
+  url: "https://www.youtube.com/watch?v=Yv2lfSaeirw"
 ---
 
 <aside class="article-warning" role="note"><strong>Nur zur Demonstration:</strong> Das Wasser aus diesem Flaschenfilter weder trinken noch zur Lebensmittelzubereitung verwenden. Der Versuch zeigt Filtration, belegt aber keine mikrobiologische oder chemische Sicherheit.</aside>
