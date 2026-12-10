@@ -55,7 +55,7 @@ Za ponovljiv rad, polazna tačka je masa suvog vlakna. U bojadisanju se količin
 
 ## Šta stipsa menja — a šta ne
 
-Kalijumova stipsa, odnosno kalijum-aluminijum-sulfat, rastvara se u vodi i daje jonske oblike aluminijuma koji mogu da interaguju sa tekstilnim vlaknom i molekulima bojila kojima je potreban mordant. Tačna hemija zavisi od vlakna, sastava bojila, pH vrednosti i uslova kupke, pa je slika mordanta kao običnog „lepka“ između boje i tkanine previše pojednostavljena.
+Kalijumova stipsa, odnosno kalijum-aluminijum-sulfat, rastvara se u vodi i daje jonske oblike aluminijuma koji mogu da reaguju sa tekstilnim vlaknom i molekulima bojila kojima je potreban mordant. Tačna hemija zavisi od vlakna, sastava bojila, pH vrednosti i uslova kupke, pa je predstava o mordantu kao običnom „lepka“ između boje i tkanine previše pojednostavljena.
 
 Proteinska vlakna kao što su vuna i svila imaju hemijske grupe koje sa metalnim jonima reaguju drugačije od celuloznih vlakana kao što su pamuk i lan. Zato se i priprema razlikuje. Važno je i prethodno pranje: masnoća, ulja od predenja, apretura i prljavština mogu sprečiti ravnomerno kvašenje i kasnije dati šarenu boju iako je sama kupka sa mordantom bila pravilno napravljena.
 
@@ -114,7 +114,7 @@ Ako ga izostavite, to ne znači da ste izostavili stipsu. Ako ga dodate, on tako
 
 Postojanost prirodne boje zavisi od celog sistema: vlakna, mordanta, hemije bojila, uslova kupke i kasnijeg izlaganja. Radionički vodiči često opisuju stipsu kao način da se poboljša otpornost na pranje i svetlo kod mnogih boja, ali kontrolisana konzervatorska istraživanja pokazuju zašto ta tvrdnja mora imati granice.
 
-U Smithsonian istraživanju Patricije Koks Krus na osamnaest prirodnih žutih bojila na vuni, izbor mordanta snažno je uticao na izbleđivanje. U tim uslovima uzorci sa stipsom i kalajem uglavnom su bledeli više od uzoraka sa hromom, bakrom ili gvožđem. To **nije** preporuka za teže metalne mordante: oni donose sopstvene probleme sa toksičnošću, vlaknima i odlaganjem otpada. Uža praktična pouka je da je stipsa korisna i relativno blaga, ali nije univerzalna garancija postojanosti na svetlu.
+U Smithsonian istraživanju Patriše Koks Krus na osamnaest prirodnih žutih bojila na vuni, izbor mordanta snažno je uticao na izbleđivanje. U tim uslovima uzorci sa stipsom i kalajem uglavnom su bledeli više od uzoraka sa hromom, bakrom ili gvožđem. To **nije** preporuka za teže metalne mordante: oni donose sopstvene probleme sa toksičnošću, vlaknima i odlaganjem otpada. Uža praktična pouka je da je stipsa korisna i relativno blaga, ali nije univerzalna garancija postojanosti na svetlu.
 
 Ako je dugotrajnost boje važna, testirajte baš kombinaciju bojilo–vlakno–mordant, umesto da sudite samo po jarkoj nijansi tek izvađenoj iz kupke.
 
