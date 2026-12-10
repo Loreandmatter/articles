@@ -3,7 +3,7 @@ slug: "es-chimenea-solar"
 conceptId: "solarni-dimnjak"
 title: "Chimenea solar: física de flotabilidad, aerodinámica del edificio y enfriamiento pasivo"
 description: "Cómo una chimenea solar utiliza el calor solar para potenciar la ventilación natural por tiro térmico. Dinámica de fluidos, plano de presión neutra y seguridad de combustión."
-excerpt: "Una chimenea solar es un motor termofluídico integrado en la envolvente del edificio. Descubra cómo las diferencias de densidad, la altura del conducto y la presión del viento generan refrigeración pasiva continua sin electricidad."
+excerpt: "Una chimenea solar aprovecha el aire calentado por el sol y la flotabilidad para apoyar la ventilación natural. El caudal y el efecto de enfriamiento reales dependen del edificio, el tiempo, las aberturas y el diseño."
 coverImage: "/images/es/lore/gradnja-energija/es-chimenea-solar/cover.webp"
 coverImageAlt: "Chimenea solar instalada en el tejado de un edificio"
 legacyCategory: "energija"
@@ -55,19 +55,16 @@ sources:
 ---
 
 <aside class="article-warning" role="note">
-**Advertencias críticas de seguridad estructural y presurización del edificio:**
-1. **Peligro mortal de tiro invertido de monóxido de carbono (CO):** Una chimenea solar genera una presión negativa continua dentro del edificio. Si en la vivienda existen calderas, calentadores de gas, chimeneas de leña o estufas atmosféricas de tiro natural, la chimenea solar puede vencer el tiro del conducto de humos y arrastrar gases tóxicos directamente hacia las habitaciones. Los tiros atmosféricos convencionales pueden fallar con depresiones de solo 3 a 5 Pa. Instale siempre detectores digitales homologados de monóxido de carbono y proporcione tomas de aire exterior directas y selladas para cada equipo de combustión.
-2. **Propagación de fuego y humo:** Un conducto vertical continuo puede actuar como tiro de chimenea acelerando las llamas y los humos tóxicos entre plantas en caso de incendio. En cada penetración de forjados o sectores de incendio, deben instalarse compuertas cortafuegos y cortahumos certificadas con fusible térmico (72 °C).
-3. **Hermeticidad, dilatación térmica e impermeabilización:** El interior de la chimenea solar alcanza regularmente entre 70 °C y 85 °C en verano. Los selladores de silicona comunes y las láminas asfálticas se agrietan bajo estas tensiones térmicas cíclicas. Emplee juntas de EPDM para alta temperatura, remates de chapa con holguras de dilatación y vidrio solar templado resistente a choques térmicos.
+**Nota de seguridad del edificio:** Una chimenea solar puede modificar las presiones y los recorridos del aire en el edificio. Si hay aparatos de combustión con tiro natural, un profesional cualificado debe evaluar y comprobar su funcionamiento conjunto con la ventilación; en algunas condiciones, la depresión puede provocar el escape de productos de combustión. La entrada de gases del terreno, incluido el radón, depende del emplazamiento, las aberturas de la cimentación y el equilibrio de presiones; no puede deducirse solo por la presencia de una chimenea solar. Las penetraciones del conducto y la protección contra incendios deben ajustarse a la normativa local y al diseño del edificio. No existe un límite de presión ni una temperatura de compuerta universal para todas las viviendas.
 </aside>
 
-Es fácil visualizar una chimenea solar como un simple conducto pintado de negro adosado a una fachada soleada o al tejado. Sin embargo, en la física de la edificación opera como un **motor térmico termofluídico sin partes móviles**. Su eficacia no depende únicamente de la temperatura alcanzada por el absorbedor, sino del equilibrio hidráulico de toda la edificación.
+Una chimenea solar utiliza un conducto vertical de aire calentado por el sol para ayudar a la ventilación por flotabilidad. Su efecto depende de los recorridos del aire y del equilibrio de presiones de todo el edificio, no solo de la temperatura del absorbedor.
 
-Cada metro cúbico de aire expulsado por la cubierta debe reponerse desde el exterior. Si el edificio carece de aberturas de admisión bien distribuidas, la chimenea creará una depresión que succionará polvo de cámaras de aire, humedad de sótanos o gases letales de combustión. Una chimenea solar eficiente constituye una cadena aerodinámica continua:
+El aire que sale de un edificio debe reponerse, pero puede entrar por tomas previstas o por fugas no controladas. Si la entrada de aire de compensación es insuficiente, los cambios de presión pueden arrastrar gases del terreno —incluido el radón— a través de aberturas en la cimentación o, en algunos edificios, contribuir al revoco en aparatos de combustión de tiro natural. Son riesgos condicionados, no efectos inevitables de toda chimenea solar; dependen del edificio, las aberturas, el tiempo, los aparatos y el funcionamiento. El esquema muestra un recorrido previsto, no una garantía:
 
-$$\text{Admisión de aire fresco} \longrightarrow \text{Espacio ocupado} \longrightarrow \text{Rejillas de transferencia} \longrightarrow \text{Conducto calentado} \longrightarrow \text{Terminal aspirante en cubierta}$$
+$$\text{Entrada prevista de aire exterior} \longrightarrow \text{Zona ocupada} \longrightarrow \text{Paso de transferencia} \longrightarrow \text{Conducto calentado por el sol} \longrightarrow \text{Salida en cubierta}$$
 
-Diseñada correctamente, la chimenea solar proporciona renovaciones continuas de aire, purga las capas de aire caliente acumuladas bajo el tejado y reduce drásticamente la carga térmica estival sin consumo de electricidad.
+Con un diseño adecuado, una chimenea solar puede contribuir a la ventilación natural y evacuar aire interior caliente. No garantiza una tasa concreta de renovación del aire ni una menor demanda de refrigeración: el rendimiento varía con la radiación solar, la diferencia de temperatura interior–exterior, el viento, las aberturas, la geometría del conducto y los controles.
 
 ## Física de flotabilidad: cómo la radiación solar mueve el aire
 
@@ -83,13 +80,13 @@ Donde:
 - $H$ — altura vertical efectiva de la chimenea ($\text{m}$),
 - $T_i$ y $T_o$ — temperatura media absoluta dentro del conducto y en el exterior ($\text{K}$).
 
-De esta relación surgen dos reglas fundamentales de diseño:
-1. **La altura vertical es prioritaria:** La presión motriz aumenta linealmente con la altura vertical ($H$). Una chimenea vertical de 4 metros genera el doble de tiro teórico que un conducto de 2 metros con el mismo gradiente de temperatura.
-2. **Caudal volumétrico útil:** El caudal de aire ventilado ($Q$, en $\text{m}^3\text{/s}$) depende de la presión de tiro y de la resistencia hidráulica total:
+Con la misma diferencia media de temperatura y las mismas condiciones de referencia, la presión teórica de flotabilidad aumenta con la altura vertical. Por eso, la comparación entre 4 m y 2 m describe solo la presión teórica bajo esos supuestos; no significa que el caudal de aire vaya a duplicarse.
+
+Una estimación simplificada del caudal a través de una sola abertura es:
 
 $$Q = C_d \cdot A \cdot \sqrt{\frac{2 \cdot \Delta P}{\rho_0}}$$
 
-Donde $C_d$ es el coeficiente de descarga (típicamente $0{,}60\text{--}0{,}65$ para rejillas y aberturas con bordes vivos) y $A$ es el área libre efectiva de paso.
+Aquí, $C_d$ es el coeficiente de descarga, $A$ el área libre efectiva de la abertura y $\rho_0$ la densidad de referencia del aire; $\Delta P$ es la diferencia de presión a través de esa abertura. El coeficiente depende de la geometría y las condiciones del flujo: no hay un valor universal para todas las rejillas. Esta ecuación no predice el caudal de un edificio completo: el sistema real también presenta pérdidas en las entradas, pasos de transferencia, conducto y salida, y el viento y la distribución de temperaturas modifican el equilibrio de presiones. Sirve para explicar el principio, no para dimensionar por sí sola una instalación de ventilación.
 
 ### Relación geométrica óptima entre profundidad y altura
 
@@ -100,22 +97,13 @@ Un error muy común en instalaciones artesanales es construir un conducto demasi
 
 ## El plano de presión neutra y la aerodinámica del viento
 
-Para que la chimenea extraiga aire eficazmente de las habitaciones, el edificio debe poseer un perfil de presiones coherente.
-
-En cualquier edificio ventilado naturalmente existe un **Plano de Presión Neutra (NPP — Neutral Pressure Plane)**. Es el nivel horizontal imaginario donde la presión estática interior coincide exactamente con la presión atmosférica exterior:
-- **Bajo el NPP:** La presión interior es inferior a la exterior (depresión); el aire entra naturalmente por las ventanas y rejillas.
-- **Sobre el NPP:** La presión interior es superior a la exterior (sobrepresión); el aire tiende a salir hacia el exterior.
-
-La chimenea solar eleva intencionadamente el plano de presión neutra hacia la parte más alta de la vivienda. De este modo, todas las estancias habitadas quedan en la zona de presión negativa, asegurando que las ventanas abiertas funcionen siempre como tomas de aire fresco y no como salidas descontroladas.
+El plano de presión neutra (NPP) es una simplificación útil para analizar el efecto de tiro: indica la altura en la que las presiones estáticas interior y exterior son iguales. En un edificio real, su posición y el patrón de presiones cambian según el reparto de fugas y aberturas, la temperatura, el viento, los extractores y los conductos conectados. Una chimenea solar modifica ese campo de presión, pero no sitúa de forma fiable el NPP en la cubierta ni garantiza que todas las estancias habitadas queden en depresión.
 
 ### Interacción del viento en la coronación de la chimenea
 
-El viento genera campos de presión dinámica alrededor del tejado que pueden potenciar o anular el tiro:
-- **Barlovento (sobrepresión):** Si la boca de salida queda expuesta a la corriente directa del viento contra el faldón del tejado, la sobrepresión forzará al aire a descender por el conducto (*tiro invertido inducido por viento*).
-- **Sotavento y cumbrera (succión):** El aire que rebasa la cumbrera genera succión dinámica según el principio de Bernoulli.
-- **Remates aspirantes:** La coronación debe rematarse con un sombrerete aspirante diseñado dinámicamente, como un terminal tipo H o un extractor eólico giratorio. Estos dispositivos transforman las rachas de viento de cualquier dirección en succión negativa, evitando revoques de aire.
+El viento crea zonas de presión distintas alrededor de la cubierta. Puede ayudar al tiro o oponerse a él y, en ciertas condiciones, invertir el flujo. El resultado depende de la dirección y velocidad del viento, la forma del tejado, la posición de la salida y el resto de los recorridos de aire. Un remate puede ayudar si se selecciona para el lugar, pero ninguno garantiza succión con cualquier viento. La ubicación y el tipo de terminal requieren un diseño específico para el edificio.
 
-## Dinámica nocturna y termosifón invertido
+
 
 Es un error asumir que una chimenea solar continúa refrigerando la casa de forma pasiva durante la noche. Tras la puesta del sol, el equilibrio se invierte:
 1. **Termosifón inverso:** El vidrio exterior irradia calor hacia el cielo nocturno y se enfría por debajo de la temperatura de las habitaciones. El aire atrapado en el conducto se enfría, aumenta de peso y se desploma hacia abajo, introduciendo aire exterior frío en la vivienda.
@@ -143,16 +131,16 @@ La chimenea solar no produce frío por sí misma; únicamente desplaza aire. Int
 4. **Instalar el absorbedor:** Emplee chapa de aluminio microperforada de 1 a 1,5 mm de espesor pintada en negro mate para alta temperatura sin disolventes volátiles. La perforación duplica la superficie de contacto térmico al permitir el paso del aire por ambas caras.
 5. **Colocar el acristalamiento:** Instale vidrio templado de seguridad bajo en hierro (4–6 mm). Utilice perfiles perimetrales de EPDM para alta temperatura que absorban dilataciones térmicas de hasta 85 °C sin perder estanqueidad.
 6. **Equilibrar las secciones de paso:** Asegúrese de que la sección libre total de las rejillas de admisión de aire exterior en las habitaciones sea al menos igual al área transversal del conducto ($A_{\text{admisión}} \ge A_{\text{conducto}}$). Equipe las puertas interiores con rejillas silenciadas de transferencia.
-7. **Montar compuertas antirretorno y de seguridad:** Instale compuertas ligeras por gravedad en la base y compuertas cortafuegos con fusible térmico (72 °C) en las penetraciones de forjados.
+7. **Definir la protección contra revoques e incendios:** Un técnico competente debe especificar las medidas necesarias según el recorrido del conducto, los aparatos y la normativa local. No se debe suponer que un tipo de compuerta o una temperatura de activación sirven para todas las instalaciones.
 8. **Colocar sombrerete aspirante y mallas de protección:** Remate la salida con un sombrerete estático tipo H y una malla de alambre de acero inoxidable AISI 304 (paso de 2–3 mm) para evitar la entrada de pájaros e insectos.
-9. **Ensayo de humo para puesta en servicio:** En un día soleado, active una pastilla de humo inocuo en la entrada de aire fresco. Compruebe que el humo recorre las estancias sin estancarse en bolsas muertas y es expulsado por la cubierta en menos de 3 a 5 minutos.
-10. **Prueba de depresión en salas con calderas o estufas:** Encienda simultáneamente campanas extractoras, ventiladores de baño y la chimenea solar. Mida la depresión junto a calderas o chimeneas abiertas con un micromanómetro; la caída de presión no debe superar 3 Pa.
+9. **Comprobar el flujo de aire:** Un profesional debe evaluar el flujo y las presiones en condiciones de funcionamiento representativas con métodos adecuados. La visualización con humo, si procede y se realiza de forma segura, es solo cualitativa; no determina la tasa de renovación ni demuestra que la instalación sea segura.
+10. **Comprobar la seguridad de los aparatos de combustión:** Si hay aparatos de tiro natural, un técnico cualificado debe aplicar el procedimiento de prueba de tiro y revoco apropiado para cada aparato. No existe un límite de presión universal; no se debe usar el sistema si hay escape de productos de combustión hasta corregir la causa.
 
 ## Matriz de diagnóstico y solución de anomalías
 
 | Síntoma | Causa raíz | Corrección técnica |
 | --- | --- | --- |
-| **Olor a humo o gases de la caldera o estufa** | Depresión excesiva en el edificio; la chimenea solar arrastra gases de combustión. | Cierre inmediatamente la chimenea. Instale una toma de aire exterior estanca para el aparato de calefacción y detectores de CO. |
+| **Escape de productos de combustión o alarma de CO** | Una interacción de presiones o un fallo del aparato/conducto puede crear una situación peligrosa; el síntoma por sí solo no permite identificar la causa. | Si suena la alarma de CO o alguien se encuentra mal, salga del edificio y contacte con los servicios de emergencia. Detenga la chimenea solar cuando sea seguro y solicite a un profesional que revise el aparato y el flujo de aire antes de volver a usarla. |
 | **Entrada de aire frío por la chimenea durante la noche** | Tiro invertido térmico por enfriamiento del acristalamiento bajo el cielo nocturno. | Instale o ajuste la compuerta de gravedad ligera en la base; cierre la compuerta aislada nocturna. |
 | **El conducto está muy caliente, pero no hay flujo en las habitaciones** | Estrangulamiento hidráulico: entradas de aire insuficientes o puertas interiores cerradas. | Amplíe el área libre de rejillas de entrada ($A \ge A_{\text{conducto}}$) e instale rejillas de transferencia en puertas. |
 | **Goteo de condensación en el interior del vidrio** | El aire húmedo interior choca contra el vidrio frío en mañanas templadas o de primavera. | Despeje los canales de drenaje de condensados en la base del marco; refuerce el aislamiento térmico posterior. |
