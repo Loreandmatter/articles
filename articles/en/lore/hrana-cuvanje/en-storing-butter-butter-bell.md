@@ -39,6 +39,11 @@ dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-27T00:00:00.000Z"
 featured: false
 readTime: 11
+video:
+  youtubeId: "Ln6vwHlcADQ"
+  title: "A potter makes a two-piece butter crock"
+  description: "Jonthepotter demonstrates making a ceramic butter crock. The pottery demonstration helps you see how its two pieces fit together. For the water seal and food storage guidance, see the article."
+  url: "https://www.youtube.com/watch?v=Ln6vwHlcADQ"
 ---
 
 
