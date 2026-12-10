@@ -50,7 +50,6 @@ readTime: 10
 related: []
 ---
 
-
 <aside class="article-warning" role="note"><strong>Priprema loja i izrada sapuna imaju različite opasnosti.</strong> Pri topljenju se radi sa veoma vrućom tečnom mašću koja može izazvati ozbiljne opekotine. Pretvaranje loja u sapun obično uključuje korozivni natrijum-hidroksid, koji može teško povrediti kožu i oči. Topljenje masti i rad sa alkalijom držite kao kontrolisane, odvojene postupke, koristite odgovarajuću opremu i zaštitu i ne pretvarajte istorijski odnos sastojaka u savremenu formulaciju.</aside>
 
 Loj je **sirovina**, a ne metod pravljenja sapuna. To je topljenjem izdvojena životinjska mast, tradicionalno pre svega goveđa ili ovčja, koja može činiti deo ili celu masnu fazu formulacije sapuna. Njegova posebnost nije samo životinjsko poreklo: odnos dugolančanih zasićenih i mononezasićenih masnih kiselina daje mu ponašanje drugačije od mnogih tečnih biljnih ulja.
@@ -96,7 +95,7 @@ Loj je bogat masnim kiselinama sa 16 i 18 ugljenikovih atoma. Za ponašanje u sa
 - **stearinska kiselina (C18:0);**
 - **oleinska kiselina (C18:1).**
 
-Codex-ovi opsezi za komercijalni loj dobro pokazuju zašto jedna fiksna tabela procenata nije dovoljna. Kao tipične dozvoljene opsege navodi približno **20–30% palmitinske, 15–30% stearinske i 30–45% oleinske kiseline**. To su opsezi sastava za imenovanu mast, ne recept za sapun i ne tvrdnja da je svaki loj na sredini tih vrednosti.
+Opsezi standarda Codex za komercijalni loj dobro pokazuju zašto jedna fiksna tabela procenata nije dovoljna. Kao tipične dozvoljene opsege navodi približno **20–30% palmitinske, 15–30% stearinske i 30–45% oleinske kiseline**. To su opsezi sastava za imenovanu mast, ne recept za sapun i ne tvrdnja da je svaki loj na sredini tih vrednosti.
 
 Kada ove kiseline postanu natrijumove soli sapuna, dugolančane zasićene komponente — posebno stearat i palmitat — doprinose strukturi i tvrdoći. Tehnički materijal HSCG-a takođe navodi stearinsku kiselinu kao komponentu koja učvršćuje kocku, dok oleinske komponente omekšavaju sistem i utiču na način stvaranja pene.
 
@@ -154,7 +153,7 @@ Loj takođe nije izvor alkalije. Lužina od drvenog pepela opisuje promenljiv al
 
 Sapun od životinjske masti stariji je od jednog sačuvanog engleskog zapisa, pa bi priča o jednoj zemlji kao mestu „izuma“ bila pogrešna. Ono što se može direktno dokumentovati jeste jasno mesto loja u ranonovovekovnom evropskom pravljenju sapuna.
 
-Open University navodi da je u **Engleskoj 16. veka** jedna poznata vrsta bio „speckled soap“ pravljen od loja. Istraživanja životinjske masti u ranonovovekovnoj Evropi dalje dokumentuju tallow-based sapune u engleskoj kućnoj i zanatskoj upotrebi krajem 17. i tokom 18. veka. U 19. veku američki izvori, uključujući National Park Service, beleže sapun od masnoće ili goveđeg/ovčjeg loja i lokalno pripremljene alkalije.
+Open University navodi da je u **Engleskoj 16. veka** jedna poznata vrsta bio „speckled soap“ pravljen od loja. Istraživanja životinjske masti u ranonovovekovnoj Evropi dalje dokumentuju sapune na bazi loja u engleskoj kućnoj i zanatskoj upotrebi krajem 17. i tokom 18. veka. U 19. veku američki izvori, uključujući National Park Service, beleže sapun od masnoće ili goveđeg/ovčjeg loja i lokalno pripremljene alkalije.
 
 Takav kontinuitet govori više od priče o „prvom izumitelju“. Gde god je prerada stoke davala odgovarajuću mast, topljenje je omogućavalo da se kvarljivo tkivo pretvori u trajniju zanatsku sirovinu za sveće, podmazivanje, sapun i druge namene.
 
