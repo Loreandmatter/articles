@@ -50,7 +50,6 @@ featured: false
 readTime: 10
 ---
 
-
 <aside class="article-warning" role="note"><strong>Pravljenje sapuna sa natrijum-hidroksidom jeste rad sa nagrizajućom hemikalijom.</strong> Natrijum-hidroksid može izazvati teške opekotine kože i očiju i pri rastvaranju u vodi oslobađa znatnu toplotu. Koristite formulaciju izračunatu za tačna ulja i alkaliju, odgovarajuću zaštitu očiju, ruku i kože, ventilaciju i kompatibilnu opremu; decu, kućne ljubimce i hranu držite van radnog prostora. Ne improvizujte odnos lužine, ne koristite aluminijumsku opremu i ne pretpostavljajte da duže sazrevanje može popraviti suštinski pogrešno izračunatu seriju. Kod kontakta sa kožom ili očima odmah ispirajte velikom količinom vode i kod ozbiljnijeg izlaganja pratite savet centra za trovanja ili lekara; ne pokušavajte da neutralizujete lužinu na telu sirćetom ili drugom kiselinom.</aside>
 
 Sapun od maslinovog ulja najbolje je razumeti kao **tradiciju materijala unutar šireg zanata pravljenja sapuna**. Maslinovo ulje daje masnu fazu; alkalija pretvara njegove trigliceride u soli masnih kiselina — sapun — i glicerol. Opšti proračun i kontrola procesa pripadaju zanatu sapuna u celini. Ovde je posebno važno kako se ponaša pločica bogata maslinovim uljem, kako se starije mediteranske tradicije odnose prema kasnijem nazivu Kastilja i kako proceniti rezultat bez oslanjanja na folklorne prečice.
@@ -73,7 +72,7 @@ Zato korisno poređenje nije „maslinovo ulje je bolje ili gore od svakog drugo
 
 ## Od ranog sapuna od maslinovog ulja do naziva Kastilja
 
-Arheolog Yoav Arbel navodi pisane izvore koji pominju sapun napravljen od potaše i maslinovog ulja **985. godine n. e.** Encyclopedia of Crafts organizacije World Crafts Council smešta dokumentovanu tradiciju maslinovog sapuna iz Nablusa/Palestine u **10. vek** i navodi al-Muqaddasija oko **990. godine**, kada se sapun pominje među izvoznim proizvodima Palestine.
+Arheolog Yoav Arbel navodi pisane izvore koji pominju sapun napravljen od potaše i maslinovog ulja **985. godine n. e.** Enciklopedija zanata organizacije World Crafts Council smešta dokumentovanu tradiciju maslinovog sapuna iz Nablusa/Palestine u **10. vek** i navodi al-Muqaddasija oko **990. godine**, kada se sapun pominje među izvoznim proizvodima Palestine.
 
 To ne utvrđuje jedno mesto na kom je sapun od maslinovog ulja izmišljen. Izvori ipak daju čvrst dokumentovan kontekst kasnog 10. veka za zanat koji je već bio deo šire mediteranske privrede maslina, alkalnih materijala i proizvodnje sapuna; `985` predstavlja taj pisani dokaz, a ne rođendan tehnike.
 
@@ -146,7 +145,7 @@ Ovaj sled **formula → stanje procesa → kvalitet posle sazrevanja** korisniji
 
 ## Gotov sapun: upotreba, čuvanje i granice
 
-Gotova maslinova pločica je i dalje sapun: alkalno sredstvo za čišćenje čija prikladnost zavisi od kompletne formulacije i korisnika. „Prirodno“, „maslinovo ulje“ i „Castile“ ne garantuju da će proizvod odgovarati ekcemu, oštećenoj koži, bebama ili svakoj osobi. Prekinite upotrebu ako izaziva upornu iritaciju i za trajne kožne probleme pratite odgovarajući medicinski savet.
+Gotova maslinova pločica je i dalje sapun: alkalno sredstvo za čišćenje čija prikladnost zavisi od kompletne formulacije i korisnika. „Prirodno“, „maslinovo ulje“ i „Castile“ ne garantuju da će proizvod biti pogodan za kožu sa ekcemom, oštećenu kožu, bebe ili svaku osobu. Prekinite upotrebu ako izaziva upornu iritaciju i za trajne kožne probleme pratite odgovarajući medicinski savet.
 
 Za uobičajen vek pločice omogućite sapunu da se ocedi i osuši između korišćenja umesto da stalno stoji u vodi. Kod kupljenog proizvoda pratite spisak sastojaka, namenu i uputstvo za čuvanje. Tečni koncentrat označen kao kastiljanski koristite prema sopstvenom uputstvu za razblaživanje i etiketi, a ne prema pretpostavkama preuzetim sa tvrde pločice.
 
@@ -155,7 +154,7 @@ Za uobičajen vek pločice omogućite sapunu da se ocedi i osuši između koriš
 Sapun od maslinovog ulja pripada većem sistemu materijala:
 
 - **Sapun od nule** obrađuje opšti kontrolisani hladni postupak i evidenciju serije.
-- **Sapun od masti** obrađuje topljenje/renderovanje životinjske masti i ono što loj donosi kao sirovina za sapun.
+- **Sapun od masti** obrađuje topljenje i bistrenje životinjske masti i ono što loj donosi kao sirovina za sapun.
 - **Lužina od pepela** objašnjava zašto je istorijska tečnost iz pepela promenljiva alkalna sirovina i nije zamenljiva sa standardizovanim modernim hidroksidom.
 
 Kada su te granice vidljive, zanat je lakše razumeti. Maslinovo ulje objašnjava sirovinu i karakteristično sazrevanje/penu; opšti članak o sapunu objašnjava prenosiv proces.
