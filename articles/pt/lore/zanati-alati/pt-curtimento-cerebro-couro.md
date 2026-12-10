@@ -46,7 +46,6 @@ featured: false
 readTime: 10
 ---
 
-
 Uma pele pode absorver bastante emulsão de cérebro e, ainda assim, secar rígida. Essa é a ideia central deste ofício: a emulsão lubrifica a rede de fibras, mas a maciez nasce de **uma boa preparação e do movimento contínuo dessas fibras até a pele estar completamente seca**. Se uma zona ficar parada enquanto ainda está húmida e acabar por secar assim, pode endurecer de novo em direcção ao estado de couro cru.
 
 O nome «curtimento com cérebro» esconde, portanto, quanto o processo é físico. Raspar, torcer, puxar, trabalhar sobre corda ou apoio e fumar importam tanto como a própria emulsão.
@@ -67,7 +66,7 @@ Grande parte da qualidade final é decidida antes da aplicação da emulsão.
 
 1. **Conserve e descarne a pele.** Retire carne, gordura e tecido solto do lado interno. Uma pele fresca que não possa ser trabalhada de imediato precisa de conservação adequada; o procedimento do Alaska Department of Fish and Game usa congelação entre etapas e salienta que uma pele não tratada pode deteriorar-se.
 2. **Decida se mantém o pêlo.** Para buckskin sem pêlo retiram-se o pêlo e a epiderme ou camada de grão. Se ficar uma quantidade importante dessa camada, ela pode impedir a penetração uniforme da emulsão e mais tarde surgir como uma zona dura.
-3. **Escolha o modo de raspagem.** No *wet-scrape*, pêlo e grão são removidos enquanto a pele está húmida. No *dry-scrape*, trabalha-se uma pele seca e esticada numa armação. Peles grandes são frequentemente preparadas com uma combinação dos dois métodos.
+3. **Escolha o modo de raspagem.** Na raspagem húmida (*wet-scrape*), pêlo e grão são removidos enquanto a pele está húmida. Na raspagem a seco (*dry-scrape*), trabalha-se uma pele seca e esticada numa armação. Peles grandes são frequentemente preparadas com uma combinação dos dois métodos.
 4. **Uniformize as zonas difíceis sem as afinar demais.** Pescoço, dorso e garupa podem ser mais espessos do que barriga e flancos. O objectivo é expor e abrir a superfície dérmica, não obter uma cor perfeitamente uniforme à custa de perfurar as zonas finas.
 
 Um bom sinal de preparação também se sente ao toque. O relato do Alaska descreve uma superfície correctamente raspada a seco como mais áspera e semelhante a camurça. Na experiência da UW-La Crosse, as zonas granuladas em que restava epiderme foram também as que tenderam a continuar rígidas depois do tratamento.
