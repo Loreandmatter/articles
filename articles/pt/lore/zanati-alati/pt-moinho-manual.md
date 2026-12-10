@@ -46,7 +46,6 @@ featured: false
 readTime: 10
 ---
 
-
 Um moinho manual não produz farinha apenas porque uma pedra roça noutra. Ele cria uma **zona de moagem controlada**. A superfície de trabalho tem de agarrar e fraturar o grão; a parte móvel tem de permanecer alinhada; a distância entre as superfícies tem de corresponder ao produto pretendido; e o cereal deve entrar de forma suficientemente regular para ser processado, em vez de encher e bloquear o mecanismo.
 
 Essa cadeia mecânica explica a maioria dos sintomas. Se muitos grãos saem quase inteiros, a solução não é automaticamente aplicar mais força. Se a manivela fica de repente muito mais pesada, também não se deve apertar mais por reflexo. A pergunta útil é: **qual parte da zona de moagem deixou de cumprir a sua função?**
@@ -122,7 +121,7 @@ Espalhe uma pequena amostra num prato ou tabuleiro de cor contrastante. Procure:
 - aquecimento excessivo ou cheiro anormal a queimado;
 - mudanças bruscas de finura durante a mesma passagem.
 
-Um peneiro pode separar frações quando uma receita exige uma granulometria mais estreita, mas não corrige um moinho desalinhado ou que liberta material.
+Uma peneira pode separar frações quando uma receita exige uma granulometria mais estreita, mas não corrige um moinho desalinhado ou que liberta material.
 
 ### 7. Termine limpando e inspecionando o percurso do alimento
 
