@@ -52,7 +52,6 @@ sources:
     url: "https://ccfr.bnf.fr/portailccfr/ark:/16871/0011134518"
 ---
 
-
 <aside class="article-warning" role="note"><strong>O processo a frio utiliza hidróxido de sódio corrosivo.</strong> Trabalhe numa zona bem ventilada com proteção adequada para olhos, mãos e pele, mantenha crianças, animais e alimentos fora da área e use recipientes e ferramentas compatíveis com álcalis concentrados. O hidróxido de sódio gera muito calor ao dissolver-se em água. Se atingir a pele ou os olhos, lave imediatamente com bastante água à temperatura ambiente e procure orientação do centro antivenenos ou assistência médica quando a exposição for significativa.</aside>
 
 Fazer sabão do zero é um **ofício de formulação e controlo do processo**, não uma receita universal. Uma mistura conhecida de gorduras ou óleos é associada a uma quantidade calculada de álcali e água, pesada com precisão, levada a uma emulsão controlada, colocada num molde, curada e comparada com a formulação planeada.
@@ -79,11 +78,11 @@ Se um óleo for substituído, a sua massa mudar ou o tipo de álcali mudar, o c�
 
 ## Processo a frio, processo a quente e melt-and-pour são diferentes
 
-O **processo a frio** combina uma solução alcalina preparada com as gorduras ou óleos formulados e deixa a reação continuar depois de a massa entrar no molde. Pode usar-se calor para derreter gorduras sólidas ou gerir o processo, mas não existe uma fase separada de cozedura destinada a conduzir a massa por um hot process.
+O **processo a frio** combina uma solução alcalina preparada com as gorduras ou óleos formulados e deixa a reação continuar depois de a massa entrar no molde. Pode usar-se calor para derreter gorduras sólidas ou gerir o processo, mas não existe uma fase separada de cozedura destinada a conduzir a massa por um processo a quente.
 
 O **processo a quente** usa deliberadamente uma etapa de aquecimento ou cozedura durante a saponificação. Também começa com uma fórmula calculada de gorduras e álcali.
 
-O **melt-and-pour** começa com uma base que já foi saponificada. Serve para moldar, colorir e perfumar uma base pronta, mas não ensina a competência central do fabrico do zero: ajustar o álcali às gorduras escolhidas e controlar um novo lote de saponificação.
+O **melt-and-pour** (derreter e verter) começa com uma base que já foi saponificada. Serve para moldar, colorir e perfumar uma base pronta, mas não ensina a competência central do fabrico do zero: ajustar o álcali às gorduras escolhidas e controlar um novo lote de saponificação.
 
 ## Fluxo controlado do processo a frio
 
