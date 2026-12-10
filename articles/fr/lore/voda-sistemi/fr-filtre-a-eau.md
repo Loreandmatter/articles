@@ -58,6 +58,11 @@ featured: false
 readTime: 13
 related: ["spori-pescani-filter", "keramic-filter-voda"]
 howToHeading: "Monter un essai sable-charbon pour une eau non potable"
+video:
+  youtubeId: "Yv2lfSaeirw"
+  title: "Comment une usine de traitement utilise le charbon actif en grains"
+  description: "Le service des eaux de Cape Fear explique comment l’usine de Sweeney emploie le charbon actif en grains pour réduire certains PFAS. C’est un exemple d’adsorption dans une installation surveillée. Ses performances ne s’appliquent pas au filtre maison à sable et charbon."
+  url: "https://www.youtube.com/watch?v=Yv2lfSaeirw"
 ---
 
 <aside class="article-warning" role="note"><strong>Démonstration uniquement :</strong> ne buvez pas l’eau de ce filtre en bouteille et ne l’utilisez pas pour préparer des aliments. L’expérience montre la filtration, sans établir la sécurité microbiologique ou chimique.</aside>
