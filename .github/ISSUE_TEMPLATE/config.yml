@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report an error without a GitHub account
+    url: https://loreandmatter.com/en/contact/
+    about: Prefer not to use GitHub? Submit feedback directly through loreandmatter.com.
+  - name: Community Discussions & Ideas
+    url: https://github.com/Loreandmatter/articles/discussions
+    about: Ask questions, brainstorm topics, or discuss workshops and sources with other readers.
+  - name: Security Disclosure Policy
+    url: https://github.com/Loreandmatter/.github/blob/main/SECURITY.md
+    about: Report security concerns privately to maintainers.
