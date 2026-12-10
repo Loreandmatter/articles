@@ -39,6 +39,11 @@ dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 11
 related: ["prirodno-susenje-voca-i-povrca"]
+video:
+  youtubeId: "pYpQyFDuAzQ"
+  title: "UC Davis — uso de un secador solar con chimenea"
+  description: "El equipo muestra cómo prepara los alimentos, distribuye las bandejas y deja espacio para que el aire se caliente antes de pasar sobre ellas. El vídeo ilustra un modelo de secador. El artículo explica cómo comprobar el secado, acondicionar y almacenar según el alimento."
+  url: "https://www.youtube.com/watch?v=pYpQyFDuAzQ"
 ---
 <aside class="article-warning" role="note"><strong>Límite de seguridad.</strong> Este método trata del funcionamiento de un secador solar cerrado para frutas, verduras y hierbas. No es un protocolo genérico para carne, aves o pescado crudos. Esos alimentos necesitan controles validados específicos; USDA FSIS no recomienda secar carne al sol para hacer jerky porque no se puede garantizar un calor constante. El secado tampoco esteriliza. Desecha cualquier lote con moho, baba, olor anormal u otros signos claros de deterioro.</aside>
 
