@@ -51,7 +51,6 @@ sources:
 howToHeading: "How to prototype and evaluate a Rocket cookstove"
 ---
 
-
 <aside class="article-warning" role="note"><strong>Fire, carbon-monoxide and hot-surface warning.</strong> A Rocket cookstove burns solid fuel and can produce flame, carbon monoxide, smoke, fine particles and extremely hot surfaces. Treat an improvised or prototype stove as an outdoor test appliance. Indoor biomass cooking requires a properly designed and installed appliance, a suitable exhaust/ventilation system where applicable, and carbon-monoxide protection. Visible smoke reduction, a strong “rocket” sound or a blue-looking flame is not proof that exhaust is safe.</aside>
 
 A Rocket stove is often drawn as an L-shaped or J-shaped tube with a fire at one end and a pot at the top.
