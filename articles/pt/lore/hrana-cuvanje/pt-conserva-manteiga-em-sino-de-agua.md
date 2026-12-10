@@ -39,6 +39,11 @@ dateCreated: "2026-06-07T10:00:00.000Z"
 dateUpdated: "2026-09-27T00:00:00.000Z"
 featured: false
 readTime: 11
+video:
+  youtubeId: "Ln6vwHlcADQ"
+  title: "Um oleiro faz uma manteigueira de duas peças"
+  description: "Jonthepotter mostra como faz uma manteigueira de cerâmica. A demonstração permite perceber como as duas peças encaixam. O artigo explica o selo de água e os cuidados a ter ao guardar a manteiga."
+  url: "https://www.youtube.com/watch?v=Ln6vwHlcADQ"
 ---
 
 
