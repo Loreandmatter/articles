@@ -37,6 +37,11 @@ dateCreated: "2026-06-21T00:10:56.298Z"
 dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
+video:
+  youtubeId: "zwRpZ_gKANE"
+  title: "Kwatja Ngkama — les Premières Nations parlent de l’eau en Australie centrale"
+  description: "Des aînés et gardiens arrernte et warlpiri évoquent leurs liens avec les lieux où se trouve l’eau et la transmission des savoirs. Leurs témoignages éclairent le contexte culturel des points d’eau sous le sable."
+  url: "https://www.youtube.com/watch?v=zwRpZ_gKANE"
 ---
 
 
