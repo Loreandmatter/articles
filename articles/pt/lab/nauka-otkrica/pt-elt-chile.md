@@ -46,6 +46,11 @@ sources:
     url: "https://elt.eso.org/about/workinggroups/"
   - title: "NASA — Reading an exoplanet transmission spectrum"
     url: "https://science.nasa.gov/asset/webb/reading-an-earth-like-exoplanets-transmission-spectrum/"
+video:
+  youtubeId: "EKdFO8EgPEM"
+  title: "O ELT do ESO — alinhamento dos 798 segmentos do espelho"
+  description: "O ESO explica como uma estação de diagnóstico vai acompanhar o alinhamento dos 798 segmentos para que funcionem como um único espelho principal. O vídeo mostra a recolha de luz antes da análise pelos instrumentos."
+  url: "https://www.youtube.com/watch?v=EKdFO8EgPEM"
 ---
 
 No Cerro Armazones, no deserto chileno do Atacama, o Extremely Large Telescope (ELT) do Observatório Europeu do Sul procurará pistas sobre mundos distantes na luz que chega à Terra. O espelho principal terá 39 metros de diâmetro, mas um dos resultados mais reveladores poderá ser uma pequena queda num espectro. Essa queda pode denunciar um gás na atmosfera de um planeta. Descobrir de onde vem o sinal exige mais medições.
