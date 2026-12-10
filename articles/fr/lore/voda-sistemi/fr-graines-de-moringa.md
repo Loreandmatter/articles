@@ -49,6 +49,11 @@ dateUpdated: "2026-10-15T00:00:00.000Z"
 featured: false
 readTime: 8
 related: []
+video:
+  youtubeId: "V2WXA4kKUNg"
+  title: "Comment les particules s’agglomèrent et se déposent lors du traitement de l’eau"
+  description: "À partir d’environ 0:18, Denver Water montre la coagulation, la floculation et la décantation en usine. La filtration et la désinfection constituent des étapes distinctes. La vidéo illustre pourquoi les particules se déposent mieux une fois regroupées. L’usine utilise d’autres coagulants et le moringa seul ne rend pas l’eau potable."
+  url: "https://www.youtube.com/watch?v=V2WXA4kKUNg"
 ---
 <aside class="article-warning" role="note"><strong>Important :</strong> Les graines peuvent agglomérer et faire décanter les particules en suspension, mais la coagulation, la décantation et la filtration ne désinfectent pas. L'eau potable a besoin d'un traitement final validé selon les règles locales. N'essayez pas de traiter ainsi une eau qui pourrait contenir du carburant, des produits industriels, des pesticides, des métaux lourds ou des matières radioactives.</aside>
 
