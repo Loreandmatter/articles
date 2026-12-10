@@ -66,7 +66,7 @@ Die Datierung von Tepe Gawra dokumentiert daher einen **frühen datierten Kontex
 
 ## Was vorbereitete Wolle spinnbar macht
 
-Wolle ist eine Protein­faser, deren Verhalten von mehreren Eigenschaften zusammen bestimmt wird. Das Canadian Conservation Institute beschreibt Schafwolle als keratinreiche Faser mit schuppiger Cuticula und natürlicher Kräuselung. Faserlänge, Crimp, Feinheit, Vorbereitung und Oberflächenzustand beeinflussen das Verhalten eines Faserbündels ([CCI Natural Fibres](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/natural-fibres.html)).
+Wolle ist eine Proteinfaser, deren Verhalten von mehreren Eigenschaften zusammen bestimmt wird. Das Canadian Conservation Institute beschreibt Schafwolle als keratinreiche Faser mit schuppiger Cuticula und natürlicher Kräuselung. Faserlänge, Kräuselungsgrad (*Crimp*), Feinheit, Vorbereitung und Oberflächenzustand beeinflussen das Verhalten eines Faserbündels ([CCI Natural Fibres](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/natural-fibres.html)).
 
 Beim Spinnen reicht die Erklärung „die Schuppen verhaken sich“ nicht aus. Ausgezogene Fasern überlappen sich und berühren einander; Drall verändert die Geometrie des Strangs und erhöht die Reibung, die die Fasern gemeinsam zurückhält. Zwei Größen werden laufend geregelt:
 
@@ -79,9 +79,9 @@ Filzen nutzt ein anderes Verhalten derselben Wolle. CCI beschreibt, dass Feuchti
 
 ## Mit sauberer, vorbereiteter Faser beginnen
 
-Für die erste Spindelübung eignet sich **saubere, trockene Wollroving oder eine andere vorbereitete Wollform** besser als schmutziges Rohvlies. University of Wisconsin Extension behandelt Waschen, Zupfen, Lockern, Kardieren und anschließend das Spinnen mit der Fallspindel als getrennte Fertigkeiten; Anfängermaterial wird dort als verarbeitetes Roving bereitgestellt ([UW Extension](https://washington.extension.wisc.edu/welcome-to-4-h/choosing-4-h-projects/wool-spinning-project/)).
+Für die erste Spindelübung eignet sich **sauberem, trockenem Woll-Roving (*Roving*) oder einer anderen vorbereiteten Wollform** besser als schmutziges Rohvlies. University of Wisconsin Extension behandelt Waschen, Zupfen, Lockern, Kardieren und anschließend das Spinnen mit der Fallspindel als getrennte Fertigkeiten; Anfängermaterial wird dort als verarbeitetes *Roving* bereitgestellt ([UW Extension](https://washington.extension.wisc.edu/welcome-to-4-h/choosing-4-h-projects/wool-spinning-project/)).
 
-Ist das Roving dicht, teilen Sie es vorsichtig längs oder ziehen Sie einen kurzen Bereich leicht vor, damit die Fasern ohne kräftiges Reißen aneinander vorbeigleiten. Nicht die gesamte Vorbereitung sofort zu einem dünnen Band ziehen; die Hände brauchen noch genügend Material, um die Zufuhr zu dosieren.
+Ist das *Roving* dicht, teilen Sie es vorsichtig längs oder ziehen Sie einen kurzen Bereich leicht vor, damit die Fasern ohne kräftiges Reißen aneinander vorbeigleiten. Nicht die gesamte Vorbereitung sofort zu einem dünnen Band ziehen; die Hände brauchen noch genügend Material, um die Zufuhr zu dosieren.
 
 Rohvlieswäsche ist eine eigene Operation, weil Wollfett, Schmutz, Temperatur, Waschmittel und Bewegung die Faser schon vor dem Spinnen verändern können. Historische Waschrezepte gehören nicht zu dieser praktischen Methode; Ziel ist, an bereits spinnfertiger Faser das **System aus Auszug und Drall** klar zu verstehen.
 
@@ -165,7 +165,7 @@ Das sind nicht bloß schnellere Wege zum selben Produkt. Garn ist eine lineare S
 |---|---|---|
 | Single reißt wiederholt an dünnen Stellen | Zu wenig Faser oder zu wenig Drall erreicht die schwächste Auszugszone | Kürzer ausziehen und vor Belastung genügend Drall einlassen |
 | Garn bildet beim Entspannen enge Korkenzieher | Im Single oder Zwirn bleibt viel aktiver Drall | Ein kurzes Stück entspannen lassen und Richtung prüfen, bevor mehr Drall hinzukommt |
-| Stark dick-dünnes Garn oder große Noppen | Faserzufuhr oder Auszug ist ungleichmäßig | Vorrat öffnen/vorausziehen und kleinere, wiederholbare Mengen freigeben |
+| Stark dick-dünnes Garn oder große Noppen | Faserzufuhr oder Auszug ist ungleichmäßig | Vorrat öffnen oder vorausziehen und kleinere, wiederholbare Mengen freigeben |
 | Faser lässt sich plötzlich nicht mehr ausziehen | Drall ist in den ungezogenen Vorrat gelaufen | Früher abklemmen, Faser dahinter öffnen, erst ausziehen und dann Drall freigeben |
 | Spindel stoppt, eiert oder dreht häufig zurück | Schwacher Anschub, zu lange Fallstrecke, außermittiger Cop oder Überladung kann stabile Rotation stören | Arbeitslänge verkürzen und Garnkörper auf dem Schaft kontrollieren |
 | Neuer Faseranschluss trennt sich | Überlappung zu klein oder Drall erreicht die Verbindung nicht | Lockere Überlappung vergrößern und Drall einlassen, bevor das volle Spindelgewicht daran hängt |
