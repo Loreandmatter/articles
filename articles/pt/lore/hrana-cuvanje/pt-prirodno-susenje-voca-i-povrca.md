@@ -37,6 +37,11 @@ dateCreated: "2026-06-07T00:00:00.000Z"
 dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 9
+video:
+  youtubeId: "hrsKwoBxz1M"
+  title: "Como as uvas secam na videira na Califórnia"
+  description: "A California Grown acompanha a produção comercial de passas e compara a secagem sobre tabuleiros de papel com a secagem na videira. O vídeo mostra um exemplo de campo. O artigo explica quando é possível secar fruta ao ar livre em casa e como verificar a secagem."
+  url: "https://www.youtube.com/watch?v=hrsKwoBxz1M"
 ---
 
 
