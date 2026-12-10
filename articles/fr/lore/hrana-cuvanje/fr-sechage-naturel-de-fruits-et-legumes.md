@@ -37,6 +37,11 @@ dateCreated: "2026-06-07T00:00:00.000Z"
 dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 9
+video:
+  youtubeId: "hrsKwoBxz1M"
+  title: "En Californie, des raisins qui sèchent sur pied"
+  description: "California Grown suit la production de raisins secs et compare le séchage sur des supports en papier au séchage sur pied. Les images illustrent une pratique viticole. L’article indique dans quelles conditions sécher des fruits dehors chez soi et comment vérifier leur état."
+  url: "https://www.youtube.com/watch?v=hrsKwoBxz1M"
 ---
 
 
