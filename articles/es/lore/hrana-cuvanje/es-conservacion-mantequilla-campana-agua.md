@@ -39,6 +39,11 @@ dateCreated: "2026-06-10T00:00:00.000Z"
 dateUpdated: "2026-09-27T00:00:00.000Z"
 featured: false
 readTime: 11
+video:
+  youtubeId: "Ln6vwHlcADQ"
+  title: "Un alfarero fabrica una mantequillera de dos piezas"
+  description: "Jonthepotter muestra cómo fabrica una mantequillera de cerámica. La demostración permite ver cómo encajan las dos piezas. El artículo explica el sello de agua y cómo conservar la mantequilla."
+  url: "https://www.youtube.com/watch?v=Ln6vwHlcADQ"
 ---
 
 
