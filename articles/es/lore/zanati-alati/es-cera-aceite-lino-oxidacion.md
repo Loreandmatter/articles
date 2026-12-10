@@ -1,6 +1,4 @@
 ---
-
-
 title: "Cera y aceite de linaza sobre metal — protección contra el óxido como sistema de mantenimiento"
 slug: "es-cera-aceite-lino-oxidacion"
 conceptId: "vosak-laneno-ulje-protiv-rdze"
@@ -31,8 +29,6 @@ sources:
     url: "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-iron.html"
   - title: "Historic England — Webinar on the Conservation of Architectural Metalwork, Part 1"
     url: "https://historicengland.org.uk/education/training-skills/training/webinars/recordings/webinar-on-conservation-of-architectural-metalwork-part-1/"
-  - title: "Historic England — Practical Building Conservation: Glass and Glazing"
-    url: "https://historicengland.org.uk/images-books/publications/glass-glazing-conservation/glass-marketing-spreads/"
   - title: "Health Canada — Consumer Chemicals and Containers Regulations Reference Manual"
     url: "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/reference-manual-consumer-chemicals-containers-regulations/updates.html"
 language: "es"
@@ -46,11 +42,7 @@ video:
 featured: false
 readTime: 10
 related: ["laneno-ulje-platno-oilcloth"]
-
-
 ---
-
-
 
 <aside class="article-warning" role="note">
 **Los residuos empapados en aceite secante constituyen un riesgo real de incendio.** El aceite de linaza endurece por oxidación y esa reacción libera calor. Una película fina sobre metal puede disiparlo, mientras que un trapo aceitado arrugado o apilado puede retenerlo y autocalentarse. Nunca deje paños aceitados amontonados o hechos una bola. Mantenga el trabajo lejos de fuentes de ignición y siga la etiqueta del producto y las instrucciones locales de seguridad contra incendios para manipulación y eliminación. No caliente acabados desconocidos ni improvise mezclas de disolventes a partir de estas indicaciones.
