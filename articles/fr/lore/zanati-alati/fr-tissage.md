@@ -48,7 +48,6 @@ readTime: 12
 related: ["tkanje-cebadi","conoba-lan","vuna-predenje-filc"]
 ---
 
-
 Le tissage fabrique une étoffe en entrelaçant deux systèmes ordonnés de fils. La **chaîne** court dans le sens de la longueur et reste organisée, généralement sous tension ; la **trame** la croise. Le métier à tisser ne crée pas la qualité à lui seul. Son rôle principal est de maintenir la chaîne suffisamment contrôlable pour que le tisserand puisse ouvrir une foule, insérer la trame et construire un entrelacement reproductible.
 
 Un modèle d'atelier plus utile que « passer la navette d'un côté à l'autre » est donc :
@@ -81,7 +80,9 @@ Pour expliquer la méthode, la séquence ci-dessous utilise un **métier à liss
 
 ## Avant d'ourdir : concevoir l'étoffe
 
-Une serviette, une écharpe, un tissu dense pour sac et une pièce murale ne demandent pas les mêmes fils, densités ou finitions. Avant de mesurer une longue chaîne, définissez :
+Une serviette, une écharpe, un tissu dense pour sac et une pièce murale ne demandent pas les mêmes fils, densités ou finitions.
+
+Avant de mesurer une longue chaîne, définissez :
 
 - largeur et longueur finales visées ;
 - fibre et construction du fil ;
@@ -141,6 +142,8 @@ C'est le moment le moins coûteux pour corriger. Tisser plus vite ne répare pas
 
 ## Le cycle de tissage
 
+Une fois le métier monté, un cycle simple se répète :
+
 1. **Ouvrir la foule.** Lever et abaisser proprement les groupes prévus.
 2. **Insérer la trame.** Passer navette, canette, baguette ou autre porte-trame sans accrocher de mauvais fils.
 3. **Donner assez de longueur à la trame.** Dans l'étoffe, la trame passe au-dessus et au-dessous de la chaîne ; son trajet est plus long qu'une ligne parfaitement droite.
@@ -151,6 +154,8 @@ C'est le moment le moins coûteux pour corriger. Tisser plus vite ne répare pas
 Le moment exact du battage par rapport au changement de foule varie selon le métier, le fil et la technique. La règle générale est de conserver assez de trame pour l'entrelacement sans créer de boucles ni un retrait latéral excessif.
 
 ## Pourquoi les lisières rentrent
+
+L'une des questions les plus fréquentes au début est de comprendre pourquoi l'étoffe rétrécit alors que la chaîne était bien espacée dans le peigne.
 
 La trame ne reste pas une ligne horizontale droite : elle contourne les fils de chaîne. S'il y a trop peu de fil dans la foule, elle gagne la longueur manquante en tirant les fils de chaîne vers le centre, créant le **draw-in**, c'est-à-dire une réduction de largeur.
 
