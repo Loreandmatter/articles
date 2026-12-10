@@ -136,8 +136,8 @@ Za istorijsku rekonstrukciju, najkorisniji i najbezbedniji pristup je dokumentov
 
 Alkalija iz pepela je početna sirovina za više istorijskih praksi, pa ih je važno ne mešati.
 
-- **Sapunarstvo:** lužina od pepela je izvor alkalije koja reaguje sa mastima. Hemija i balansiranje masti i alkalije pripadaju članku [Sapun od masti i pepela](/sr/lore/dom-svakodnevni-zivot/sapun-mast-pepeo-lye/).
-- **Pranje i čišćenje:** alkalne tečnosti iz pepela korišćene su u sistemima pranja gde su tekstilna kompatibilnost, uklanjanje nečistoća i ispiranje glavna pitanja. Ta tema pripada člancima [Deterdžent od pepela](/sr/lore/dom-svakodnevni-zivot/deterdzent-od-pepela/) i [Pranje pepelnom vodom](/sr/lore/dom-svakodnevni-zivot/pranje-pepelnom-vodom-cedilo/).
+- **Sapunarstvo:** lužina od pepela je izvor alkalije koja reaguje sa mastima. Hemija i balansiranje masti i alkalije pripadaju članku [Sapun od masti i pepela](/sr/lore/dom-svakodnevica/sapun-mast-pepeo-lye/).
+- **Pranje i čišćenje:** alkalne tečnosti iz pepela korišćene su u sistemima pranja gde su tekstilna kompatibilnost, uklanjanje nečistoća i ispiranje glavna pitanja. Ta tema pripada člancima [Deterdžent od pepela](/sr/lore/dom-svakodnevica/deterdzent-od-pepela/) i [Pranje pepelnom vodom](/sr/lore/dom-svakodnevica/pranje-pepelnom-vodom-cedilo/).
 - **Prerada tekstila:** alkalni materijali se pojavljuju i u specijalizovanim tekstilnim postupcima, ali su ponašanje vlakana i kontrola procesa zasebne teme.
 
 Ovde je fokus materijal pre tih upotreba: kako pepeo postaje alkalni rastvor, šta taj rastvor može sadržati, zašto se menja od šarže do šarže i kako su ljudi pokušavali da procene njegovu jačinu.
