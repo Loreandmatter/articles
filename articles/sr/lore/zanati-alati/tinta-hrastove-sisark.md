@@ -42,7 +42,6 @@ readTime: 11
 related: ["prirodne-boje"]
 ---
 
-
 <aside class="article-warning" role="note">
 **Gvožđe-taninska tinta je reaktivan materijal za pisanje, a ne bezazlena kuhinjska mešavina.** Gvožđeve soli mogu nadražiti kožu i oči, a loše uravnotežena tinta može oštetiti papir, pergament, metalna pera, tkaninu i radne površine. Pratite bezbednosne podatke proizvođača za svaku gvožđevu so koju koristite, zaštitite oči i kožu, koristite jasno označenu opremu koja nije namenjena hrani i radite samo sa malim kontrolisanim količinama. Rekonstrukciju nikada ne isprobavajte na originalnom ili vrednom dokumentu. Konzervatorski tretman pripada obučenim stručnjacima.
 </aside>
@@ -57,7 +56,7 @@ To je važno jer **tamnina nije merilo kvaliteta**. Tinta može da ostavi upeča
 
 ## Zašto su hrastove šiške bile korisne
 
-Šiška je nenormalna izraslina biljke nastala kao odgovor na organizam, na primer insekta koji izaziva stvaranje šiške. Neke hrastove šiške naročito su bogate hidrolizujućim taninima. Kada se ta jedinjenja izvuku u vodu, mogu da reaguju sa jonima gvožđa i formiraju snažno obojene komplekse.
+Šiška je neobična izraslina biljke nastala kao odgovor na organizam, na primer insekta koji izaziva stvaranje šiške. Neke hrastove šiške naročito su bogate hidrolizujućim taninima. Kada se ta jedinjenja izvuku u vodu, mogu da reaguju sa jonima gvožđa i formiraju snažno obojene komplekse.
 
 Za proizvođača tinte šiške su bile koncentrisan biljni izvor koji se mogao osušiti, čuvati, usitniti i ekstrahovati po potrebi. Ali ni "hrastova šiška" nije standardizovan sastojak. Vrsta, tip šiške, zrelost, skladištenje, veličina čestica, voda i uslovi ekstrakcije utiču na ono što prelazi u tečnost.
 
@@ -82,7 +81,7 @@ Razumevanje uloge svakog sastojka korisnije je od pamćenja jednog odnosa.
 | Šiške bogate taninima | Biljna jedinjenja koja vezuju gvožđe i razvijaju karakterističnu tamnu boju | Slaba ili neujednačena ekstrakcija može dati bledu, promenljivu tintu |
 | Gvožđeva so, najčešće gvožđe(II)-sulfat u istorijskim formulama | Reaktivno gvožđe potrebno za stvaranje obojenog kompleksa | Višak reaktivnog gvožđa povezan je sa ubrzanom oksidacijom i oštećenjem podloge |
 | Voda | Sredstvo za ekstrakciju i nosač | Kvalitet vode i ukupno razblaženje utiču na ekstrakciju, tok i koncentraciju |
-| Gumiarabika | Pomaže suspenziji, prijanjanju i toku kroz pero | Previše veziva može učiniti tintu lepljivom, sporom, rastegljivom ili teškom za dovod kroz pero |
+| Gumiarabika | Pomaže suspenziji, prianjanju i toku kroz pero | Previše veziva može učiniti tintu lepljivom, sporom, rastegljivom ili teškom za dovod kroz pero |
 
 Korisno zanatsko pitanje zato nije "Koji je jedini autentični recept?", već **"Koju funkciju ima svaki sastojak i koji znaci pokazuju da se mešavina ponaša kako treba?"**
 
@@ -112,7 +111,7 @@ Nemojte koristiti pravilo "što crnje, to bolje". Dodavanje gvožđa samo radi t
 
 ### 4. Gumiarabikom podešavajte ponašanje, ne boju
 
-Gumiarabika nije prvenstveno tu da napravi boju. Ona menja tok, suspenziju, prijanjanje i ponašanje tinte pod perom. Dodajte ili podešavajte vezivo tek pošto vidite kako se reagovana tečnost ponaša.
+Gumiarabika nije prvenstveno tu da napravi boju. Ona menja tok, suspenziju, prianjanje i ponašanje tinte pod perom. Dodajte ili podešavajte vezivo tek pošto vidite kako se smeša posle reakcije ponaša.
 
 Cilj je tečnost koja stiže do vrha pera, ostavlja kontrolisan potez i ne ponaša se kao lepak. Ako pero vuče, tinta pravi niti ili se na peru skuplja debeo film, dodavanje još veziva ide u pogrešnom smeru.
 
@@ -122,7 +121,7 @@ Ponovo filtrirajte ako su vidljive čestice ostale. Tintu prebacite samo u jasno
 
 Male probne serije imaju više smisla nego pravljenje velike količine pre nego što znate kako materijali međusobno reaguju.
 
-### 6. Isprobajte na potrošnom papiru pre bilo čega važnog
+### 6. Isprobajte na probnom papiru pre bilo čega važnog
 
 Koristite probni papir sličan onom na kom planirate da pišete. Napravite nekoliko poteza, pustite ih da se osuše i potamne, pa pregledajte i liniju i papir.
 
@@ -152,15 +151,15 @@ To je prvenstveno problem odvajanja i rukovanja. Pustite krupne čestice da se s
 
 ### Tinta se previše razliva po papiru
 
-Najpre proverite papir. Vrlo upijajući ili slabo klejen papir može razliti gotovo svaku vodenu tintu. Istu tintu isprobajte na drugom potrošnom listu pre promene formulacije. Ako je papir odgovarajući, tek onda proveravajte ukupno razblaženje i ponašanje veziva.
+Najpre proverite papir. Vrlo upijajući ili slabo klejen papir može razliti gotovo svaku vodenu tintu. Istu tintu isprobajte na drugom probnom listu pre promene formulacije. Ako je papir odgovarajući, tek onda proveravajte ukupno razblaženje i ponašanje veziva.
 
 ### Tinta je lepljiva, pero vuče ili se na vrhu stvara debeo sloj
 
 Mogući uzroci su previše veziva ili previše čvrstih materija. Proverite filtraciju i količinu gumiarabike pre nego što menjate hemiju gvožđa i tanina.
 
-### Linija je tamna, ali papir braoni, slabi ili puca
+### Linija je tamna, ali papir dobija smeđu boju, slabi ili puca
 
-Prestanite da posmatrate tamninu kao uspeh. Braonjenje i krtost su znaci povezani sa propadanjem gvožđe-taninske tinte. Formulacija može lepo da piše, a ipak da oštećuje podlogu. Takvu seriju ne koristite na vrednom papiru i ne pokušavajte sami da tretirate istorijski predmet.
+Prestanite da posmatrate tamninu kao uspeh. Smeđe mrlje i krtost su znaci povezani sa propadanjem gvožđe-taninske tinte. Formulacija može lepo da piše, a ipak da oštećuje podlogu. Takvu seriju ne koristite na vrednom papiru i ne pokušavajte sami da tretirate istorijski predmet.
 
 ## Zašto tinta tamni
 
@@ -183,7 +182,7 @@ Papir je podjednako važan. Površinsko klejenje, sastav vlakana, upijanje i deb
 | Porodica tinte | Kako nastaje zapis | Praktična prednost | Glavno ograničenje |
 |---|---|---|---|
 | Gvožđe-taninska tinta | Gvožđe reaguje sa biljnim taninima, a zapis se razvija oksidacijom | Istorijski karakterističan, taman i postojan zapis | Loše uravnotežene formulacije mogu nagrizati papir i metal |
-| Ugljenična tinta | Fine čestice ugljenika nose se u vezivu | Hemijski stabilan ugljenični pigment može biti veoma trajan | Čestice i vezivo određuju prijanjanje i kompatibilnost sa perom |
+| Ugljenična tinta | Fine čestice ugljenika nose se u vezivu | Hemijski stabilan ugljenični pigment može biti veoma trajan | Čestice i vezivo određuju prianjanje i kompatibilnost sa perom |
 | Savremena tinta sa bojom | Rastvorljive boje oboje tečnost i podlogu | Predvidljiv fabrički tok i širok raspon boja | Otpornost na svetlo i vodu veoma zavisi od formulacije |
 
 Nijedna kategorija nije automatski "arhivska" samo zato što joj naziv zvuči tradicionalno ili trajno. Ponašanje zavisi od konkretne formulacije, podloge i uslova čuvanja.
