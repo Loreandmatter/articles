@@ -46,18 +46,17 @@ featured: false
 readTime: 10
 ---
 
-
 Eine Haut kann reichlich Hirnemulsion aufgenommen haben und trotzdem hart trocknen. Das ist der entscheidende Punkt bei der Hirngerbung: Die Emulsion schmiert das Fasergefüge, doch weich wird die Haut erst durch **gute Vorbereitung und ständige Bewegung der Fasern bis zur vollständigen Trocknung**. Bleibt eine Stelle beim Trocknen unbewegt, kann sie wieder in Richtung Rohhaut verhärten.
 
 Der geläufige Name „Hirngerbung“ verdeckt daher, wie körperlich das Handwerk ist. Schaben, Auswringen, Ziehen, Staken und Räuchern sind ebenso wichtig wie die Emulsion selbst.
 
-<aside class="article-warning" role="note"><strong>Verwenden Sie separate Werkzeuge und prüfen Sie vor dem Umgang mit Gewebe von Hirschartigen die aktuellen Wildtier- und Gesundheitshinweise.</strong> Die CDC empfiehlt in Gebieten mit Chronic Wasting Disease (CWD), Latex- oder Gummihandschuhe zu tragen, Gehirn und Rückenmarksgewebe möglichst nicht zu berühren, keine Küchenwerkzeuge zu verwenden und die Empfehlungen der zuständigen Wildtier- und Gesundheitsbehörden zu beachten. Die traditionelle Hirndressing-Methode ist kein Grund, solche Einschränkungen zu umgehen. Schabwerkzeuge kontrolliert führen und die Haut beim Räuchern nur dem Rauch, nicht der Flamme aussetzen.</aside>
+<aside class="article-warning" role="note"><strong>Verwenden Sie separate Werkzeuge und prüfen Sie vor dem Umgang mit Gewebe von Hirschartigen die aktuellen Wildtier- und Gesundheitshinweise.</strong> Die CDC empfiehlt in Gebieten mit Chronic Wasting Disease (CWD), Latex- oder Gummihandschuhe zu tragen, Gehirn und Rückenmarksgewebe möglichst nicht zu berühren, keine Küchenwerkzeuge zu verwenden und die Empfehlungen der zuständigen Wildtier- und Gesundheitsbehörden zu beachten. Die traditionelle Hirngerbung ist kein Grund, solche Einschränkungen zu umgehen. Schabwerkzeuge kontrolliert führen und die Haut beim Räuchern nur dem Rauch, nicht der Flamme aussetzen.</aside>
 
 ## Was Hirngerbung tatsächlich erzeugt
 
 Bei haarloser Verarbeitung ist das übliche Ziel Buckskin: eine weiche, poröse, fast stoffartig bewegliche Haut und damit etwas anderes als das feste Leder der Pflanzengerbung. Die Fette aus dem Gehirn umhüllen und schmieren die Kollagenfasern; die mechanische Arbeit verhindert, dass sich diese Fasern beim Wasserverlust wieder zu einer starren Fläche verbinden. Die Konservierungsliteratur des Smithsonian bezeichnet das abschließende Ziehen beziehungsweise Staken in alle Richtungen bis zur vollständigen Trocknung als wesentlich für ein weiches Ergebnis.
 
-Trotz des Wortes *Gerbung* handelt es sich nicht um dieselbe Chemie wie bei der Pflanzengerbung. Dort stabilisieren pflanzliche Tannine das Kollagen und ergeben meist ein dichteres, festeres Leder. Bei hirngegerbtem Buckskin stehen fettreiches Dressing, Trennung der Fasern und in vielen Traditionen eine Rauchbehandlung im Mittelpunkt. Die beiden Materialien verhalten sich unterschiedlich und sind nicht austauschbar.
+Trotz des Wortes *Gerbung* handelt es sich nicht um dieselbe Chemie wie bei der Pflanzengerbung. Dort stabilisieren pflanzliche Tannine das Kollagen und ergeben meist ein dichteres, festeres Leder. Bei hirngegerbtem Buckskin stehen fettreiche Emulsion, Trennung der Fasern und in vielen Traditionen eine Rauchbehandlung im Mittelpunkt. Die beiden Materialien verhalten sich unterschiedlich und sind nicht austauschbar.
 
 Auch hirngegerbte Häute mit erhaltenem Haar sind dokumentiert. Das Smithsonian-Experiment umfasste sowohl haarbelassene als auch enthaarte Häute, und praktische Beschreibungen bereiten diese Varianten unterschiedlich vor. Die Entscheidung fällt deshalb früh: Für haarloses Buckskin muss neben einer gründlich ausgefleischten Innenseite auch die Faserschicht von der Haarseite her zugänglich gemacht werden.
 
@@ -66,11 +65,11 @@ Auch hirngegerbte Häute mit erhaltenem Haar sind dokumentiert. Das Smithsonian-
 Über die Qualität des Endmaterials wird zu einem großen Teil entschieden, bevor die Emulsion aufgetragen wird.
 
 1. **Haut erhalten und ausfleischen.** Fleischreste, Fett und lockeres Gewebe von der Fleischseite entfernen. Kann eine frische Haut nicht sofort weiterbearbeitet werden, muss sie passend konserviert werden. Der Bericht des Alaska Department of Fish and Game arbeitet zwischen einzelnen Etappen mit Einfrieren und warnt davor, eine unbehandelte Haut verderben zu lassen.
-2. **Haar erhalten oder entfernen.** Für haarloses Buckskin werden Haar und Epidermis beziehungsweise Narbenschicht entfernt. Bleibt viel Narbengewebe stehen, kann es die gleichmäßige Aufnahme des Dressings behindern und später als harte Stelle auffallen.
-3. **Nass- oder Trockenschaben wählen.** Beim Wet-Scrape-Verfahren werden Haar und Oberflächenschicht an der nassen Haut entfernt. Beim Dry-Scrape-Verfahren wird die auf einen Rahmen gespannte, getrocknete Haut bearbeitet. Große Häute werden häufig mit einer Kombination beider Verfahren vorbereitet.
+2. **Haar erhalten oder entfernen.** Für haarloses Buckskin werden Haar und Epidermis beziehungsweise Narbenschicht entfernt. Bleibt viel Narbengewebe stehen, kann es die gleichmäßige Aufnahme der Emulsion behindern und später als harte Stelle auffallen.
+3. **Nass- oder Trockenschaben wählen.** Beim Nassschaben (*wet-scrape*) werden Haar und Oberflächenschicht an der nassen Haut entfernt. Beim Trockenschaben (*dry-scrape*) wird die auf einen Rahmen gespannte, getrocknete Haut bearbeitet. Große Häute werden häufig mit einer Kombination beider Verfahren vorbereitet.
 4. **Schwierige Bereiche ausgleichen, ohne sie zu stark auszudünnen.** Nacken, Rücken und Hinterteil können dicker sein als Bauch und Flanken. Ziel ist eine offene, zugängliche Dermis, nicht eine vollkommen einheitliche Farbe auf Kosten dünner Bereiche.
 
-Ein guter Vorbereitungshinweis ist nicht nur sichtbar, sondern auch fühlbar. Der Alaska-Bericht beschreibt eine passend trockengeschabte Oberfläche als rauer und wildlederartig. Im UW-La-Crosse-Versuch waren grobe, körnige Bereiche mit verbliebener Epidermis zugleich jene Stellen, die nach dem Dressing am ehesten steif blieben.
+Ein guter Vorbereitungshinweis ist nicht nur sichtbar, sondern auch fühlbar. Der Alaska-Bericht beschreibt eine passend trockengeschabte Oberfläche als rauer und wildlederartig. Im UW-La-Crosse-Versuch waren grobe, körnige Bereiche mit verbliebener Epidermis zugleich jene Stellen, die nach der Behandlung am ehesten steif blieben.
 
 ## Der Arbeitsablauf
 
@@ -78,13 +77,13 @@ Es gibt kein belastbares Universalverhältnis von Gehirn zu Wasser, keine Einwei
 
 | Phase | Ziel der Arbeit | Praktischer Endpunkt |
 | --- | --- | --- |
-| Vorbereiten | Fleisch und bei Buckskin auch Haar und Narbenschicht entfernen, damit das Dressing an die Dermisfasern gelangt | Keine größeren Fleischreste; bei haarloser Haut keine hartnäckige Narbenschicht, die die Aufnahme blockiert |
-| Dressieren | Eine warme, fettreiche Emulsion durch die vorbereitete Haut arbeiten | Die Haut ist gleichmäßig durchfeuchtet und biegsam, ohne einzelne trockene Inseln |
-| Auswringen und neu verteilen | Flüssigkeit ausdrücken, die Struktur dehnen und dem Dressing erneut Zugang zu den Fasern geben | Das Dressing sitzt nicht nur auf der Oberfläche, sondern ist durch die Haut verteilt |
+| Vorbereiten | Fleisch und bei Buckskin auch Haar und Narbenschicht entfernen, damit die Emulsion an die Dermisfasern gelangt | Keine größeren Fleischreste; bei haarloser Haut keine hartnäckige Narbenschicht, die die Aufnahme blockiert |
+| Einwalken mit Emulsion | Eine warme, fettreiche Emulsion durch die vorbereitete Haut arbeiten | Die Haut ist gleichmäßig durchfeuchtet und biegsam, ohne einzelne trockene Inseln |
+| Auswringen und neu verteilen | Flüssigkeit ausdrücken, die Struktur dehnen und der Emulsion erneut Zugang zu den Fasern geben | Die Emulsion sitzt nicht nur auf der Oberfläche, sondern ist durch die Haut verteilt |
 | Beim Trocknen weicharbeiten | Jeden Bereich wiederholt ziehen, staken, über Seil oder Kante arbeiten und biegen | Die Haut wird leichter, trockener, weich und elastisch statt brettartig |
 | Räuchern, wo es zur Tradition gehört | Die fertige Haut Rauch, aber keiner Flamme aussetzen | Farbe und Rauchdurchdringung entsprechen dem gewünschten Finish; keine versengten oder überhitzten Stellen |
 
-Auswringen bedeutet nicht lediglich „Wasser entfernen“. Im Alaska-Verfahren dehnt es zugleich die Haut und öffnet die Struktur, damit eine weitere Behandlung mit Emulsion tiefer eindringen kann. Auch der UW-La-Crosse-Versuch wechselte zwischen Dressing, Auswringen und Dehnen, statt die Emulsion als einmaligen Auftrag zu behandeln.
+Auswringen bedeutet nicht lediglich „Wasser entfernen“. Im Alaska-Verfahren dehnt es zugleich die Haut und öffnet die Struktur, damit eine weitere Behandlung mit Emulsion tiefer eindringen kann. Auch der UW-La-Crosse-Versuch wechselte zwischen Emulsion, Auswringen und Dehnen, statt die Emulsion als einmaligen Auftrag zu behandeln.
 
 Danach folgt die entscheidende Arbeit: **die Haut bis zur vollständigen Trocknung in Bewegung halten**. Die Ränder trocknen zuerst und brauchen früh Aufmerksamkeit. Dickere Bereiche verlangen meist mehr Arbeit. Luftfeuchte verändert die Dauer, daher ist die Uhr kein guter allgemeiner Endpunkt. Besser ist das Material selbst: Die ganze Haut sollte trocken, biegsam und elastisch sein.
 
@@ -110,7 +109,7 @@ Auch die Feuerführung ist entscheidend. Gewollt ist Rauch, nicht Flamme. Das Al
 
 Ein Manuskript der Royal Society von 1691 beschreibt eine damals bereits bestehende indigene Praxis in Virginia und Carolina, bei der Hirschhäute mit vorbereitetem Gehirn behandelt und zum Trocknen gespannt wurden. Es ist die früheste direkte schriftliche Beschreibung unter den hier zitierten Quellen. Sie **beweist nicht**, dass die Technik 1691 erfunden wurde oder Virginia und Carolina ihre einzigen Zentren waren.
 
-Diese Unterscheidung ist wichtig, weil ältere archäologische Funde eine ausgefeilte Hautbearbeitung belegen können, ohne zu zeigen, welches Dressingmittel verwendet wurde. Die aktuelle archäologische Literatur weist ausdrücklich darauf hin, dass für die Verwendung konkreter Gerbmittel im Paläolithikum direkte Belege fehlen. Ein sehr alter Schaber ist ein Beleg für Hautbearbeitung, aber nicht automatisch für Hirngerbung.
+Diese Unterscheidung ist wichtig, weil ältere archäologische Funde eine ausgefeilte Hautbearbeitung belegen können, ohne zu zeigen, welches Gerb- oder Fettungsmittel verwendet wurde. Die aktuelle archäologische Literatur weist ausdrücklich darauf hin, dass für die Verwendung konkreter Gerbmittel im Paläolithikum direkte Belege fehlen. Ein sehr alter Schaber ist ein Beleg für Hautbearbeitung, aber nicht automatisch für Hirngerbung.
 
 Das Handwerk ist zugleich lebendiges Wissen. Ein Learning Lab der University of Illinois dokumentierte 2023 Myaamia- und Peewaalia-Teilnehmende, die mit dem Shawnee-Historiker und Handwerker Jeremy Turner nahezu den gesamten Ablauf der Hirngerbung einer Hirschhaut durchführten. Der Bericht betont die körperliche Arbeit und das Erfahrungswissen, das eine kurze schriftliche Abfolge nicht vollständig vermitteln kann. Verschiedene Gemeinschaften können dieselben physikalischen Grundprinzipien teilen, ohne ein einziges Universalrezept, dieselben Begriffe oder dieselbe Lehrtradition zu besitzen.
 
@@ -123,6 +122,6 @@ Einige Pflegeregeln ergeben sich unmittelbar aus der Herstellung:
 - **Nicht als wasserdicht behandeln.** Wird die Haut nass, mit Luftzirkulation trocknen und nicht feucht lagern.
 - **Ungeräucherte Haut reagiert empfindlicher auf wiederholtes Nasswerden und Trocknen.** Räuchern wird traditionell unter anderem eingesetzt, weil es das Verhalten in solchen Zyklen verbessert.
 - **Beginnt eine feuchte Haut steif zu werden, sie beim Trocknen wieder bewegen.** Dieselbe Faserbewegung, die beim Finish Weichheit erzeugt, kann nach dem Nasswerden helfen, den Griff zurückzugewinnen.
-- **Sauber und vollständig trocken lagern.** Dauerhafte Feuchte ist ein Materialproblem und kein Zeichen dafür, dass das ursprüngliche Dressing noch mehr Zeit braucht.
+- **Sauber und vollständig trocken lagern.** Dauerhafte Feuchte ist ein Materialproblem und kein Zeichen dafür, dass die ursprüngliche Emulsion noch mehr Zeit braucht.
 
-Hirngerbung funktioniert, weil mehrere Arbeitsschritte ineinandergreifen. Die Vorbereitung öffnet den Weg für das Dressing. Fette lassen Fasern aneinander gleiten. Auswringen verteilt das Dressing neu. Fortlaufende mechanische Arbeit verhindert, dass sich das trocknende Fasergefüge starr festsetzt. Rauch verändert das Verhalten der fertigen Haut beim späteren Nasswerden. Wird die Funktion einer Phase verfehlt, lässt sie sich durch „mehr“ von einer anderen nur selten ausgleichen.
+Hirngerbung funktioniert, weil mehrere Arbeitsschritte ineinandergreifen. Die Vorbereitung öffnet den Weg für die Emulsion. Fette lassen Fasern aneinander gleiten. Auswringen verteilt die Emulsion neu. Fortlaufende mechanische Arbeit verhindert, dass sich das trocknende Fasergefüge starr festsetzt. Rauch verändert das Verhalten der fertigen Haut beim späteren Nasswerden. Wird die Funktion einer Phase verfehlt, lässt sie sich durch „mehr“ von einer anderen nur selten ausgleichen.
