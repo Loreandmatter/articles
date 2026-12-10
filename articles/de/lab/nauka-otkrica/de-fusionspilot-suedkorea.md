@@ -38,6 +38,11 @@ sources:
     url: "https://www.iter.org/fusion-energy/making-it-work"
   - title: "ITER — Remote maintenance of blanket and divertor assemblies"
     url: "https://www.iter.org/machine/supporting-systems/remote-handling"
+video:
+  youtubeId: "nWjatlsTnV4"
+  title: "KSTAR – wie Forschende Betriebsweisen für Plasma untersuchen"
+  description: "Das Korea Institute of Fusion Energy erklärt, wie Forschende an KSTAR untersuchen, unter welchen Bedingungen sich leistungsfähiges Plasma halten lässt. Im Mittelpunkt steht der experimentelle Tokamak. Das Originalvideo ist auf Koreanisch."
+  url: "https://www.youtube.com/watch?v=nWjatlsTnV4"
 ---
 
 Ein Tokamak kann mit Magnetfeldern ein Gas einschließen, das heißer ist als das Innere der Sonne. Ein Kraftwerk muss mehr leisten: Reicht die Wärme des Plasmas für den Eigenbedarf der Anlage, und bleibt danach Strom für das Netz übrig? Südkoreas Programm macht die Zwischenschritte vom Plasmaexperiment zum Kraftwerk sichtbar.
