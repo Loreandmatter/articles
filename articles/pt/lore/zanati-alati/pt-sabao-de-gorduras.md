@@ -1,9 +1,9 @@
 ---
-title: "Sabão de sebo: renderização, ácidos gordos e propriedades da barra"
+title: "Sabão de sebo: derretimento de gordura, ácidos gordos e propriedades da barra"
 slug: "pt-sabao-de-gorduras"
 conceptId: "sapun-od-masti"
-description: "O que o sebo acrescenta ao sabão: como a gordura animal se torna sebo renderizado, por que os ácidos palmítico, esteárico e oleico influenciam dureza e desgaste, quanto o sebo varia e o que verificar antes de formular."
-excerpt: "O sebo é uma matéria-prima para sabão, não um método. A renderização separa a gordura útil do tecido e da água; o perfil de ácidos gordos pode favorecer uma barra firme e durável, mas espécie, depósito adiposo, alimentação, processamento e armazenamento fazem o sebo real variar."
+description: "O que o sebo acrescenta ao sabão: como a gordura animal se torna sebo derretido e purificado, por que os ácidos palmítico, esteárico e oleico influenciam dureza e desgaste, quanto o sebo varia e o que verificar antes de formular."
+excerpt: "O sebo é uma matéria-prima para sabão, não um método. O derretimento separa a gordura útil do tecido e da água; o perfil de ácidos gordos pode favorecer uma barra firme e durável, mas espécie, depósito adiposo, alimentação, processamento e armazenamento fazem o sebo real variar."
 legacyCategory: "zanati"
 era: "lore"
 topic: "zanati-alati"
@@ -50,40 +50,39 @@ readTime: 10
 related: []
 ---
 
+<aside class="article-warning" role="note"><strong>Preparar sebo e fazer sabão envolve riscos diferentes.</strong> O derretimento trabalha com gordura líquida muito quente, capaz de causar queimaduras graves. Transformar sebo em sabão costuma envolver hidróxido de sódio corrosivo, que pode lesionar seriamente pele e olhos. Mantenha o derretimento de gordura e o trabalho com álcali como operações controladas e separadas, use equipamento e proteção adequados e não trate uma proporção histórica como uma formulação moderna.</aside>
 
-<aside class="article-warning" role="note"><strong>Preparar sebo e fazer sabão envolve riscos diferentes.</strong> A renderização trabalha com gordura líquida muito quente, capaz de causar queimaduras graves. Transformar sebo em sabão costuma envolver hidróxido de sódio corrosivo, que pode lesionar seriamente pele e olhos. Mantenha renderização e trabalho com álcali como operações controladas e separadas, use equipamento e proteção adequados e não trate uma proporção histórica como uma formulação moderna.</aside>
-
-O sebo é uma **matéria-prima**, não um método de fabrico de sabão. É gordura animal renderizada, tradicionalmente sobretudo bovina ou ovina, que pode constituir parte ou toda a fase gordurosa de uma formulação. O que o distingue não é apenas a origem animal: a mistura de ácidos gordos saturados de cadeia longa e monoinsaturados dá-lhe comportamento físico diferente de muitos óleos vegetais líquidos.
+O sebo é uma **matéria-prima**, não um método de fabrico de sabão. É gordura animal derretida, tradicionalmente sobretudo bovina ou ovina, que pode constituir parte ou toda a fase gordurosa de uma formulação. O que o distingue não é apenas a origem animal: a mistura de ácidos gordos saturados de cadeia longa e monoinsaturados dá-lhe comportamento físico diferente de muitos óleos vegetais líquidos.
 
 Por isso, o mesmo sebo pode ser usado num processo moderno a frio, a quente ou noutro sistema controlado. Historicamente, gordura animal também foi combinada com álcalis obtidos de cinza. O sebo é o material; o método é o que acontece depois.
 
 ## O que é realmente o sebo
 
-O padrão FAO/WHO Codex define sebo comestível como gordura obtida por **renderização de tecidos gordos de bovinos e/ou ovinos**. O aquecimento e a separação controlados permitem separar a fase lipídica útil da água, do tecido conjuntivo e de outros sólidos.
+O padrão FAO/WHO Codex define sebo comestível como gordura obtida por **derretimento de tecidos gordos de bovinos e/ou ovinos**. O aquecimento e a separação controlados permitem separar a fase lipídica útil da água, do tecido conjuntivo e de outros sólidos.
 
-Não é a mesma coisa que simples aparas de gordura crua. O tecido adiposo ainda contém humidade, membranas, proteínas e outros materiais. Depois de renderizada, clarificada e separada dessas frações, a gordura torna-se uma matéria-prima muito mais previsível para formulação.
+Não é a mesma coisa que simples aparas de gordura crua. O tecido adiposo ainda contém humidade, membranas, proteínas e outros materiais. Depois de derretida, clarificada e separada dessas frações, a gordura torna-se uma matéria-prima muito mais previsível para formulação.
 
-Também não é banha. **Banha é gordura de porco renderizada; sebo é sobretudo gordura bovina ou ovina renderizada.** Ambas podem ser usadas em sabão, mas não são sinónimos e não têm perfis de ácidos gordos idênticos.
+Também não é banha. **Banha é gordura de porco derretida; sebo é sobretudo gordura bovina ou ovina derretida.** Ambas podem ser usadas em sabão, mas não são sinónimos e não têm perfis de ácidos gordos idênticos.
 
 | Material | O que descreve | Por que importa |
 |---|---|---|
-| Gordura animal crua | Tecido adiposo antes da renderização | Contém água e tecido e não deve ser tratado como óleo padronizado |
-| Sebo | Gordura bovina e/ou ovina renderizada | Matéria gorda definida com composição e intervalo SAP próprios |
-| Banha | Gordura suína renderizada | Matéria-prima diferente, com outro perfil de ácidos gordos |
+| Gordura animal crua | Tecido adiposo antes do derretimento | Contém água e tecido e não deve ser tratado como óleo padronizado |
+| Sebo | Gordura bovina e/ou ovina derretida | Matéria gorda definida com composição e intervalo SAP próprios |
+| Banha | Gordura suína derretida | Matéria-prima diferente, com outro perfil de ácidos gordos |
 | Gordura de cozinha/pingos | Gorduras misturadas ou já usadas | Identidade, água, oxidação e contaminação podem ser incertas |
 | Sabão de sebo pronto | Sebo cujos ácidos gordos foram convertidos em sais de sabão | As propriedades dependem da fórmula completa e do processo |
 
-## A renderização transforma tecido numa gordura utilizável
+## O derretimento transforma tecido numa gordura utilizável
 
 A transformação importante acontece antes da saponificação. O aquecimento liberta a gordura da matriz do tecido para que a fase líquida possa ser separada dos sólidos e da água. Para uma formulação controlada, convém saber o que é o material e como foi preparado.
 
 Uma sequência prática de preparação é:
 
 1. **Identifique a origem.** Registe se a gordura é bovina, ovina ou outra, em vez de chamar “sebo” a toda gordura animal.
-2. **Renderize e separe.** Aqueça o tecido gordo de forma controlada para separar gordura, tecido e sólidos. Esta é uma operação com gordura quente, não a reação do sabão.
+2. **Derreta e separe.** Aqueça o tecido gordo de forma controlada para separar gordura, tecido e sólidos. Esta é uma operação com gordura quente, não a reação do sabão.
 3. **Clarifique a gordura.** Retire sólidos visíveis e separe água residual antes de armazenar ou formular.
 4. **Arrefeça e inspecione.** Observe cor, odor, textura e contaminação visível. Um sólido de aspeto limpo é informativo, mas não substitui análise laboratorial.
-5. **Identifique o lote.** Registe a origem, a data de renderização e qualquer referência de lote disponível.
+5. **Identifique o lote.** Registe a origem, a data de derretimento e qualquer referência de lote disponível.
 6. **Armazene para limitar deterioração.** Evite calor, luz, ar e contaminação desnecessários; rejeite material com odor claramente rançoso ou estranho.
 
 Esta sequência prepara a matéria-prima e termina antes do cálculo de álcali e da saponificação.
@@ -112,7 +111,7 @@ Para o fabrico de sabão podem variar:
 - depósito anatómico de gordura;
 - alimentação e grau de engorda;
 - idade e variação biológica;
-- condições de renderização e refinação;
+- condições de derretimento e refinação;
 - água ou sólidos residuais;
 - tempo de armazenamento e oxidação.
 
@@ -156,23 +155,23 @@ O sabão de gordura animal é mais antigo do que um único registo inglês, por 
 
 A Open University indica que na **Inglaterra do século XVI** uma variedade reconhecida era o “speckled soap”, feito com sebo. Estudos sobre gordura animal na Europa moderna documentam ainda sabões de sebo em usos domésticos e industriais ingleses no fim do século XVII e no XVIII. No século XIX, fontes dos EUA como o National Park Service registam sabão de gordura ou sebo bovino/ovino combinado com álcali preparado localmente.
 
-Essa continuidade é mais informativa do que uma história de “primeiro inventor”. Onde o processamento de animais fornecia gordura adequada, a renderização transformava tecido perecível numa matéria artesanal armazenável para velas, lubrificação, sabão e outros usos.
+Essa continuidade é mais informativa do que uma história de “primeiro inventor”. Onde o processamento de animais fornecia gordura adequada, o derretimento transformava tecido perecível numa matéria artesanal armazenável para velas, lubrificação, sabão e outros usos.
 
 ## Afirmações que precisam de contexto
 
 | Afirmação | Leitura mais precisa |
 |---|---|
 | “Todo sabão de sebo é muito duro” | O sebo costuma contribuir para dureza, mas fórmula, água e processo determinam a barra |
-| “Sebo e banha são iguais” | Ambos são gorduras animais renderizadas; sebo é sobretudo bovino/ovino, banha é suína |
+| “Sebo e banha são iguais” | Ambos são gorduras animais derretidas; sebo é sobretudo bovino/ovino, banha é suína |
 | “O sebo tem um único valor SAP” | Calculadores usam valores representativos ou intervalos; lotes reais variam |
-| “Gordura renderizada está automaticamente limpa” | Água, tecido, oxidação e contaminação continuam relevantes |
+| “Gordura derretida está automaticamente limpa” | Água, tecido, oxidação e contaminação continuam relevantes |
 | “Sabão de sebo é hipoalergénico ou hidratante” | Essas alegações de produto ou pele não decorrem apenas da gordura |
 | “Usar sebo é sempre ambientalmente melhor” | Aproveitar um subproduto pode valorizar um fluxo de material, mas o impacto total depende da origem, processamento, energia e comparação |
 | “Uma proporção histórica de gordura e lixívia é uma receita moderna” | Regras históricas usavam materiais variáveis; o álcali moderno deve ser calculado para a fórmula real |
 
 ## A competência útil é controlar a matéria-prima antes da reação
 
-O sabão de sebo torna-se mais claro quando a matéria-prima é controlada com o mesmo rigor que a química posterior. A renderização deve produzir uma gordura conhecida e limpa; o lote deve ser identificável; água, tecido e ranço evidentes devem ser excluídos; e a massa exata de sebo deve entrar num cálculo atual, em vez de numa proporção herdada por aproximação.
+O sabão de sebo torna-se mais claro quando a matéria-prima é controlada com o mesmo rigor que a química posterior. O derretimento deve produzir uma gordura conhecida e limpa; o lote deve ser identificável; água, tecido e ranço evidentes devem ser excluídos; e a massa exata de sebo deve entrar num cálculo atual, em vez de numa proporção herdada por aproximação.
 
 Depois disso, o trabalho passa de **preparação do material** para **controlo do processo de fabrico do sabão**. Cálculo de hidróxido de sódio, preparação da solução, emulsão, moldagem, cura e decisão sobre o lote pertencem ao processo controlado. O álcali histórico de cinza constitui outro sistema de materiais.
 
