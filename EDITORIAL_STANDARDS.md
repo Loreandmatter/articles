@@ -5,14 +5,14 @@ Articles in `Loreandmatter/articles` balance practical clarity with conservative
 ## 1. Two Complementary Perspectives
 
 - **Lore (`lore/`):** Historical methods, crafts, tools, and traditional practices explained through surviving evidence and clear mechanism, without romanticizing origin myths.
-- **Matter (`lab/`):** Modern materials science, engineering, testing methods, and contemporary adaptations, clearly separated from unverified amateur claims.
+- **Matter (`matter/`):** Modern materials science, engineering, testing methods, and contemporary adaptations, clearly separated from unverified amateur claims.
 
 ## 2. Frontmatter Schema Expectations
 
 Every article uses YAML frontmatter validated by CI:
 
 - `title`, `description`, `excerpt`: accurate to actual scope without clickbait or overstated promises.
-- `slug`, `conceptId`, `language`, `era`, `topic`: must match the repository directory and file name (`articles/<language>/<era>/<topic>/<slug>.md`).
+- `slug`, `conceptId`, `language`, `era`, `topic`: canonical metadata keys used by the publishing pipeline. Public folder names (`lore`/`matter` and localized topic names) match the live URLs on `loreandmatter.com`, while YAML `era` (`lore` or `lab`) and `topic` retain their canonical internal keys.
 - `year`, `yearDisplay`, `originCountries`, `originBasis`, `originDisplay`: keep documented context strictly separate from claims of ultimate invention.
 - `tags`: 5 to 7 curated topic tags matching the article language.
 - `sources`: authoritative references (`title` + `url`) supporting material claims in the body.
