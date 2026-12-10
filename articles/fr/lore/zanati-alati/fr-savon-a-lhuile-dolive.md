@@ -50,7 +50,6 @@ featured: false
 readTime: 10
 ---
 
-
 <aside class="article-warning" role="note"><strong>Fabriquer du savon avec de l'hydroxyde de sodium implique de travailler avec un produit corrosif.</strong> L'hydroxyde de sodium peut provoquer de graves brûlures de la peau et des yeux et dégage beaucoup de chaleur lorsqu'il se dissout dans l'eau. Utilisez une formulation calculée pour les huiles et l'alcali exacts, une protection adaptée des yeux, des mains et de la peau, une ventilation et un matériel compatible ; gardez enfants, animaux et aliments hors de la zone de travail. N'improvisez pas le rapport de soude, n'utilisez pas d'aluminium et ne supposez pas qu'une cure plus longue peut réparer un lot fondamentalement mal calculé. En cas de contact cutané ou oculaire, rincez immédiatement à grande eau et suivez les consignes d'un centre antipoison ou d'un professionnel de santé pour une exposition importante ; n'essayez pas de neutraliser la soude sur le corps avec du vinaigre ou un autre acide.</aside>
 
 Le savon à l'huile d'olive se comprend mieux comme une **tradition de matériau au sein du métier plus large de la savonnerie**. L'huile d'olive fournit la phase grasse ; un alcali transforme ses triglycérides en sels d'acides gras — le savon — et en glycérol. Les calculs généraux et la maîtrise du procédé relèvent de la savonnerie dans son ensemble. Ici, ce qui compte est le comportement particulier d'une barre riche en huile d'olive, le rapport entre les anciennes traditions méditerranéennes et le nom plus tardif de Castille, ainsi que l'évaluation du résultat sans raccourcis folkloriques.
@@ -155,7 +154,7 @@ Pour prolonger la durée d'usage d'une barre, laissez-la s'égoutter et sécher 
 Le savon à l'huile d'olive appartient à un système de matériaux plus large :
 
 - **Savon à partir de zéro** couvre le flux général contrôlé du procédé à froid et les dossiers de lot.
-- **Savon au suif** couvre le rendu des graisses animales et ce que le suif apporte comme matière première.
+- **Savon au suif** couvre la fonte des graisses animales et ce que le suif apporte comme matière première.
 - **Lessive de cendre de bois** explique pourquoi la lessive historique de cendres est un matériau alcalin variable et n'est pas interchangeable avec un hydroxyde moderne standardisé.
 
 Garder ces frontières visibles rend le métier plus compréhensible. L'huile d'olive explique la matière première et le comportement caractéristique de vieillissement/mousse ; l'article général sur la savonnerie explique le procédé transférable.
