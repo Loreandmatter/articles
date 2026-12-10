@@ -39,6 +39,11 @@ dateUpdated: "2026-10-05T00:00:00.000Z"
 featured: false
 readTime: 11
 related: ["prirodno-susenje-voca-i-povrca"]
+video:
+  youtubeId: "pYpQyFDuAzQ"
+  title: "UC Davis — using a chimney solar dryer"
+  description: "The UC Davis team demonstrates preparing produce, loading trays and leaving space for air to warm before it reaches the food. It shows one dryer design. Use the article’s food-specific checks for dryness, conditioning and storage."
+  url: "https://www.youtube.com/watch?v=pYpQyFDuAzQ"
 ---
 <aside class="article-warning" role="note"><strong>Food-safety boundary.</strong> This operating method covers an enclosed solar dryer for produce and herbs. It is not a generic protocol for raw meat, poultry, or fish. Those foods need product-specific validated controls; USDA FSIS does not recommend sun drying meat for jerky because steady heat cannot be assured. Drying also does not sterilize food. Discard any batch that develops mold, slime, an off odor, or other clear signs of spoilage.</aside>
 
