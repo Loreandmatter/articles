@@ -29,8 +29,6 @@ sources:
     url: "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-iron.html"
   - title: "Historic England — Webinar on the Conservation of Architectural Metalwork, Part 1"
     url: "https://historicengland.org.uk/education/training-skills/training/webinars/recordings/webinar-on-conservation-of-architectural-metalwork-part-1/"
-  - title: "Historic England — Practical Building Conservation: Glass and Glazing"
-    url: "https://historicengland.org.uk/images-books/publications/glass-glazing-conservation/glass-marketing-spreads/"
   - title: "Health Canada — Consumer Chemicals and Containers Regulations Reference Manual"
     url: "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/reference-manual-consumer-chemicals-containers-regulations/updates.html"
 language: "en"
@@ -44,8 +42,6 @@ video:
 featured: false
 readTime: 10
 related: ["laneno-ulje-platno-oilcloth"]
-
-
 ---
 
 <aside class="article-warning" role="note">
@@ -165,7 +161,7 @@ Think in three stages: **surface preparation → film formation → barrier main
 
 ### The coating beads up or pulls away
 
-The surface may be contaminated, already coated with an incompatible material, or too smooth/dirty for the chosen product. Stop and identify the existing surface instead of forcing on a thicker coat.
+The surface may be contaminated, already coated with an incompatible material, or too smooth or dirty for the chosen product. Stop and identify the existing surface instead of forcing on a thicker coat.
 
 ### The finish stays sticky or attracts dust
 
