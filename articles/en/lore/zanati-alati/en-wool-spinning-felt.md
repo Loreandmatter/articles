@@ -48,7 +48,6 @@ readTime: 10
 related: ["valjanje-vune-pust"]
 ---
 
-
 <aside class="article-warning" role="note">
 **A drop spindle is simple, but it is still a rotating weight that can fall.** Keep feet and fragile objects out of its drop zone, and stop if the hook, shaft, or whorl is loose or damaged. Hand cards and wool combs can have sharp teeth, so keep the working hand clear of them. Take breaks if repeated drafting or winding makes the hand, wrist, or shoulder uncomfortable.
 </aside>
@@ -166,11 +165,11 @@ Those are not merely faster ways to get the same product. Yarn is a linear struc
 |---|---|---|
 | Single repeatedly breaks at thin spots | Too little fibre or too little twist reaches the weakest drafted zone | Shorten the draft and allow enough twist before loading the strand |
 | Yarn forms tight corkscrews when relaxed | Large amount of active twist remains in the single or ply | Let a short sample relax and compare twist direction before adding more |
-| Thick-and-thin yarn or large slubs | Fibre supply or drafting is irregular | Re-open/pre-draft the supply and release smaller, more repeatable amounts |
-| Fibre suddenly refuses to draft | Twist has travelled into the un-drafted supply | Pinch earlier, open the fibre behind the pinch, then draft before releasing twist |
+| Thick-and-thin yarn or large slubs | Fibre supply or drafting is irregular | Re-open or pre-draft the supply and release smaller, more repeatable amounts |
+| Fibre suddenly refuses to draft | Twist has travelled into the undrafted supply | Pinch earlier, open the fibre behind the pinch, then draft before releasing twist |
 | Spindle stalls, wobbles, or reverses frequently | Poor launch, long drop, off-centre cop, or overloaded spindle may be reducing stable rotation | Shorten the working length and inspect how the yarn is wound on the shaft |
 | Join to a new fibre supply pulls apart | Overlap is too small or twist has not reached the join | Increase loose overlap and let twist enter before suspending full spindle weight |
-| Skein starts matting during wet finishing | Moisture plus heat/mechanical action is encouraging felting | Stop agitation and handle more gently; do not keep working it as though it were ordinary yarn |
+| Skein starts matting during wet finishing | Moisture plus heat and mechanical action is encouraging felting | Stop agitation and handle more gently; do not keep working it as though it were ordinary yarn |
 
 Several causes can produce the same symptom. A break, for example, can come from thin drafting, low twist, damaged fibre, or a weak join. Change one control at a time so the next section shows whether the diagnosis was useful.
 
