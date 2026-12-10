@@ -46,8 +46,6 @@ video:
   url: "https://www.youtube.com/watch?v=OKAarPqhnaM"
 featured: false
 readTime: 12
-
-
 ---
 
 Wet felting turns loose wool fibres directly into a non-woven textile. There is no yarn to spin and no woven cloth to begin with. The maker lays fibres in a controlled arrangement, wets them, and progressively adds pressure and movement until the loose mass becomes one coherent, denser sheet.
