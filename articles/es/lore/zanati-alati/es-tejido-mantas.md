@@ -48,7 +48,6 @@ readTime: 10
 related: ["tkanje"]
 ---
 
-
 <aside class="article-warning" role="note">
 **Un telar almacena tensión y el trabajo incluye movimientos repetitivos, puntos de atrapamiento y herramientas cortantes.** Asegure bien el telar, mantenga los dedos alejados del mecanismo al avanzar o liberar una urdimbre tensada, use tijeras y ganchos con control y haga pausas en sesiones largas. El polvo de fibras y algunos tintes también pueden irritar la piel o las vías respiratorias sensibles. Siga las instrucciones del telar y del hilo concretos que utilice.
 </aside>
@@ -77,7 +76,7 @@ Como contexto arqueológico concreto identificado expresamente como manta, el Mu
 
 Piezas conservadas de épocas posteriores muestran otras maneras de crear estructura y abrigo. El Metropolitan Museum of Art, por ejemplo, cataloga un fragmento egipcio de cubierta o manta de los siglos III–V, de lino y lana; el fleco y el orillo conservados indican que era una esquina de una pieza mayor, mientras que el pelo de bucles de trama aportaba calor adicional.
 
-Las tradiciones históricas y vivas también resuelven de manera distinta el problema del textil grande. Arizona State Museum documenta mantas navajo tejidas en el telar vertical Pueblo-Navajo con tejido de tapiz, cuatro bordes terminados y cordones de refuerzo incorporados durante el tejido. Los cobertores del Smithsonian incluyen overshot, sarga, doble tela y otras estructuras de telar de lizos. Las colecciones galesas muestran tanto mantas estrechas unidas como posteriores mantas anchas de doble tela. Son tradiciones diferentes, no etapas de una evolución universal.
+Las tradiciones históricas y vivas también resuelven de manera distinta el problema del textil grande. Arizona State Museum documenta mantas navajo tejidas en el telar vertical Pueblo-Navajo con tejido de tapiz, cuatro bordes terminados y cordones de refuerzo incorporados durante el tejido. Los cobertores del Smithsonian incluyen *overshot*, sarga, doble tela y otras estructuras de telar de lizos. Las colecciones galesas muestran tanto mantas estrechas unidas como posteriores mantas anchas de doble tela. Son tradiciones diferentes, no etapas de una evolución universal.
 
 ## Elegir hilo, estructura y telar como un solo sistema
 
@@ -100,10 +99,10 @@ La muestra es el paso de planificación más importante porque sustituye porcent
 Conviene tejerla con suficiente ancho y longitud para que la estructura se comporte de forma representativa. Registre al menos tres estados:
 
 1. **En el telar:** ancho en el peine y longitud tejida mientras la tela está bajo una tensión similar a la prevista para la manta.
-2. **Fuera del telar:** medidas relajadas antes del lavado. Así se separan el take-up y la contracción lateral del cambio posterior por acabado.
+2. **Fuera del telar:** medidas relajadas antes del lavado. Así se separan la contracción de tejido (*take-up*) y la contracción lateral del cambio posterior por acabado.
 3. **Después del acabado previsto:** lave, bata, planche o termine la muestra exactamente como piensa terminar la manta; deje secar o relajarse y vuelva a medir.
 
-Los registros de muestras de Interweave muestran por qué no sirve una única compensación universal: distintos hilos y estructuras pierden proporciones muy diferentes de ancho y longitud por contracción lateral, take-up y acabado húmedo. Por tanto, la muestra debe gobernar el cálculo.
+Los registros de muestras de Interweave muestran por qué no sirve una única compensación universal: distintos hilos y estructuras pierden proporciones muy diferentes de ancho y longitud por contracción lateral, contracción en el telar y acabado húmedo. Por tanto, la muestra debe gobernar el cálculo.
 
 Un factor de retención sencillo hace visible la lógica. Supongamos una muestra **solo ilustrativa** de 30 cm de ancho en el telar que mide 27 cm después del acabado previsto. Su factor de retención en ancho es 27 ÷ 30 = 0,90. Si se desea una manta de 150 cm de ancho acabado, habría que planificar aproximadamente 150 ÷ 0,90 = **166,7 cm** en el peine, siempre que el telar admita esa anchura. Si una longitud de 30 cm bajo tensión queda en 27,6 cm después del acabado, el factor longitudinal es 0,92; para 200 cm finales habría que tejer unos 217,4 cm antes del acabado.
 
@@ -171,7 +170,7 @@ Después de secar o dejar relajar, mida otra vez. Las cifras finales no solo juz
 | Bucles flojos en el orillo | Exceso local de trama o salida irregular de lanzadera | Reducir el exceso gradualmente y repetir un manejo más uniforme |
 | La tela se estrecha después de cada avance | Deriva de tensión o colocación de trama | Comparar con la muestra, revisar tensión y recuperar colocación/batido probados |
 | Aparecen franjas horizontales densas y abiertas | Cambios de batido, fatiga o tensión | Usar la muestra como referencia y corregir el ritmo antes de seguir |
-| Se rompen repetidamente cabos de borde | Exceso de contracción lateral, abrasión o tensión desigual | Reducir el draw-in, revisar contacto con peine/lizos y reparar con tensión controlada |
+| Se rompen repetidamente cabos de borde | Exceso de contracción lateral, abrasión o tensión desigual | Reducir la contracción lateral, revisar contacto con peine/lizos y reparar con tensión controlada |
 | Los paños no coinciden | Batido, color, encogimiento o longitud distintos | Comparar antes de cortar, revisar registros y aplicar el mismo acabado a todos |
 
 El objetivo del diagnóstico no es obligar a una manta manual a parecer industrial. Es detectar cambios que afectan ancho, estructura o durabilidad mientras la tela todavía se puede modificar.
