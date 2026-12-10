@@ -52,7 +52,7 @@ readTime: 11
 related: []
 ---
 
-<aside class="article-warning" role="note"><strong>Cold-process soapmaking uses corrosive sodium hydroxide.</strong> Work in a well-ventilated area with appropriate eye, hand and skin protection, keep children, pets and food out of the workspace, and use containers and tools compatible with concentrated alkali. Sodium hydroxide generates substantial heat when dissolved in water. If it reaches skin or eyes, rinse immediately with plenty of room-temperature water and seek poison-centre or medical guidance for significant exposure.</aside>
+<aside class="article-warning" role="note"><strong>Cold-process soapmaking uses corrosive sodium hydroxide.</strong> Work in a well-ventilated area with appropriate eye, hand and skin protection, keep children, pets and food out of the workspace, and use containers and tools compatible with concentrated alkali. Sodium hydroxide generates substantial heat when dissolved in water. If it reaches skin or eyes, rinse immediately with plenty of room-temperature water and seek poison-control or medical guidance for significant exposure.</aside>
 
 Making soap from scratch is a **formulation-and-process-control craft**, not a single transferable recipe. A known blend of fats or oils is matched to a calculated amount of alkali and water, weighed accurately, brought through a controlled emulsion, molded, cured and checked against the intended formula.
 
