@@ -46,7 +46,6 @@ featured: false
 readTime: 10
 ---
 
-
 Une peau peut être abondamment imprégnée d'émulsion de cerveau et pourtant sécher dure. C'est le point essentiel du tannage au cerveau : l'émulsion lubrifie le réseau de fibres, mais la souplesse vient d'**une préparation correcte et du mouvement continu de ces fibres jusqu'au séchage complet de la peau**. Si une zone se fige alors qu'elle est encore humide, elle peut durcir de nouveau vers l'état de peau crue.
 
 Le nom « tannage au cerveau » masque donc combien ce métier est physique. Raclage, essorage, traction, assouplissement sur corde ou appui et fumage comptent autant que l'émulsion elle-même.
@@ -67,7 +66,7 @@ Une grande partie de la qualité finale se décide avant même l'application de 
 
 1. **Conserver et écharner la peau.** Retirez la viande, la graisse et les tissus lâches de la face interne. Une peau fraîche qui ne peut pas être travaillée immédiatement doit être correctement conservée ; la méthode décrite par l'Alaska Department of Fish and Game utilise la congélation entre les étapes et souligne qu'une peau non traitée peut se dégrader.
 2. **Décider de conserver ou non les poils.** Pour le buckskin sans poils, retirez les poils et l'épiderme ou couche de grain. Si une part importante de cette couche demeure, elle peut gêner la pénétration régulière de l'émulsion et apparaître ensuite comme une zone dure.
-3. **Choisir un mode de raclage.** Le *wet-scrape* retire poils et grain sur la peau humide. Le *dry-scrape* travaille une peau séchée et tendue sur un cadre. Les grandes peaux sont souvent préparées avec une combinaison des deux méthodes.
+3. **Choisir un mode de raclage.** Le raclage humide (*wet-scrape*) retire poils et grain sur la peau humide. Le raclage à sec (*dry-scrape*) travaille une peau séchée et tendue sur un cadre. Les grandes peaux sont souvent préparées avec une combinaison des deux méthodes.
 4. **Égaliser les zones difficiles sans trop les amincir.** Le cou, le dos et la croupe peuvent être plus épais que le ventre et les flancs. Le but est d'exposer et d'ouvrir la surface dermique, pas d'obtenir une couleur parfaitement uniforme au prix de perforations dans les zones minces.
 
 Un bon indice de préparation se sent autant qu'il se voit. Le récit de l'Alaska décrit une surface correctement raclée à sec comme plus rugueuse et proche du daim. Dans l'expérience de l'UW-La Crosse, les zones granuleuses où subsistait de l'épiderme étaient aussi celles qui restaient le plus facilement raides après traitement.
